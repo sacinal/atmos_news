@@ -147,11 +147,13 @@
   <div class="panel">
     <div class="bar">
       <div class="seg" id="range" role="group" aria-label="时间范围">
-        <button data-d="1" aria-pressed="false">今天</button>
-        <button data-d="7" aria-pressed="true">本周</button>
-        <button data-d="30" aria-pressed="false">近30天</button>
-                <button data-d="0" aria-pressed="false">全部</button>
+        <button data-lo="0" data-hi="0" aria-pressed="false">今天</button>
+        <button data-lo="0" data-hi="6" aria-pressed="true">本周</button>
+        <button data-lo="7" data-hi="29" aria-pressed="false" title="7–30 天前，不含本周">本周之前·30天内</button>
+        <button data-lo="30" data-hi="-1" aria-pressed="false" title="30 天以前">更早</button>
+        <button data-lo="0" data-hi="-1" aria-pressed="false">全部</button>
       </div>
+      <select id="month" aria-label="按月份查看"><option value="">按月份…</option></select>
       <button class="tog" id="coreOnly" aria-pressed="false">★ 只看核心</button>
       <button class="tog" id="favOnly" aria-pressed="false">♥ 我的收藏 <span id="favN"></span></button>
       <button class="tog" id="trashOnly" aria-pressed="false">🗑 回收站 <span id="trashN"></span></button>
@@ -244,7 +246,7 @@ function jbadges(it){
   if(f) h+=`<span class="jb if" title="影响因子 JIF${f.year?" "+f.year:""}（Clarivate JCR，公开来源整理，仅供参考）">IF ${f.if.toFixed(1)}</span>`;
   return h;
 }
-const S = {days:7, cat:"all", core:false, fav:false, trash:false, onlyNew:false, q:"", sort:"date", src:"all", shown:PAGE};
+const S = {lo:0, hi:6, month:"", cat:"all", core:false, fav:false, trash:false, onlyNew:false, q:"", sort:"date", src:"all", shown:PAGE};
 let TRASH = {}, PENDING = null;
 let DATA = {items:[]}, FAVS = new Set(), PREV = "", VIEW = [];
 const $ = id => document.getElementById(id);
@@ -335,7 +337,9 @@ function exportText(fmt){
 }
 
 function base(){
-  const from = S.days===0 ? "0000" : addDays(todayNY(), -(S.days-1));
+  const T = todayNY();
+  const from = S.month ? S.month+"-01" : (S.hi<0 ? "0000" : addDays(T, -S.hi));
+  const to = S.month ? S.month+"-31" : addDays(T, -S.lo);
   const q = S.q;
   if(S.trash) return DATA.items.filter(it=>{
     if(!TRASH[it.url]) return false;
@@ -344,7 +348,7 @@ function base(){
   });
   return DATA.items.filter(it=>{
     if(TRASH[it.url]) return false;
-    if(it.date < from) return false;
+    if(it.date < from || it.date > to) return false;
     if(S.core && !it.core) return false;
     if(S.fav && !FAVS.has(it.url)) return false;
     if(S.onlyNew && !isNew(it)) return false;
@@ -423,7 +427,15 @@ function readHash(){ const h=(location.hash||"").slice(1); if(CATS[h]) S.cat=h; 
 
 // events
 $("range").addEventListener("click",e=>{ const b=e.target.closest("button"); if(!b) return;
-  $("range").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b)); S.days=+b.dataset.d; rerender(); });
+  $("range").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b)); S.lo=+b.dataset.lo; S.hi=+b.dataset.hi; S.month=""; $("month").value=""; rerender(); window.scrollTo({top:0}); });
+$("month").addEventListener("change",e=>{ S.month=e.target.value;
+  if(S.month) $("range").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));
+  else { S.lo=0; S.hi=6; $("range").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.lo==="0"&&x.dataset.hi==="6")); }
+  rerender(); window.scrollTo({top:0}); });
+function fillMonths(){
+  const n={}; for(const it of DATA.items){ if(TRASH[it.url]) continue; const m=(it.date||"").slice(0,7); if(/^\d{4}-\d\d$/.test(m)) n[m]=(n[m]||0)+1; }
+  $("month").innerHTML='<option value="">按月份…</option>'+Object.keys(n).sort().reverse().map(m=>`<option value="${m}">${m}（${n[m]} 篇）</option>`).join("");
+}
 $("cats").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; S.cat=b.dataset.k; syncHash(); rerender(); });
 for(const [id,key] of [["coreOnly","core"],["favOnly","fav"],["newOnly","onlyNew"]])
   $(id).addEventListener("click",()=>{ S[key]=!S[key]; $(id).setAttribute("aria-pressed",S[key]); rerender(); });
@@ -511,7 +523,7 @@ Promise.all([
   fetch("journals.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null),
   fetch("if.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)
 ]).then(([d,jj,ff])=>{
-  DATA=d; JOUR=(jj&&jj.journals)||{}; IFS=(ff&&ff.journals)||{};
+  DATA=d; fillMonths(); JOUR=(jj&&jj.journals)||{}; IFS=(ff&&ff.journals)||{};
   const up=(d.updated||"").replace("T"," ").slice(0,16);
   const nNew = PREV ? d.items.filter(isNew).length : 0;
   $("sub").innerHTML = `最近更新 <b>${esc(up)}</b>（美东）· 共 <b>${d.items.length}</b> 篇 · ★核心 ${d.items.filter(i=>i.core).length} 篇` + (nNew?` · 上次访问后新增 <b>${nNew}</b> 篇`:"");
