@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T06:43:15-05:00",
+ "updated": "2026-11-29T06:42:25-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -40624,7 +40624,7 @@
    "added": "2026-11-24",
    "title": "Laboratory Polyvinyl Chloride Combustion and Wildland–Urban Interface Fire Ash Analysis: Chemical Markers and Atmospheric Implications",
    "authors": "Farley et al.",
-   "venue": "Environmental Science &\nTechnology Letters",
+   "venue": "Environmental Science & Technology Letters",
    "url": "https://doi.org/10.1021/acs.estlett.6c00760",
    "cat": "fire",
    "core": false,
@@ -41229,6 +41229,66 @@
     "连续同化",
     "有限元",
     "正压涡度"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-29",
+   "title": "Dynamics and Driving Factors of Carbon Sources and Sinks in the Bohai and Yellow Seas Over the Past Two Decades",
+   "authors": "Wang et al.",
+   "venue": "Journal of Geophysical Research: Oceans",
+   "url": "https://doi.org/10.1029/2026jc024833",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "渤黄海",
+    "海-气CO2通量",
+    "碳源汇"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-29",
+   "title": "Seasonal Variations in Methane Mole Fraction and Stable Isotope Ratios in Debrecen, Hungary: Characterizing Urban Emissions",
+   "authors": "Varga et al.",
+   "venue": "Atmospheric Environment",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122522",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "城市甲烷",
+    "稳定同位素",
+    "匈牙利"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-29",
+   "title": "Carbon Storage Gain from Four Decades of Cropland Afforestation Offsets Half of China’s Annual Carbon Emissions",
+   "authors": "Ren et al.",
+   "venue": "Environmental Science & Technology",
+   "url": "https://doi.org/10.1021/acs.est.6c10775",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "退耕还林",
+    "土壤碳汇",
+    "中国"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-29",
+   "title": "Unequal exposure to sustained extreme heat amplifies life-related urban CO2 emissions worldwide",
+   "authors": "Wu et al.",
+   "venue": "Environmental Science and Ecotechnology",
+   "url": "https://doi.org/10.1016/j.ese.2026.100791",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "城市CO2排放",
+    "极端高温",
+    "全球"
    ]
   }
  ]
