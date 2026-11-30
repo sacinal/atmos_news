@@ -1,6 +1,12 @@
 """从 data.json 生成 feed.xml（RSS 2.0），按收录日期取最新 60 条。用法：python3 build_feed.py"""
 import json, html, datetime, os
 here = os.path.dirname(os.path.abspath(__file__))
+# 先给 EGUsphere / 讨论稿补充投稿期刊与见刊信息（失败不影响生成 RSS）
+try:
+    import subprocess, sys
+    subprocess.run([sys.executable, os.path.join(here, "tools", "egu_status.py"), os.path.join(here, "data.json")], timeout=480)
+except Exception as ex:
+    print("egu_status 跳过:", ex)
 d = json.load(open(os.path.join(here, "data.json"), encoding="utf-8"))
 CATS = {"carbon":"CO2 / 碳汇反演","methane":"甲烷","fire":"火排放","other":"其他排放反演","obs":"卫星与观测","da":"同化方法"}
 SITE = "https://sacinal.github.io/atmos_news/"
