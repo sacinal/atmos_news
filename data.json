@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:42:25-05:00",
+ "updated": "2026-11-30T06:45:45-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -41784,6 +41784,82 @@
     "城市CO2排放",
     "极端高温",
     "全球"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "added": "2026-11-30",
+   "title": "Regional Surface Energy Partitioning Sensitivity to Remote Sensing Data Assimilation and Irrigation Representation",
+   "authors": "Wu et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15012920/v1",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "陆面同化",
+    "遥感",
+    "灌溉"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "title": "Four decades of free-tropospheric in situ CO 2 observations at Izaña Observatory: mole fraction and carbon isotope variability from a Bayesian multi-component analysis",
+   "authors": "Álvarez-Hernández et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-4419",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "CO2观测",
+    "碳同位素",
+    "Izaña"
+   ],
+   "target": "Atmospheric Measurement Techniques (AMT)"
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-30",
+   "title": "Improving Gross Primary Productivity Estimation at 30 m Across Brazilian Biomes: Bridging the Spatial-Resolution Gap in Terrestrial Carbon-Uptake Monitoring",
+   "authors": "Alves et al.",
+   "venue": "Remote Sensing Applications: Society and Environment",
+   "url": "https://doi.org/10.1016/j.rsase.2026.102369",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP",
+    "巴西",
+    "30m遥感"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "title": "A Counterfactual Attribution Framework for Separating Fire Weather and Human Ignition in Satellite Active-Fire Trends",
+   "authors": "Liao et al.",
+   "venue": "Applied Sciences",
+   "url": "https://doi.org/10.3390/app162311833",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "卫星火点",
+    "火灾归因",
+    "人为点火"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-30",
+   "title": "Stochastic AIS-driven simulation of port-level CO2 emission variability: San Pedro Bay",
+   "authors": "Okumuş et al.",
+   "venue": "Ocean Engineering",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129794",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "港口CO2排放",
+    "AIS",
+    "排放清单"
    ]
   }
  ]
