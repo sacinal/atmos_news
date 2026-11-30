@@ -64,6 +64,8 @@
   .jb.esci{border:1px solid var(--line);color:var(--mute)}
   .jb.fc{border:1px solid var(--acc);color:var(--acc)}
   .jb.ty{background:var(--line);color:var(--mute)}
+  #jour{max-width:300px;min-width:0}
+  @media (max-width:600px){#jour{max-width:100%}}
   .jb.pub{background:var(--new);color:#fff;text-decoration:none}
   .jb.pub:hover{text-decoration:underline}
   .jb.tgt{border:1px dashed var(--acc);color:var(--acc)}
@@ -171,6 +173,7 @@
         <option value="fc">只看领域重点刊</option>
         <option value="journal">只看期刊（不含讨论稿、预印本、会议）</option>
       </select>
+      <select id="jour" aria-label="按期刊"><option value="">全部期刊</option></select>
       <select id="sort" aria-label="排序">
         <option value="date">按日期（新→旧）</option>
         <option value="core">核心优先</option>
@@ -249,7 +252,7 @@ function jbadges(it){
   if(f) h+=`<span class="jb if" title="影响因子 JIF${f.year?" "+f.year:""}（Clarivate JCR，公开来源整理，仅供参考）">IF ${f.if.toFixed(1)}</span>`;
   return h;
 }
-const S = {lo:0, hi:6, month:"", cat:"all", core:false, fav:false, trash:false, onlyNew:false, q:"", sort:"date", src:"all", shown:PAGE};
+const S = {lo:0, hi:6, month:"", cat:"all", core:false, fav:false, trash:false, onlyNew:false, q:"", sort:"date", src:"all", jour:"", shown:PAGE};
 let TRASH = {}, PENDING = null;
 let DATA = {items:[]}, FAVS = new Set(), PREV = "", VIEW = [];
 const $ = id => document.getElementById(id);
@@ -363,6 +366,18 @@ function base(){
   });
 }
 
+const JALIAS = {"essd":"Earth System Science Data"};
+function jkey(it){
+  let v = String(it.venue||"").replace(/\s*\((Perspective|preprint|Discussions)\)\s*$/i,"").trim();
+  if(/^EGUsphere$/i.test(v)) v = it.pub_venue || String(it.target||"").replace(/\s*\([A-Za-z]{1,8}\)\s*$/,"") || "EGUsphere（投稿期刊未知）";
+  return JALIAS[v.toLowerCase()] || v;
+}
+function renderJour(pool){
+  const n = {}; for(const it of pool){ const k=jkey(it); if(k && k!=="—") n[k]=(n[k]||0)+1; }
+  if(S.jour && !n[S.jour]) n[S.jour]=0;
+  const ks = Object.keys(n).sort((a,b)=>n[b]-n[a] || a.localeCompare(b));
+  $("jour").innerHTML = `<option value="">全部期刊（${ks.length} 种）</option>` + ks.map(k=>`<option value="${esc(k)}"${k===S.jour?" selected":""}>${esc(k)}（${n[k]}）</option>`).join("");
+}
 function renderCats(pool){
   const n = {all:pool.length}; for(const it of pool) n[it.cat]=(n[it.cat]||0)+1;
   $("cats").innerHTML = Object.entries(CATS).map(([k,v])=>
@@ -402,10 +417,12 @@ function card(it){
 }
 
 function render(){
-  const pool = base();
+  const pool0 = base();
+  renderJour(S.cat==="all" ? pool0 : pool0.filter(it=>it.cat===S.cat));
+  const pool = S.jour ? pool0.filter(it=>jkey(it)===S.jour) : pool0;
   renderCats(pool);
   VIEW = sortItems(S.cat==="all" ? pool.slice() : pool.filter(it=>it.cat===S.cat));
-  const filtered = S.cat!=="all"||S.core||S.fav||S.trash||S.onlyNew||S.q||S.src!=="all";
+  const filtered = S.cat!=="all"||S.core||S.fav||S.trash||S.onlyNew||S.q||S.src!=="all"||S.jour;
   $("count").textContent = `${VIEW.length} 篇` + (VIEW.length>S.shown?`，已显示 ${S.shown}`:"");
   $("clearBtn").hidden = !filtered;
   $("favN").textContent = FAVS.size ? `(${FAVS.size})` : "";
@@ -451,9 +468,10 @@ for(const [id,key] of [["coreOnly","core"],["favOnly","fav"],["newOnly","onlyNew
 let qt; $("q").addEventListener("input",e=>{ clearTimeout(qt); qt=setTimeout(()=>{ S.q=e.target.value.trim().toLowerCase(); rerender(); },150); });
 $("sort").addEventListener("change",e=>{ S.sort=e.target.value; rerender(); });
 $("src").addEventListener("change",e=>{ S.src=e.target.value; rerender(); });
+$("jour").addEventListener("change",e=>{ S.jour=e.target.value; rerender(); window.scrollTo({top:0}); });
 $("moreBtn").addEventListener("click",()=>{ S.shown+=PAGE; render(); });
 $("clearBtn").addEventListener("click",()=>{
-  Object.assign(S,{cat:"all",core:false,fav:false,trash:false,onlyNew:false,q:"",src:"all"}); $("q").value=""; $("src").value="all";
+  Object.assign(S,{cat:"all",core:false,fav:false,trash:false,onlyNew:false,q:"",src:"all",jour:""}); $("q").value=""; $("src").value="all";
   ["coreOnly","favOnly","trashOnly","newOnly"].forEach(id=>$(id).setAttribute("aria-pressed","false")); syncHash(); rerender(); });
 $("list").addEventListener("click",e=>{
   const f=e.target.closest("[data-fav]"), c=e.target.closest("[data-cite]"), t=e.target.closest("[data-tag]"), a=e.target.closest("[data-abs]");
