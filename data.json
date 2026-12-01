@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:45:45-05:00",
+ "updated": "2026-12-01T06:43:21-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -41860,6 +41860,294 @@
     "港口CO2排放",
     "AIS",
     "排放清单"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Validation of TROPOMI and IASI XCH 4 with EM27/SUN and AirCore measurements over Australia and New Zealand",
+   "authors": "Nawaz et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7040",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "XCH4验证",
+    "TROPOMI/IASI",
+    "南半球"
+   ],
+   "target": "Atmospheric Measurement Techniques (AMT)"
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Penumbra: Physics-Constrained Retrieval of XCO2 from OCO-2 Spectra Beyond the Cloud Screen",
+   "authors": "Zhang et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2611.40546",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "OCO-2",
+    "XCO2反演",
+    "云下观测"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Influence of Organic Aerosol Loading and Optical Properties on Modeled Ozone in Aged Wildfire Smoke",
+   "authors": "Desai et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15013027/v1",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "野火烟雾",
+    "有机气溶胶",
+    "臭氧模拟"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Surface-Ocean pCO2 Patterns Across the Southwestern Atlantic Ocean Reveal Heterogeneous Long-Term Change and Persistent CO₂ Uptake",
+   "authors": "Arena et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15013033/v1",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "海洋碳汇",
+    "pCO2",
+    "西南大西洋"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Characterization of tropospheric formaldehyde columns over the complex tropical environment of Thailand using TROPOMI Level-2 satellite observations",
+   "authors": "Kanchanachat et al.",
+   "venue": "Atmospheric Environment",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122539",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "TROPOMI",
+    "甲醛柱",
+    "泰国"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "A new framework for generating satellite-derived multi-year and seasonal biomass-burning smoke plume height climatology over the contiguous United States",
+   "authors": "An et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2026.115805",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "烟羽高度",
+    "生物质燃烧",
+    "美国"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Impacts of forest expansion and climate–CO2 changes on water use efficiency in China’s forests",
+   "authors": "Liu et al.",
+   "venue": "Agricultural and Forest Meteorology",
+   "url": "https://doi.org/10.1016/j.agrformet.2026.111611",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "水分利用效率",
+    "中国森林",
+    "CO2施肥"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Carbon flux responses to freeze-thaw cycles in a very high-altitude alpine meadow on the Qinghai-Tibetan Plateau",
+   "authors": "Gao et al.",
+   "venue": "Agricultural and Forest Meteorology",
+   "url": "https://doi.org/10.1016/j.agrformet.2026.111639",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "碳通量",
+    "冻融循环",
+    "青藏高原"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Enhancing TROPOMI-derived near-surface carbon monoxide retrieval over China through data fusion with GEOS-CF: CO exposure assessment in China (2018–2023)",
+   "authors": "Wang et al.",
+   "venue": "Journal of Environmental Sciences",
+   "url": "https://doi.org/10.1016/j.jes.2026.105946",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "TROPOMI CO",
+    "近地面CO",
+    "中国"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Fast Iterative Methane Retrieval Through Algebraically Exact Rank-2 Acceleration",
+   "authors": "Aybar et al.",
+   "venue": "IEEE Geoscience and Remote Sensing Letters",
+   "url": "https://doi.org/10.1109/lgrs.2026.3758986",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "甲烷反演",
+    "快速算法"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Fire effects on soil CO2 flux vary across terrestrial ecosystems",
+   "authors": "Li et al.",
+   "venue": "CATENA",
+   "url": "https://doi.org/10.1016/j.catena.2026.110843",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "火灾影响",
+    "土壤CO2通量",
+    "Meta分析"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Carbon stocks and tidal variability in chamber-based CO2 measurements across a mangrove–silvofishery landscape in North Sumatra, Indonesia",
+   "authors": "Basyuni et al.",
+   "venue": "Wetlands Ecology and Management",
+   "url": "https://doi.org/10.1007/s11273-026-10217-w",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "红树林",
+    "CO2通量",
+    "印尼苏门答腊"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "Projecting and attributing subtropical forest carbon storage under four SSP-RCP scenarios: integrating LUCC and climate change in Hunan Province",
+   "authors": "Yin et al.",
+   "venue": "European Journal of Forest Research",
+   "url": "https://doi.org/10.1007/s10342-026-01978-3",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "森林碳储量",
+    "情景预测",
+    "湖南"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-12-01",
+   "title": "S3MethaSeg: a Sentinel-3 multispectral approach for methane plume detection and segmentation",
+   "authors": "Wan et al.",
+   "venue": "GIScience & Remote Sensing",
+   "url": "https://doi.org/10.1080/15481603.2026.2768591",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "甲烷羽流",
+    "Sentinel-3",
+    "深度学习"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-01",
+   "title": "RE-BAE v1.0: a Bayesian approximation-error method for reliability-aware sparse urban emission inversion",
+   "authors": "Liu",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-6078",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "城市排放反演",
+    "贝叶斯",
+    "代表性误差"
+   ],
+   "target": "Geoscientific Model Development (GMD)"
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-01",
+   "title": "Spatio-temporal variation of benthic greenhouse gas fluxes in littoral ecosystems",
+   "authors": "Pykäri et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7393",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "滨岸带",
+    "温室气体通量",
+    "底栖"
+   ],
+   "target": "Biogeosciences (BG)"
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-01",
+   "title": "Assimilating ROMEX radio occultations in the ECMWF forecasting system",
+   "authors": "Lonitz et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7467",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "掩星同化",
+    "ECMWF",
+    "ROMEX"
+   ],
+   "target": "Atmospheric Measurement Techniques (AMT)"
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-01",
+   "title": "A Nationwide Survey of Drainage Ditch CH 4 and CO 2 Emissions: Within‐System Conditions, Not Soil Type or Land Use, Drive Diffusive Fluxes",
+   "authors": "van der Knaap et al.",
+   "venue": "Journal of Geophysical Research: Biogeosciences",
+   "url": "https://doi.org/10.1029/2026jg009765",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "排水沟渠",
+    "CH4/CO2排放",
+    "全国调查"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-01",
+   "title": "Evaluation of the Immediate Impact of the 2025 Korean Wildfires on the Air Quality Over South Korea Based on Satellite and Reanalysis Data Analyses",
+   "authors": "Lee et al.",
+   "venue": "Pure and Applied Geophysics",
+   "url": "https://doi.org/10.1007/s00024-026-04177-8",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "韩国野火",
+    "空气质量",
+    "卫星"
    ]
   }
  ]
