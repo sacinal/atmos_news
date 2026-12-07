@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:43:21-05:00",
+ "updated": "2026-12-07T07:36:08-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -9369,7 +9369,9 @@
     "印度"
    ],
    "added": "2026-09-07",
-   "target": "Atmospheric Measurement Techniques (AMT)"
+   "target": "Atmospheric Measurement Techniques (AMT)",
+   "pub_url": "https://doi.org/10.5194/amt-19-8229-2026",
+   "pub_venue": "Atmospheric Measurement Techniques"
   },
   {
    "date": "2026-09-07",
@@ -13779,7 +13781,9 @@
     "高分辨率反演",
     "甲烷"
    ],
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-17241-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-07-27",
@@ -14463,7 +14467,9 @@
     "TROPOMI"
    ],
    "added": "2026-07-22",
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-17213-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-07-22",
@@ -16487,7 +16493,9 @@
     "烟羽",
     "气溶胶"
    ],
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-17391-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-07-03",
@@ -16731,7 +16739,9 @@
     "城市CO2羽流",
     "卫星"
    ],
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-17359-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-07-01",
@@ -18332,7 +18342,9 @@
    "tags": [
     "全球海气CO2通量"
    ],
-   "target": "Biogeosciences (BG)"
+   "target": "Biogeosciences (BG)",
+   "pub_url": "https://doi.org/10.5194/bg-23-8779-2026",
+   "pub_venue": "Biogeosciences"
   },
   {
    "date": "2026-06-17",
@@ -21123,7 +21135,9 @@
     "澳大利亚火",
     "平流层气溶胶"
    ],
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-17471-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-05-22",
@@ -23866,7 +23880,9 @@
     "气溶胶同化",
     "AOD"
    ],
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-17081-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-04-27",
@@ -25792,7 +25808,9 @@
     "欧洲陆地碳",
     "风暴分辨"
    ],
-   "target": "Biogeosciences (BG)"
+   "target": "Biogeosciences (BG)",
+   "pub_url": "https://doi.org/10.5194/bg-23-8717-2026",
+   "pub_venue": "Biogeosciences"
   },
   {
    "date": "2026-04-08",
@@ -42149,6 +42167,726 @@
     "空气质量",
     "卫星"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-07",
+   "title": "Regional Carbon–Economic Sustainability Assessment: Spatiotemporal Dynamics of XCO2 and Its Links to Economic Development in Zhejiang Province Based on OCO-2 Data",
+   "authors": "Li et al.",
+   "venue": "Sustainability",
+   "url": "https://doi.org/10.3390/su182312265",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "浙江XCO2",
+    "OCO-2",
+    "经济发展"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-07",
+   "title": "A monthly 1-km gap-free XCO₂ dataset over China (2015–2022)",
+   "authors": "Li et al.",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24704583",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "XCO2数据集",
+    "1km无缝",
+    "中国"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-07",
+   "title": "Simulation-based uncertainty quantification implementation for the Orbiting Carbon Observatory-2/3 missions",
+   "authors": "Hobbs et al.",
+   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2612.01404",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "OCO-2/3",
+    "不确定性量化",
+    "反演算法"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-07",
+   "title": "Prediction of Daily XCO 2 from OCO-2 Using XAI-Ensemble Model",
+   "authors": "Pais et al.",
+   "venue": "2026 IEEE Space, Aerospace and Defence Conference (SPACE)",
+   "url": "https://doi.org/10.1109/space70111.2026.11742192",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "OCO-2",
+    "XCO2预测",
+    "可解释ML"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-07",
+   "title": "Spatiotemporal dynamics of vegetation responses to flash droughts in Kerala using solar-induced chlorophyll fluorescence",
+   "authors": "Fathima et al.",
+   "venue": "Journal of Water and Climate Change",
+   "url": "https://doi.org/10.2166/wcc.2026.473",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "SIF",
+    "骤旱",
+    "喀拉拉"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-07",
+   "title": "The Potential of the Orbiting Carbon Observatory‐2 Column CO 2 Measurements to Constrain Air–Sea CO 2 Fluxes",
+   "authors": "Yun et al.",
+   "venue": "Journal of Geophysical Research: Atmospheres",
+   "url": "https://doi.org/10.1029/2024jd041852",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "OCO-2",
+    "海气CO2通量",
+    "反演"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-07",
+   "title": "The Land Carbon Sink in China over 2015–22 Constrained by OCO-2 XCO2 Retrievals with a Regional Atmospheric Inversion System GONGGA-CN",
+   "authors": "Zhang et al.",
+   "venue": "Advances in Atmospheric Sciences",
+   "url": "https://doi.org/10.1007/s00376-026-5723-3",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "中国陆地碳汇",
+    "OCO-2",
+    "GONGGA-CN"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-07",
+   "title": "Preliminary Study on the Assimilation of Cloudy Geostationary Infrared Imager Data Using an Image Assimilation Method",
+   "authors": "Wang et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-5803",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "云区红外同化",
+    "静止卫星"
+   ],
+   "target": "Geoscientific Model Development (GMD)"
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-07",
+   "title": "Exploring Generative Models to Learn Observation Likelihoods in Bayesian Data Assimilation",
+   "authors": "Wonnacott et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15013145/v1",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "生成模型",
+    "观测似然"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "added": "2026-12-07",
+   "title": "Monitoring Fugitive Methane Emissions from Landfills Using Drones: Effects of Automatic Flight-Path Segmentation on Flux Estimates",
+   "authors": "Scarscelli et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs18234166",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "填埋场甲烷",
+    "无人机",
+    "质量平衡"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-07",
+   "title": "Transboundary Impacts of Global and Regional Biomass Burning on UK Air Quality: Insights From a High‐Resolution MUSICAv0 UK Simulation",
+   "authors": "Song et al.",
+   "venue": "Journal of Geophysical Research: Atmospheres",
+   "url": "https://doi.org/10.1029/2026jd047280",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "生物质燃烧",
+    "英国空气质量",
+    "MUSICA"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-07",
+   "title": "Extreme Wildfire‐Related CO Anomalies in Southeast Australia Linked to Indian Ocean Dipole Variability",
+   "authors": "Peterson et al.",
+   "venue": "Geophysical Research Letters",
+   "url": "https://doi.org/10.1029/2026gl123869",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "野火CO异常",
+    "IOD",
+    "澳大利亚"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-07",
+   "title": "City-level CO2 emission inventories in China over 1997–2023",
+   "authors": "Xu et al.",
+   "venue": "Nature Sustainability",
+   "url": "https://doi.org/10.1038/s41893-026-02000-9",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "城市CO2清单",
+    "中国",
+    "1997–2023"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-07",
+   "title": "Anthropogenic sources dominate greenhouse gas emissions from tropical streams in Java, Indonesia",
+   "authors": "Duvert et al.",
+   "venue": "Biogeochemistry",
+   "url": "https://doi.org/10.1007/s10533-026-01391-3",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "热带河流",
+    "温室气体排放",
+    "爪哇"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-07",
+   "title": "Nonlinear Data Assimilation with Small Ensembles via a Non-Bayesian Variational Objective",
+   "authors": "Liu et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.04120",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "小集合",
+    "非线性同化",
+    "能量距离"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "X CO 2 observations compared to km-scale ICON-ART simulations indicate an underestimation of Thessaloniki's emissions in the ODIAC inventory",
+   "authors": "Feld et al.",
+   "venue": "Atmospheric Chemistry and Physics",
+   "url": "https://doi.org/10.5194/acp-26-17157-2026",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "城市排放",
+    "XCO2",
+    "ODIAC评估"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "Representing nature-based solutions in the High-Resolution Land Data Assimilation System for enhanced urban hydrometeorological modeling (u-HRLDAS-NbS v1.0)",
+   "authors": "Huang et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7499",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "陆面同化",
+    "城市NbS",
+    "HRLDAS"
+   ],
+   "target": "Geoscientific Model Development (GMD)"
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "A Changepoint in Carbon Cycle Trends Within a Temperate Deciduous Forest Is Associated With Increasing Water Stress, Decreasing Canopy Nitrogen, and Changing Phenology",
+   "authors": "Matthes et al.",
+   "venue": "Journal of Geophysical Research: Biogeosciences",
+   "url": "https://doi.org/10.1029/2026jg009860",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "森林碳通量",
+    "长期趋势",
+    "水分胁迫"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "Use of remote sensing for estimating methane emissions from small lakes: a systematic literature review and a case study at Bautzen Reservoir, Germany.",
+   "authors": "Wankhede et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15013264/v1",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "小湖泊甲烷",
+    "遥感",
+    "综述"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "Elucidating Methane Lifetime Feedback with an Emission-Driven Chemistry-Climate Modeling Framework",
+   "authors": "Feng et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15013279/v1",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "甲烷寿命",
+    "OH反馈",
+    "化学-气候模式"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "Disentangling the coupled explanatory roles of forest structural complexity and spectral variables in satellite-based GPP across forest sites",
+   "authors": "Xu et al.",
+   "venue": "International Journal of Applied Earth Observation and Geoinformation",
+   "url": "https://doi.org/10.1016/j.jag.2026.105700",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "森林GPP",
+    "卫星遥感",
+    "结构复杂度"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "Effect of verifying analysis choice on estimates of observation impact for numerical weather prediction",
+   "authors": "McGrath‐Spangler et al.",
+   "venue": "Quarterly Journal of the Royal Meteorological Society",
+   "url": "https://doi.org/10.1002/qj.70377",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "观测影响",
+    "NWP",
+    "验证分析"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "Detectable Coupling Between Gross Primary Productivity and Annual Tree Growth Across Canada's Boreal Forest",
+   "authors": "Girardin et al.",
+   "venue": "Global Change Biology",
+   "url": "https://doi.org/10.1111/gcb.71220",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP",
+    "树木生长",
+    "加拿大北方林"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "New certified reference materials IAEA-615, IAEA-616, and IAEA-617 for pure CO2 gas in copper tubes with carbon and oxygen isotope delta values on the VPDB and VPDB-CO2 scales",
+   "authors": "Camin et al.",
+   "venue": "Analytical and Bioanalytical Chemistry",
+   "url": "https://doi.org/10.1007/s00216-026-06932-1",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "CO2同位素",
+    "标准物质",
+    "IAEA"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "Three-Wavelength CO2 DIAL Retrieval Without an External-Temperature Profile: Precision Under InGaAs APD Noise",
+   "authors": "Xu et al.",
+   "venue": "Photonics",
+   "url": "https://doi.org/10.3390/photonics13121151",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "CO2 DIAL",
+    "激光雷达",
+    "反演精度"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "title": "CRPS-Var: Variational data assimilation of noisy and extremely sparse observations",
+   "authors": "Georgiou et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.06593",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "变分同化",
+    "CRPS",
+    "稀疏观测"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Six decades of observations-based global air-sea CO 2 flux variability: synchronous decadal signals in the tropical Pacific and Southern Ocean",
+   "authors": "Wong et al.",
+   "venue": "Biogeosciences",
+   "url": "https://doi.org/10.5194/bg-23-8779-2026",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "海气CO2通量",
+    "年代际变率",
+    "南大洋"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Measurement report: The monitoring network of greenhouse gases (CO 2 , CH 4 ) and the co-emitted tracer (CO) in the Paris region",
+   "authors": "Doc et al.",
+   "venue": "Atmospheric Chemistry and Physics",
+   "url": "https://doi.org/10.5194/acp-26-17337-2026",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "巴黎观测网",
+    "CO2/CH4/CO",
+    "城市"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Urban atmospheric CO 2 plumes – Part 1: Atmospheric modeling of the urban boundary layer",
+   "authors": "Rafalimanana et al.",
+   "venue": "Atmospheric Chemistry and Physics",
+   "url": "https://doi.org/10.5194/acp-26-17359-2026",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "城市CO2烟羽",
+    "边界层模拟",
+    "卫星解释"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Data Assimilation for Energy‐Aware Hybrid Models",
+   "authors": "Shevchenko et al.",
+   "venue": "Journal of Advances in Modeling Earth Systems",
+   "url": "https://doi.org/10.1029/2025ms005484",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "混合模型",
+    "集合同化",
+    "准地转"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Real-time Verification System of NOAA/GSL’s Fire Weather and Atmospheric Composition Forecast Models",
+   "authors": "Ferrada et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15013375/v1",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "火天气预报",
+    "大气成分",
+    "实时验证"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Quantifying CO2 Emissions from the Olkaria Geothermal Field by Integrating In Situ Measurements and GOSAT Observations with GEOS-Chem Modelling",
+   "authors": "Samo et al.",
+   "venue": "Atmospheric Environment",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122554",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "地热CO2排放",
+    "GOSAT",
+    "GEOS-Chem"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Seasonal Trends and Multi-scale Frequency Structure of Satellite-Derived Tropospheric NO2 across India’s Urban and Industrial Domains (2005–2025)",
+   "authors": "Dutta",
+   "venue": "Advances in Space Research",
+   "url": "https://doi.org/10.1016/j.asr.2026.11.098",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "NO2",
+    "印度",
+    "卫星趋势"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Satellite-based assessment of tropospheric carbon monoxide column burden and population exposure in Lagos State, Nigeria",
+   "authors": "Ikuemonisan et al.",
+   "venue": "Advances in Space Research",
+   "url": "https://doi.org/10.1016/j.asr.2026.12.003",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "CO柱浓度",
+    "拉各斯",
+    "卫星"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Landscape of Current Literature Measuring Chemicals in Real-World and Lab-Generated Smoke Emissions Related to Wildfires",
+   "authors": "Winker et al.",
+   "venue": "ACS ES&T Air",
+   "url": "https://doi.org/10.1021/acsestair.6c00388",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "野火烟雾",
+    "化学成分",
+    "文献综述"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Toward an Improved Bottom-Up Agricultural NH3 Emission Inventory for South Korea",
+   "authors": "Kim et al.",
+   "venue": "ACS ES&T Air",
+   "url": "https://doi.org/10.1021/acsestair.6c00349",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "NH3清单",
+    "农业",
+    "韩国"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Challenges with Developing a Measurement-Based Basin Methane Intensity Estimate: a Case Study from the Haynesville",
+   "authors": "Hajny et al.",
+   "venue": "ACS ES&T Air",
+   "url": "https://doi.org/10.1021/acsestair.6c00229",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "油气甲烷强度",
+    "Haynesville",
+    "测量"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Sequential TROPOMI XCH4 Assimilation with GEOS-Chem–LETKF: Atmospheric Methane Performance and Sectoral Emission Adjustments",
+   "authors": "Iqbal et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs18234206",
+   "cat": "methane",
+   "core": true,
+   "tags": [
+    "TROPOMI XCH4",
+    "GEOS-Chem LETKF",
+    "部门排放"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Preconditioning of Heavy Precipitation Events Between France and Italy: A Case Study Assimilating Water Vapor Profiles from a Small Lidar Network",
+   "authors": "Schwitalla et al.",
+   "venue": "Atmosphere",
+   "url": "https://doi.org/10.3390/atmos17121203",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "水汽激光雷达同化",
+    "强降水"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Sensitivity of city-scale greenhouse gas emissions to urban boundary definitions and extraction methodologies",
+   "authors": "Banja et al.",
+   "venue": "City and Environment Interactions",
+   "url": "https://doi.org/10.1016/j.cacint.2026.100551",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "城市温室气体",
+    "边界定义",
+    "排放核算"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "title": "Chromatic Gibbs Sampling for Long-Range Data Assimilation",
+   "authors": "Bodart et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.07667",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "Gibbs采样",
+    "长程同化",
+    "生成模型"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-07",
+   "title": "Stable Chlorine Isotope Composition of Chlorofluorocarbons and Chloromethane in the Troposphere",
+   "authors": "Horst et al.",
+   "venue": "Journal of Geophysical Research: Atmospheres",
+   "url": "https://doi.org/10.1029/2026jd047295",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "氯同位素",
+    "CFCs",
+    "一氯甲烷"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-07",
+   "title": "New air-broadened absorption cross sections of dichloromethane for remote sensing",
+   "authors": "Harrison",
+   "venue": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+   "url": "https://doi.org/10.1016/j.jqsrt.2026.110233",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "二氯甲烷",
+    "吸收截面",
+    "遥感光谱"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-07",
+   "title": "Facility-event sensitivity of gridded CO 2 emission inventories around coal-power retirements in China",
+   "authors": "Hu et al.",
+   "venue": "Carbon Management",
+   "url": "https://doi.org/10.1080/17583004.2026.2773164",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "网格化CO2清单",
+    "煤电退役",
+    "中国"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-07",
+   "title": "What controls the trend in tropospheric carbon monoxide in the remote Southern Hemisphere (2008–2022)?",
+   "authors": "Nussbaumer et al.",
+   "venue": "Atmospheric Chemistry and Physics",
+   "url": "https://doi.org/10.5194/acp-26-17487-2026",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "CO趋势",
+    "南半球",
+    "排放归因"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-07",
+   "title": "Recovering Unobserved Ocean States from Atmospheric Observations with Latent Strongly Coupled Data Assimilation",
+   "authors": "Li et al.",
+   "venue": "Atmosphere",
+   "url": "https://doi.org/10.3390/atmos17121206",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "耦合同化",
+    "海洋状态",
+    "潜空间"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-07",
+   "title": "An Improved Gridpoint Statistical Interpolation-Based Data Assimilation Strategy for Automatic Weather Station Observations Considering Model–Station Elevation Differences in East China",
+   "authors": "Zhang et al.",
+   "venue": "Atmosphere",
+   "url": "https://doi.org/10.3390/atmos17121209",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "GSI",
+    "地面站同化",
+    "地形差异"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-07",
+   "title": "Assimilating model outcomes with seasonally resolved paleoclimate data: An exploration of methods, choices and uncertainty",
+   "authors": "de Winter et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7409",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "古气候同化",
+    "季节分辨",
+    "方法比较"
+   ],
+   "target": "Geoscientific Model Development (GMD)"
   }
  ]
 }
