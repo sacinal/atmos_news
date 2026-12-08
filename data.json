@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:36:08-05:00",
+ "updated": "2026-12-08T07:12:17-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -7962,7 +7962,9 @@
     "MICA",
     "多模式反演",
     "亚洲"
-   ]
+   ],
+   "pub_url": "https://doi.org/10.5194/essd-18-9289-2026",
+   "pub_venue": "Earth System Science Data"
   },
   {
    "date": "2026-09-21",
@@ -15538,7 +15540,9 @@
     "中国"
    ],
    "added": "2026-07-13",
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-17587-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-07-13",
@@ -23535,7 +23539,9 @@
    "tags": [
     "InSAR同化",
     "雪水当量"
-   ]
+   ],
+   "pub_url": "https://doi.org/10.5194/tc-20-7315-2026",
+   "pub_venue": "The Cryosphere"
   },
   {
    "date": "2026-04-30",
@@ -42887,6 +42893,262 @@
     "方法比较"
    ],
    "target": "Geoscientific Model Development (GMD)"
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-08",
+   "title": "Global Mars Atmosphere–Dust Coupled Data Assimilation Oriented to China’s Sample Return Mission Tianwen-3",
+   "authors": "Liu et al.",
+   "venue": "Advances in Atmospheric Sciences",
+   "url": "https://doi.org/10.1007/s00376-026-5875-1",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "火星",
+    "沙尘耦合同化",
+    "天问三号"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-08",
+   "title": "High-efficiency fused-silica transmission grating for atmospheric CO2 detection",
+   "authors": "Leng et al.",
+   "venue": "Holography, Diffractive Optics, and Applications XVI",
+   "url": "https://doi.org/10.1117/12.3121813",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "CO2探测",
+    "透射光栅",
+    "光学器件"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-08",
+   "title": "ODEM v1.1: a standalone dust emission model with interchangeable emission schemes and reanalysis forcings",
+   "authors": "Baykara",
+   "venue": "Geoscientific Model Development",
+   "url": "https://doi.org/10.5194/gmd-19-11585-2026",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "沙尘排放",
+    "排放模型",
+    "再分析驱动"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-08",
+   "title": "Closing the Carbon Budget of Australia's LOAC: Fluxes, Anthropogenic Alterations, and Research Priorities",
+   "authors": "Duvert et al.",
+   "venue": "Global Biogeochemical Cycles",
+   "url": "https://doi.org/10.1029/2026gb009208",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "澳大利亚",
+    "内陆水体碳收支",
+    "LOAC"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-08",
+   "title": "Landscape heterogeneity in water, energy, and carbon fluxes and their environmental controls in a semiarid region",
+   "authors": "Li et al.",
+   "venue": "Ecological Indicators",
+   "url": "https://doi.org/10.1016/j.ecolind.2026.115952",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "半干旱区",
+    "碳水能通量",
+    "景观异质性"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-08",
+   "title": "Estimating 10 m Gross Primary Productivity in Alpine Grasslands Using LAI Retrieval with Seasonal Timing Features",
+   "authors": "Guan et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs18234227",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP",
+    "高寒草地",
+    "LAI反演"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-08",
+   "title": "Data Assimilation Impact and Payload-Parameter Sensitivity of WINDAR, a Conically Scanning Spaceborne Doppler Radar",
+   "authors": "Yang et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3760975",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "多普勒雷达",
+    "同化影响",
+    "星载"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-08",
+   "title": "From soil to atmosphere and back: Forest fire effects on mercury pools and cycling in Central Europe",
+   "authors": "Navrátil et al.",
+   "venue": "Geoderma Regional",
+   "url": "https://doi.org/10.1016/j.geodrs.2026.e01155",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "森林火灾",
+    "汞循环",
+    "中欧"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-08",
+   "title": "Spatial and temporal modelling of deforestation and carbon loss in Riau Province, Indonesia",
+   "authors": "Sumarga et al.",
+   "venue": "Environmental Challenges",
+   "url": "https://doi.org/10.1016/j.envc.2026.101736",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "毁林",
+    "碳损失",
+    "印尼廖内"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-08",
+   "title": "Multiple Techniques Reveal the Processes Controlling Nitrous Oxide Concentrations and Emissions in the Forested Jinshui River",
+   "authors": "Li et al.",
+   "venue": "ACS ES&T Water",
+   "url": "https://doi.org/10.1021/acsestwater.6c01190",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "N2O排放",
+    "河流",
+    "多技术"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-08",
+   "title": "Airborne demonstration of an innovative LIDAR based on optical frequency comb for integrated CO2 column measurement",
+   "authors": "Costella et al.",
+   "venue": "Applied Optics",
+   "url": "https://doi.org/10.1364/ao.610116",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "光频梳激光雷达",
+    "CO2柱浓度",
+    "航测"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-08",
+   "title": "Spatiotemporal patterns in CO 2 fluxes and geochemical weathering in mountain glacial rivers",
+   "authors": "Serbu et al.",
+   "venue": "Biogeosciences",
+   "url": "https://doi.org/10.5194/bg-23-8845-2026",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "冰川河流",
+    "CO2通量",
+    "风化"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-08",
+   "title": "MARINADE v1.0.0: Variational data assimilation and parameter estimation of biogeochemical models with the framework for MARINe Auto-Differentiable Ecosystem models",
+   "authors": "Nimtz et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-6849",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "变分同化",
+    "海洋生物地化",
+    "自动微分"
+   ],
+   "target": "Geoscientific Model Development (GMD)"
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-08",
+   "title": "Antecedent extreme heat enhances precipitation-driven wetland methane emissions",
+   "authors": "Kong et al.",
+   "venue": "Journal of Environmental Sciences",
+   "url": "https://doi.org/10.1016/j.jes.2026.105969",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "湿地甲烷",
+    "极端高温",
+    "降水"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-08",
+   "title": "Broad spatial agreement despite differences in global-mean trends in climate-driven gross primary productivity estimates across drylands",
+   "authors": "Chen et al.",
+   "venue": "Ecological Indicators",
+   "url": "https://doi.org/10.1016/j.ecolind.2026.115950",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP",
+    "旱区",
+    "产品比较"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-08",
+   "title": "Intermediate-layer hydrographic variability and deep particulate organic carbon fluxes in the Western North Pacific Ocean",
+   "authors": "Chow et al.",
+   "venue": "Progress in Oceanography",
+   "url": "https://doi.org/10.1016/j.pocean.2026.103877",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "颗粒有机碳通量",
+    "西北太平洋",
+    "海洋碳"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-08",
+   "title": "Features of the Spatial Distribution of Carbon Dioxide Fluxes in Steppe Ecosystems (Orenburg Region, Volga–Ural Steppe of Russia as an Example)",
+   "authors": "Myachina et al.",
+   "venue": "Environmental Quality Management",
+   "url": "https://doi.org/10.1002/tqem.70533",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "CO2通量",
+    "草原",
+    "俄罗斯"
+   ]
   }
  ]
 }
