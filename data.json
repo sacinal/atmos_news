@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:12:17-05:00",
+ "updated": "2026-12-09T07:09:05-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -11581,7 +11581,9 @@
     "临边卫星",
     "评估"
    ],
-   "target": "Atmospheric Measurement Techniques (AMT)"
+   "target": "Atmospheric Measurement Techniques (AMT)",
+   "pub_url": "https://doi.org/10.5194/amt-19-8285-2026",
+   "pub_venue": "Atmospheric Measurement Techniques"
   },
   {
    "date": "2026-08-18",
@@ -27705,7 +27707,9 @@
     "北方湖泊",
     "甲烷通量",
     "SITES"
-   ]
+   ],
+   "pub_url": "https://doi.org/10.5194/essd-18-9479-2026",
+   "pub_venue": "Earth System Science Data"
   },
   {
    "date": "2026-03-19",
@@ -43148,6 +43152,142 @@
     "CO2通量",
     "草原",
     "俄罗斯"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Estimating CO2 Emission Rates from 32 Large Coal-Fired Power Plants Worldwide Using OCO-2/3 Observations from 2014–2025",
+   "authors": "Yang et al.",
+   "venue": "Environmental Science & Technology",
+   "url": "https://doi.org/10.1021/acs.est.6c15191",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "OCO-2/3",
+    "燃煤电厂",
+    "点源排放反演"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Individual and Interactive Impacts of Future CO 2 , Climate Change, and Ozone on Global Terrestrial Productivity",
+   "authors": "Wang et al.",
+   "venue": "Journal of Geophysical Research: Biogeosciences",
+   "url": "https://doi.org/10.1029/2026jg009695",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP",
+    "CO2施肥与臭氧",
+    "陆地生产力"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "New York City has a $300 million methane leak",
+   "authors": "—",
+   "venue": "AAAS Articles DO Group",
+   "url": "https://doi.org/10.1126/science.zlpe0ol",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "城市甲烷泄漏",
+    "纽约",
+    "Science新闻"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Scale- and circulation-dependent impacts of meteorological data assimilation on WRF-Chem air quality simulations: Contrasting NO2 and O3 responses from CONUS to coastal Houston",
+   "authors": "Abdipour et al.",
+   "venue": "Atmospheric Environment",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122570",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "气象资料同化",
+    "WRF-Chem",
+    "NO2/O3"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Global mangrove carbon storage and multi-decadal flux dynamics",
+   "authors": "Zhang et al.",
+   "venue": "Environmental Research Letters",
+   "url": "https://doi.org/10.1088/1748-9326/aecb85",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "红树林碳储量",
+    "碳通量",
+    "全球"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-09",
+   "title": "Process-based modelling of methane and nitrous oxide fluxes from paddy fields in India and Viet Nam on calibrated water level and soil redox potential",
+   "authors": "Handoh et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7204",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "稻田CH4/N2O",
+    "过程模型",
+    "印度越南"
+   ],
+   "target": "Biogeosciences (BG)"
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-09",
+   "title": "Coordinated methane flux measurements from northern lakes by the SITES Water program – open data that reveals patterns among lakes and years",
+   "authors": "Bastviken et al.",
+   "venue": "Earth System Science Data",
+   "url": "https://doi.org/10.5194/essd-18-9479-2026",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "湖泊甲烷通量",
+    "北方湖泊",
+    "开放数据"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-09",
+   "title": "Practical Approach to Improved Temperature Dependence of Volatility for Modeling Partitioning of Biomass Burning Organic Aerosol",
+   "authors": "Liyanage et al.",
+   "venue": "ACS ES&T Air",
+   "url": "https://doi.org/10.1021/acsestair.6c00376",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "生物质燃烧气溶胶",
+    "挥发性",
+    "模式参数化"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-09",
+   "title": "Temporal Carbon Flux of Urban Vegetation – Sequestrator or Emitter? A case study of Illinois, USA",
+   "authors": "Wang et al.",
+   "venue": "Nature-Based Solutions",
+   "url": "https://doi.org/10.1016/j.nbsj.2026.100399",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "城市植被",
+    "碳通量",
+    "伊利诺伊"
    ]
   }
  ]
