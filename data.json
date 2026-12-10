@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:09:05-05:00",
+ "updated": "2026-12-10T06:47:01-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -14117,7 +14117,9 @@
     "代表性",
     "卫星"
    ],
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-17689-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-07-24",
@@ -43288,6 +43290,235 @@
     "城市植被",
     "碳通量",
     "伊利诺伊"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-10",
+   "title": "Representing Seasonal and Decadal Lake Surface Dynamics in Earth System Reanalysis",
+   "authors": "Choulga et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-6992",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "再分析",
+    "湖泊动态",
+    "ECMWF IFS"
+   ],
+   "target": "Hydrology and Earth System Sciences (HESS)"
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "title": "Characterization of emissions from prescribed fires in western U.S. forests",
+   "authors": "Tan et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7399",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "计划烧除",
+    "排放因子",
+    "VOC"
+   ],
+   "target": "Atmospheric Chemistry and Physics (ACP)"
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "title": "Multiyear spaceborne observations reveal a major systematic contribution of rivers of smoke to the fine aerosol load over Southern Africa",
+   "authors": "Guillemant et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-6033",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "生物质燃烧气溶胶",
+    "南部非洲",
+    "卫星观测"
+   ],
+   "target": "Atmospheric Chemistry and Physics (ACP)"
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "title": "Estimation of secondary organic aerosol from biomass burning using observations of formaldehyde, nitrogen dioxide and aerosol optical depth",
+   "authors": "Román de Miguel et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7370",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "二次有机气溶胶",
+    "HCHO/NO2",
+    "生物质燃烧"
+   ],
+   "target": "Atmospheric Chemistry and Physics (ACP)"
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "title": "Evaluation of carbon dioxide spectroscopic parameters for atmospheric remote sensing in the 1.6 and 2μm region",
+   "authors": "Thiemann et al.",
+   "venue": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+   "url": "https://doi.org/10.1016/j.jqsrt.2026.110222",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "CO2光谱参数",
+    "XCO2反演",
+    "TCCON/卫星"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "title": "Urban methane emissions in the United States: Observing 48 cities from 2020-2025 with a space-based approach",
+   "authors": "Plant et al.",
+   "venue": "Environmental Research Letters",
+   "url": "https://doi.org/10.1088/1748-9326/aecc5d",
+   "cat": "methane",
+   "core": true,
+   "tags": [
+    "城市甲烷",
+    "卫星反演",
+    "美国48城"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "title": "Physical Prior-Guided Methane Plume Segmentation with Low False Alarms for Edge Deployment",
+   "authors": "Li et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs18244248",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "甲烷烟羽",
+    "深度学习",
+    "机载高光谱"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "title": "Efficient Neural-Network-Based High-Resolution Radiative Transfer for CO 2 Retrieval and Application to Interferometric Sensing",
+   "authors": "Tedongmo et al.",
+   "venue": "IEEE Geoscience and Remote Sensing Letters",
+   "url": "https://doi.org/10.1109/lgrs.2026.3761902",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "神经网络辐射传输",
+    "CO2反演",
+    "干涉测量"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "title": "Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements",
+   "authors": "Agerup et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.14578",
+   "cat": "methane",
+   "core": true,
+   "tags": [
+    "贝叶斯反演",
+    "北极甲烷热点",
+    "无人机"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "title": "Rising High-Arctic N2O Emissions: Novel Modelled Estimates, Drivers and Key Uncertainties",
+   "authors": "Lacroix et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15013663/v1",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "N2O排放",
+    "高北极",
+    "模型估算"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "title": "Insights from SIF-MIP Phase 2: Diagnosing solar-induced fluorescence biases in terrestrial biosphere models",
+   "authors": "Liu et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2026.115809",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "SIF-MIP",
+    "陆地生物圈模型",
+    "GPP"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "title": "Brazil’s climate targets impaired by the potential cessation of the Amazon carbon sink",
+   "authors": "Lapola et al.",
+   "venue": "Environmental Research Letters",
+   "url": "https://doi.org/10.1088/1748-9326/aec466",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "亚马孙碳汇",
+    "国家清单",
+    "巴西"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "title": "Assessing Co-Benefits of Air Pollution and Carbon Reduction in a Low-Carbon Pilot City: Six-Year Observations of Atmospheric CO and Its Ratios to CO2 and CH4",
+   "authors": "Xia et al.",
+   "venue": "Journal of Meteorological Research",
+   "url": "https://doi.org/10.1007/s13351-026-5348-6",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "CO/CO2比值",
+    "城市观测",
+    "低碳试点"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "title": "Fidelity of Heavy Pollution Events in the China Regional Weakly Coupled Chemical–Weather Reanalysis Product (CMA-ChemRA)",
+   "authors": "Xu et al.",
+   "venue": "Journal of Meteorological Research",
+   "url": "https://doi.org/10.1007/s13351-026-6023-7",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "化学天气再分析",
+    "CMA-ChemRA",
+    "重污染"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "title": "Added Value of Assimilating Radar Reflectivity to All-Sky Infrared Radiances for Analyses and Forecasts of Tropical Cyclone Intensity",
+   "authors": "Wang et al.",
+   "venue": "Journal of Meteorological Research",
+   "url": "https://doi.org/10.1007/s13351-026-5340-1",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "雷达反射率同化",
+    "红外辐射",
+    "台风强度"
    ]
   }
  ]
