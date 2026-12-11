@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:47:01-05:00",
+ "updated": "2026-12-11T06:43:22-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -25603,7 +25603,9 @@
     "亚马逊",
     "CAFE-Brazil"
    ],
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-17725-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-04-10",
@@ -43519,6 +43521,217 @@
     "雷达反射率同化",
     "红外辐射",
     "台风强度"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-11",
+   "title": "Airborne IPDA Carbon Dioxide Measurement Results (2026-02-08)",
+   "authors": "Qi et al.",
+   "venue": "ScienceDB",
+   "url": "https://doi.org/10.57760/sciencedb.01dym",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "IPDA激光雷达",
+    "航测XCO2",
+    "江苏东台"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-11",
+   "title": "HealDA v2: Scaling AI data assimilation until it outperforms its own training target",
+   "authors": "Gupta et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.15734",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "AI同化",
+    "HealDA",
+    "数值天气预报"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "title": "Towards a routine estimate of NOx emissions from major European sea shipping lanes using satellite observations",
+   "authors": "Diouf et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7688",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "NOx排放",
+    "航运",
+    "卫星NO2"
+   ],
+   "target": "Atmospheric Chemistry and Physics (ACP)"
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "title": "Minimally disturbed terrestrial ecosystems continued to function as carbon sinks during 2000–2024",
+   "authors": "Meng et al.",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2611696123",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "陆地碳汇",
+    "NEE",
+    "2000–2024"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "title": "Climate-driven variability in carbon dioxide fluxes across global protected forest landscapes",
+   "authors": "Karim et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15013753/v1",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "保护区森林",
+    "CO2通量",
+    "气候变率"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "title": "An unusually delayed and persistent atmospheric CO2 response to the 2023-2024 El Niño",
+   "authors": "Sun et al.",
+   "venue": "npj Climate and Atmospheric Science",
+   "url": "https://doi.org/10.1038/s41612-026-01613-3",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "厄尔尼诺",
+    "CO2增长率",
+    "碳失衡"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "title": "Shipboard Observations of Atmospheric CO2 and CH4 Around the Korean Peninsula in Spring 2026",
+   "authors": "Jeong et al.",
+   "venue": "Atmosphere",
+   "url": "https://doi.org/10.3390/atmos17121231",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "船载观测",
+    "CO2/CH4",
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "title": "Top-Down Tracking of Urban CO2 Emissions with a Moderate-Cost Sensor Network: A Transferable Framework Tested in Glasgow",
+   "authors": "Kodoli et al.",
+   "venue": "Atmosphere",
+   "url": "https://doi.org/10.3390/atmos17121232",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "城市CO2反演",
+    "低成本传感网",
+    "格拉斯哥"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "title": "Evaluating transferability and robustness of process-guided neural networks in forest carbon flux modelling",
+   "authors": "Habenicht et al.",
+   "venue": "Ecological Modelling",
+   "url": "https://doi.org/10.1016/j.ecolmodel.2026.111927",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "森林碳通量",
+    "过程引导神经网络",
+    "可迁移性"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "title": "A novel framework for daily full-coverage atmospheric methane concentration estimates over China accounting for regional disparities and data imbalance",
+   "authors": "Chen et al.",
+   "venue": "GIScience & Remote Sensing",
+   "url": "https://doi.org/10.1080/15481603.2026.2766651",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "甲烷浓度",
+    "全覆盖",
+    "中国"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-11",
+   "title": "Methane Emission Measurements under Variable Conditions: Challenges, Techniques, and a Conceptual Framework for Condition-Dependent Error Modeling",
+   "authors": "Liu et al.",
+   "venue": "ACS ES&T Air",
+   "url": "https://doi.org/10.1021/acsestair.6c00153",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "甲烷排放测量",
+    "误差模型",
+    "自上而下"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-11",
+   "title": "Contribution of tropical cyclones to the CO2 fluxes and long-term trends in the Bay of Bengal",
+   "authors": "Gadekar et al.",
+   "venue": "Regional Studies in Marine Science",
+   "url": "https://doi.org/10.1016/j.rsma.2026.105776",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "海气CO2通量",
+    "热带气旋",
+    "孟加拉湾"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-11",
+   "title": "Improving urban flood forecasting by assimilating multi-source observational precipitable water vapor data into rainstorm forecasting model",
+   "authors": "Li et al.",
+   "venue": "Journal of Hydrology",
+   "url": "https://doi.org/10.1016/j.jhydrol.2026.136959",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "PWV同化",
+    "暴雨预报",
+    "城市洪涝"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-11",
+   "title": "Methane concentrations and fluxes as evidence of cage aquaculture impacts in two contrasting tropical lakes",
+   "authors": "Tuyisenge et al.",
+   "venue": "Journal of Environmental Management",
+   "url": "https://doi.org/10.1016/j.jenvman.2026.131581",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "湖泊甲烷通量",
+    "网箱养殖",
+    "热带"
    ]
   }
  ]
