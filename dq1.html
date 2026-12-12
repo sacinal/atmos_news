@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DQ-1（大气一号）专栏 · 大气反演·同化 论文速递</title>
+<meta name="description" content="大气一号（DQ-1）卫星全部论文的分类清单：CO2 激光雷达、气溶胶与云、其他载荷，以及公开数据集。">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif'%3E%E7%A2%B3%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--bg:#f7f6f2;--card:#fff;--ink:#1d2327;--mute:#6b7378;--line:#e3e1da;--acc:#1f6f5c;--acc2:#e8f2ee;--star:#c47f00;--new:#1f7a4d}
+  @media (prefers-color-scheme:dark){:root{--bg:#15181a;--card:#1d2124;--ink:#e6e8e9;--mute:#9aa3a8;--line:#2d3236;--acc:#5cc2a4;--acc2:#1f2e2a;--star:#f0b23a;--new:#5fd39a}}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+  a{color:inherit}
+  button{font:inherit;color:inherit}
+  :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+  .wrap{max-width:920px;margin:0 auto;padding:28px 18px 80px}
+  .back{font-size:13px;color:var(--acc);text-decoration:none}
+  .back:hover{text-decoration:underline}
+  h1{font-size:23px;margin:6px 0 4px}
+  .sub{color:var(--mute);font-size:13px}
+  .sub b{color:var(--ink);font-weight:600}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:14px 16px;margin:16px 0}
+  .box h2{font-size:16px;margin:0 0 8px}
+  .box p{margin:6px 0;font-size:14px}
+  .kv{display:grid;grid-template-columns:5.5em 1fr;gap:4px 10px;font-size:14px}
+  .kv dt{color:var(--mute)}
+  .kv dd{margin:0}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+  th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--mute);font-weight:600}
+  .ov{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:8px}
+  .ovc{border:1px solid var(--line);border-radius:9px;padding:8px 10px;background:var(--bg);cursor:pointer;text-align:left}
+  .ovc:hover{border-color:var(--acc)}
+  .ovc .g{font-size:11px;color:var(--mute)}
+  .ovc .nm{font-weight:600;font-size:14px;line-height:1.35}
+  .ovc .num{font-size:20px;font-weight:700;color:var(--acc)}
+  .panel{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-bottom:6px}
+  .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+  .bar:last-child{margin-bottom:0}
+  .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 11px;font-size:13px;cursor:pointer;white-space:nowrap}
+  .chip .n{color:var(--mute);font-size:12px;margin-left:3px}
+  .chip[aria-pressed=true]{background:var(--acc2);border-color:var(--acc);color:var(--acc);font-weight:600}
+  .tog{border:1px solid var(--line);background:var(--card);border-radius:9px;padding:6px 11px;font-size:13px;cursor:pointer}
+  .tog[aria-pressed=true]{border-color:var(--acc);color:var(--acc);background:var(--acc2);font-weight:600}
+  input[type=search]{flex:1;min-width:170px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:7px 11px;font:inherit;font-size:14px}
+  select{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:6px 8px;font:inherit;font-size:13px}
+  .count{color:var(--mute);font-size:13px;margin:12px 0 4px}
+  .cathead{margin:26px 0 6px;padding-top:4px}
+  .cathead h2{font-size:18px;margin:0}
+  .cathead .gp{font-size:12px;color:var(--mute);font-weight:400;margin-left:6px}
+  .cathead p{margin:4px 0 0;color:var(--mute);font-size:13px}
+  .subhead{font-size:13px;font-weight:600;color:var(--mute);margin:16px 0 8px;letter-spacing:.02em}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:12px 14px;margin-bottom:8px;display:grid;grid-template-columns:1fr auto;gap:4px 10px}
+  .item .t{font-weight:600;text-decoration:none;line-height:1.45}
+  .item .t:hover{color:var(--acc);text-decoration:underline}
+  .meta{color:var(--mute);font-size:13px;grid-column:1/2}
+  .meta i{font-style:italic}
+  .note{font-size:14px;grid-column:1/2}
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;grid-column:1/2}
+  .tag{font-size:12px;background:var(--acc2);color:var(--acc);border-radius:5px;padding:1px 7px;border:0;cursor:pointer}
+  .jb{font-size:11px;font-weight:600;border-radius:4px;padding:0 5px;margin-left:4px;white-space:nowrap;vertical-align:1px;background:var(--line);color:var(--mute)}
+  .jb.ds{background:var(--acc2);color:var(--acc)}
+  .star{color:var(--star);font-weight:700;margin-right:4px}
+  .badge{font-size:11px;font-weight:700;color:#fff;background:var(--new);border-radius:4px;padding:0 5px;margin-right:5px;vertical-align:2px}
+  .acts{grid-row:1/5;grid-column:2/3;display:flex;flex-direction:column;gap:4px;align-items:flex-end}
+  .ib{border:1px solid var(--line);background:none;border-radius:7px;font-size:12px;padding:2px 7px;cursor:pointer;color:var(--mute);white-space:nowrap}
+  .ib:hover,.ib[aria-expanded=true]{color:var(--acc);border-color:var(--acc)}
+  .abs{grid-column:1/2;margin-top:8px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;font-size:14px;line-height:1.65;display:none}
+  .abs.open{display:block}
+  .abs .src{color:var(--mute);font-size:12px;margin-top:6px}
+  .abs a{color:var(--acc)}
+  .empty{color:var(--mute);padding:36px 0;text-align:center}
+  .foot{color:var(--mute);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:8px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+  .toast.show{opacity:.95}
+  .top{position:fixed;right:18px;bottom:22px;border:1px solid var(--line);background:var(--card);border-radius:50%;width:40px;height:40px;cursor:pointer;display:none;font-size:18px}
+  .top.show{display:block}
+  @media (max-width:600px){
+    .wrap{padding:18px 12px 80px}
+    .panel{position:static}
+    .item{display:flex;flex-direction:column}
+    .acts{order:9;flex-direction:row;justify-content:flex-start;margin-top:8px}
+    .kv{grid-template-columns:1fr}
+    .kv dt{margin-top:6px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 返回论文速递</a>
+  <h1>DQ-1（大气一号）专栏</h1>
+  <div class="sub" id="sub">加载中…</div>
+
+  <section class="box" id="introBox" hidden>
+    <h2>卫星概况</h2>
+    <dl class="kv" id="kv"></dl>
+    <table><thead><tr><th>载荷</th><th>中文名</th><th>研制单位</th><th>用途</th></tr></thead><tbody id="payloads"></tbody></table>
+    <p id="dataNote"></p>
+    <p class="sub" id="methodNote"></p>
+  </section>
+
+  <section class="box" id="ovBox" hidden>
+    <h2>论文分类一览</h2>
+    <p class="sub">点一个类别直接跳到对应清单。</p>
+    <div class="ov" id="ov"></div>
+  </section>
+
+  <div class="panel">
+    <div class="bar"><div class="chips" id="cats" role="group" aria-label="类别"></div></div>
+    <div class="bar">
+      <input type="search" id="q" placeholder="搜索标题 / 作者 / 期刊 / 标签 / 说明，如 TCCON、电厂、Han" aria-label="搜索">
+      <button class="tog" id="coreOnly" aria-pressed="false">★ 只看重点</button>
+      <button class="tog" id="newOnly" aria-pressed="false" hidden>新增</button>
+      <select id="sort" aria-label="排列方式">
+        <option value="cat">按类别分组</option>
+        <option value="date">按日期（新→旧）</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+
+  <section id="dsSec" hidden>
+    <div class="cathead"><h2>数据集与在审工作</h2><p>这些工作的论文尚未正式发表，或本身就是数据产品；能看出各团队下一步在做什么。</p></div>
+    <div id="dsList"></div>
+  </section>
+
+  <footer class="foot">
+    ★ 重点：对碳通量反演或同化最值得先读的论文，属于主观判断。说明文字和标签由 Claude 根据标题与摘要整理，可能有误，以原文为准。专栏每天随主站自动检查新论文。
+    <span id="footUp"></span>
+  </footer>
+</div>
+<button class="top" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $ = id => document.getElementById(id);
+const S = {cat:"all", core:false, onlyNew:false, q:"", sort:"cat"};
+let D = {items:[], cats:[], datasets:[]}, CAT = {}, PREV = "";
+const store = {
+  get(k,d){ try{ const v=localStorage.getItem(k); return v===null?d:JSON.parse(v); }catch(e){ return d; } },
+  set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+function esc(s){ return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function doiOf(it){ return (it.url||"").replace(/^https?:\/\/(dx\.)?doi\.org\//i,""); }
+function isNew(it){ return PREV && (it.added||"") > PREV; }
+function toast(m){ const t=$("toast"); t.textContent=m; t.classList.add("show"); clearTimeout(toast._t); toast._t=setTimeout(()=>t.classList.remove("show"),1800); }
+async function copyText(s){ try{ await navigator.clipboard.writeText(s); toast("已复制"); }catch(e){ toast("浏览器不允许自动复制，请手动复制"); } }
+function cite(it){ return `${it.authors&&it.authors!=="—"?it.authors:"佚名"} (${(it.date||"").slice(0,4)}). ${it.title}. ${it.venue}. ${it.url}`; }
+
+function stripTags(h){ const t=document.createElement("div"); t.innerHTML=String(h).replace(/<jats:title>[\s\S]*?<\/jats:title>/gi,"").replace(/<\/(jats:)?p>/gi,"\n\n").replace(/<[^>]+>/g," "); return (t.textContent||"").replace(/[ \t]+/g," ").replace(/\n\s*\n+/g,"\n\n").trim(); }
+function fromInverted(inv){ const w=[]; for(const [k,ps] of Object.entries(inv||{})) for(const p of ps) w[p]=k; return w.filter(Boolean).join(" ").trim(); }
+async function fetchJSON(url,ms=9000){ const c=new AbortController(); const t=setTimeout(()=>c.abort(),ms); try{ const r=await fetch(url,{signal:c.signal}); if(!r.ok) return null; return await r.json(); } finally{ clearTimeout(t); } }
+async function getAbstract(it){
+  const doi=doiOf(it), key="atm_abs_"+doi.toLowerCase();
+  const cached=store.get(key,null); if(cached) return cached;
+  let res=null, net=0;
+  try{ const j=await fetchJSON("https://api.crossref.org/works/"+encodeURIComponent(doi)+"?mailto=atmos-digest@users.noreply.github.com");
+       const a=j&&j.message&&j.message.abstract; if(a){ const x=stripTags(a); if(x.length>40) res={text:x,src:"Crossref（出版方提交）"}; } }catch(e){ net++; }
+  if(!res){ try{ const j=await fetchJSON("https://api.openalex.org/works/https://doi.org/"+doi+"?select=abstract_inverted_index");
+       const x=j&&fromInverted(j.abstract_inverted_index); if(x&&x.length>40) res={text:x,src:"OpenAlex"}; }catch(e){ net++; } }
+  if(res){ store.set(key,res); return res; }
+  return net>=2?{err:"net"}:{err:"none"};
+}
+async function toggleAbs(btn){
+  const url=btn.dataset.abs, box=[...document.querySelectorAll("[data-absbox]")].find(b=>b.dataset.absbox===url); if(!box) return;
+  const open=!box.classList.contains("open"); box.classList.toggle("open",open); btn.setAttribute("aria-expanded",open); btn.textContent=open?"收起摘要":"摘要";
+  if(!open||box.dataset.loaded) return;
+  const it=D.items.find(x=>x.url===url); if(!it) return;
+  box.innerHTML='<span class="src">正在获取摘要…</span>';
+  const r=await getAbstract(it);
+  if(r.text){ box.innerHTML=esc(r.text).replace(/\n\n/g,"<br><br>")+`<div class="src">来源：${esc(r.src)} · 摘要版权归原作者 / 出版方</div>`; box.dataset.loaded="1"; }
+  else if(r.err==="net") box.innerHTML=`当前页面无法联网获取摘要，可以 <a href="${esc(it.url)}" target="_blank" rel="noopener">打开出版方页面</a>。`;
+  else { box.innerHTML=`没有找到公开摘要，可以 <a href="${esc(it.url)}" target="_blank" rel="noopener">打开出版方页面</a>。`; box.dataset.loaded="1"; }
+}
+
+function match(it){
+  if(S.core && !it.core) return false;
+  if(S.onlyNew && !isNew(it)) return false;
+  if(S.q){ const hay=[it.title,it.authors,it.venue,it.note,it.sub,(it.tags||[]).join(" "),doiOf(it),(CAT[it.cat]||{}).name].join(" ").toLowerCase();
+    if(!S.q.split(/\s+/).every(w=>hay.includes(w))) return false; }
+  return true;
+}
+function card(it){
+  return `<div class="item">
+    <div>${isNew(it)?'<span class="badge">新</span>':''}${it.core?'<span class="star" title="重点">★</span>':''}<a class="t" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+    <div class="acts">
+      <button class="ib" data-abs="${esc(it.url)}" aria-expanded="false">摘要</button>
+      <button class="ib" data-cite="${esc(it.url)}">复制引用</button>
+    </div>
+    <div class="meta">${esc(it.authors||"—")} · <i>${esc(it.venue)}</i> · ${esc(it.date||"")}${it.kind&&it.kind!=="期刊论文"?`<span class="jb">${esc(it.kind)}</span>`:""}</div>
+    ${it.note?`<div class="note">${esc(it.note)}</div>`:""}
+    <div class="tags">${(it.tags||[]).map(t=>`<button class="tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+    <div class="abs" data-absbox="${esc(it.url)}"></div>
+  </div>`;
+}
+function dsCard(it){
+  return `<div class="item">
+    <div><a class="t" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+    <div class="acts"></div>
+    <div class="meta">${esc(it.authors||"—")} · <i>${esc(it.venue)}</i> · ${esc(it.date||"")}<span class="jb ds">${esc(it.kind||"数据集")}</span></div>
+    ${it.note?`<div class="note">${esc(it.note)}</div>`:""}
+    <div class="tags">${(it.tags||[]).map(t=>`<button class="tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+  </div>`;
+}
+function renderCats(pool){
+  const n={all:pool.length}; for(const it of pool) n[it.cat]=(n[it.cat]||0)+1;
+  $("cats").innerHTML=[["all","全部"]].concat(D.cats.map(c=>[c.key,c.name])).map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${k===S.cat}">${esc(v)}<span class="n">${n[k]||0}</span></button>`).join("");
+}
+function render(){
+  const pool=D.items.filter(match);
+  renderCats(pool);
+  const view=S.cat==="all"?pool:pool.filter(it=>it.cat===S.cat);
+  $("count").textContent=`${view.length} 篇`+(view.length!==D.items.length?`（共 ${D.items.length} 篇）`:"");
+  if(!view.length){ $("list").innerHTML='<div class="empty">没有符合条件的论文。</div>'; }
+  else if(S.sort==="date"){
+    $("list").innerHTML=view.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")).map(card).join("");
+  } else {
+    let h="";
+    for(const c of D.cats){
+      const its=view.filter(it=>it.cat===c.key); if(!its.length) continue;
+      h+=`<div class="cathead" id="c-${c.key}"><h2>${esc(c.name)}<span class="gp">${esc(c.group||"")} · ${its.length} 篇</span></h2><p>${esc(c.desc||"")}</p></div>`;
+      const subs=[]; for(const it of its){ const s=it.sub||"其他"; if(!subs.includes(s)) subs.push(s); }
+      for(const s of subs){
+        const g=its.filter(it=>(it.sub||"其他")===s).sort((a,b)=>(b.core?1:0)-(a.core?1:0)||(b.date||"").localeCompare(a.date||""));
+        h+=`<div class="subhead">${esc(s)} · ${g.length}</div>`+g.map(card).join("");
+      }
+    }
+    $("list").innerHTML=h;
+  }
+  const ds=(D.datasets||[]).filter(it=>!S.q||[it.title,it.authors,it.note,(it.tags||[]).join(" ")].join(" ").toLowerCase().includes(S.q));
+  $("dsSec").hidden=!ds.length||S.core||S.onlyNew||(S.cat!=="all"); $("dsList").innerHTML=ds.map(dsCard).join("");
+}
+
+$("cats").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; S.cat=b.dataset.k; render(); });
+$("ov").addEventListener("click",e=>{ const b=e.target.closest("[data-go]"); if(!b) return; S.cat="all"; S.sort="cat"; $("sort").value="cat"; render(); const el=$("c-"+b.dataset.go); if(el) el.scrollIntoView(); });
+let qt; $("q").addEventListener("input",e=>{ clearTimeout(qt); qt=setTimeout(()=>{ S.q=e.target.value.trim().toLowerCase(); render(); },150); });
+$("coreOnly").addEventListener("click",()=>{ S.core=!S.core; $("coreOnly").setAttribute("aria-pressed",S.core); render(); });
+$("newOnly").addEventListener("click",()=>{ S.onlyNew=!S.onlyNew; $("newOnly").setAttribute("aria-pressed",S.onlyNew); render(); });
+$("sort").addEventListener("change",e=>{ S.sort=e.target.value; render(); });
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-abs]"), c=e.target.closest("[data-cite]"), t=e.target.closest("[data-tag]");
+  if(a){ toggleAbs(a); return; }
+  if(c){ const it=D.items.find(x=>x.url===c.dataset.cite); if(it) copyText(cite(it)); return; }
+  if(t){ $("q").value=t.dataset.tag; S.q=t.dataset.tag.toLowerCase(); render(); window.scrollTo({top:$("list").offsetTop-160}); }
+});
+window.addEventListener("scroll",()=>$("topBtn").classList.toggle("show",window.scrollY>800),{passive:true});
+$("topBtn").addEventListener("click",()=>window.scrollTo({top:0}));
+
+PREV=store.get("dq1_last_visit","");
+fetch("dq1.json",{cache:"no-store"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{
+  D=d; CAT=Object.fromEntries(d.cats.map(c=>[c.key,c]));
+  const up=(d.updated||"").replace("T"," ").slice(0,16);
+  const nNew=PREV?d.items.filter(isNew).length:0;
+  const co2=d.items.filter(i=>/^co2_/.test(i.cat)).length;
+  $("sub").innerHTML=`最近更新 <b>${esc(up)}</b>（美东）· 共 <b>${d.items.length}</b> 篇论文，其中 CO2 通道 <b>${co2}</b> 篇 · 数据集与在审工作 ${(d.datasets||[]).length} 项`+(nNew?` · 上次访问后新增 <b>${nNew}</b> 篇`:"");
+  if(nNew){ $("newOnly").hidden=false; $("newOnly").textContent=`新增 ${nNew}`; }
+  store.set("dq1_last_visit", d.items.reduce((m,i)=>(i.added||"")>m?i.added:m,""));
+  const I=d.intro||{};
+  $("kv").innerHTML=[["发射",I.launch],["轨道",I.orbit]].filter(x=>x[1]).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");
+  $("payloads").innerHTML=(I.payloads||[]).map(r=>`<tr>${r.map((x,i)=>i===0?`<td><b>${esc(x)}</b></td>`:`<td>${esc(x)}</td>`).join("")}</tr>`).join("");
+  $("dataNote").innerHTML=I.data?`<b>数据获取：</b>${esc(I.data)}`:"";
+  $("methodNote").textContent=I.method||"";
+  $("introBox").hidden=false;
+  const n={}; for(const it of d.items) n[it.cat]=(n[it.cat]||0)+1;
+  $("ov").innerHTML=d.cats.map(c=>`<button class="ovc" data-go="${c.key}"><div class="g">${esc(c.group||"")}</div><div class="nm">${esc(c.name)}</div><div class="num">${n[c.key]||0}</div></button>`).join("");
+  $("ovBox").hidden=false;
+  render();
+}).catch(()=>{ $("sub").textContent="数据加载失败，请刷新重试。"; });
+</script>
+</body>
+</html>

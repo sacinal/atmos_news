@@ -1,0 +1,2144 @@
+{
+ "updated": "2026-12-12T10:12:17-05:00",
+ "baseline": "2026-12-12",
+ "intro": {
+  "launch": "2022 年 4 月 16 日，太原卫星发射中心，长征四号丙",
+  "orbit": "太阳同步轨道，高度约 705 km，白天过赤道地方时约 13:30；轨道重复周期 51 天（来自国家卫星气象中心会议摘要，未见期刊论文核实）。重复周期指星下点轨迹严格重合的周期，不等于区域内的观测频率：按此轨道粗算，赤道上相邻轨迹约 54 km，宽约 1000 km 的区域一个周期内约有 18 条白天轨迹经过。",
+  "payloads": [
+   [
+    "ACDL",
+    "大气探测激光雷达",
+    "中科院上海光机所",
+    "1572 nm IPDA 测 XCO2（白天和夜间）；532 nm 高光谱分辨率与偏振通道测气溶胶和云"
+   ],
+   [
+    "POSP",
+    "高精度偏振扫描仪",
+    "中科院安徽光机所",
+    "410–2250 nm 偏振扫描，反演气溶胶，并为 DPC 交叉定标"
+   ],
+   [
+    "DPC",
+    "多角度偏振成像仪",
+    "中科院安徽光机所",
+    "多角度偏振成像，测气溶胶和云"
+   ],
+   [
+    "EMI-II",
+    "紫外高光谱大气成分探测仪",
+    "中科院安徽光机所",
+    "NO2、SO2、O3、HCHO 等痕量气体"
+   ],
+   [
+    "WSI",
+    "宽幅成像光谱仪",
+    "—",
+    "宽幅多光谱成像，气溶胶、地表参数"
+   ]
+  ],
+  "data": "官方数据经中国资源卫星应用中心数据服务平台（data.cresda.cn）申请，持相应许可的国内研究者免费，仅限国内。武大韩舸组在 Zenodo 发布了 L2B 单脉冲和 L3 逐日格点 XCO2（2022.06–2024.12），见下方「数据集与在审工作」。",
+  "method": "检索方法：OpenAlex 按题目与摘要检索 DQ-1、Daqi-1、大气环境监测卫星、AEMS、ACDL、POSP、EMI-II、DPC 等名称（2016 年以后），逐条人工筛选；只用高分五号02星的论文、审稿记录和数据集未计入论文数。只收在知网、没有英文元数据的中文论文可能遗漏。"
+ },
+ "cats": [
+  {
+   "key": "co2_pre",
+   "name": "发射前：ACDL 设计与机载原型",
+   "group": "CO2 通道",
+   "desc": "卫星发射（2022 年 4 月）之前的工作：星载 IPDA 激光雷达的性能评估、定标方法、机载样机试验，以及 532 nm 高光谱通道的仿真预研。想了解仪器原理和误差来源从这里看。"
+  },
+  {
+   "key": "co2_ret",
+   "name": "XCO2 反演、产品与验证",
+   "group": "CO2 通道",
+   "desc": "在轨数据的 XCO2 反演算法、误差特性（随机误差、水汽、平均策略、云顶回波）、全球产品与 TCCON/OCO-2 对比，以及制图融合。做同化前必须读，观测误差协方差 R 的设定主要靠这一类。"
+  },
+  {
+   "key": "co2_app",
+   "name": "CO2 排放与通量应用",
+   "group": "CO2 通道",
+   "desc": "用 DQ-1 XCO2 估算排放或通量：电厂点源（高斯烟羽）、城市排放（WRF-STILT 贝叶斯反演）、海洋。截至目前，还没有把 DQ-1 同化进区域或全球通量反演系统的已发表工作。"
+  },
+  {
+   "key": "aer",
+   "name": "气溶胶与云（ACDL 532 nm）",
+   "group": "气溶胶通道",
+   "desc": "ACDL 的 532 nm 高光谱分辨率与偏振通道：定标、数据处理、气溶胶与云反演、野火烟和沙尘、边界层高度，以及把 ACDL 当真值去验证其他卫星的工作。"
+  },
+  {
+   "key": "eng",
+   "name": "卫星与载荷工程、综述",
+   "group": "平台",
+   "desc": "激光器、热控、视轴监测、姿态控制等工程论文，以及载荷总体介绍和中国环境卫星体系综述。"
+  },
+  {
+   "key": "dpc",
+   "name": "DPC 多角度偏振成像仪",
+   "group": "其他载荷",
+   "desc": "DPC 在轨定标与气溶胶反演。"
+  },
+  {
+   "key": "posp",
+   "name": "POSP 偏振扫描仪",
+   "group": "其他载荷",
+   "desc": "POSP 的偏振定标与气溶胶反演；同型仪器也装在高分五号02星上，只用高分五号02星的论文未计入。"
+  },
+  {
+   "key": "emi",
+   "name": "EMI-II 痕量气体",
+   "group": "其他载荷",
+   "desc": "EMI-II 紫外–可见高光谱仪的 NO2、甲醛、臭氧、吸收性气溶胶反演；常与高分五号02星的同型仪器联用。"
+  },
+  {
+   "key": "wsi",
+   "name": "WSI 宽幅成像仪",
+   "group": "其他载荷",
+   "desc": "宽幅成像仪的几何与色彩校正、气溶胶光学厚度、PM2.5、地表与海表温度反演。"
+  },
+  {
+   "key": "land",
+   "name": "陆表：测高与森林",
+   "group": "其他",
+   "desc": "利用激光雷达测地表高程和森林冠层结构。"
+  }
+ ],
+ "items": [
+  {
+   "date": "2024-03-11",
+   "title": "Airborne atmospheric carbon dioxide measurement using 1.5 µm laser double-pulse IPDA lidar over a desert area",
+   "authors": "Fan et al.",
+   "venue": "Applied Optics",
+   "url": "https://doi.org/10.1364/ao.507905",
+   "cat": "co2_pre",
+   "sub": "机载原型试验",
+   "tags": [
+    "机载IPDA",
+    "沙漠",
+    "1.57 µm"
+   ],
+   "note": "用 1.57 µm 双脉冲 IPDA 机载样机在沙漠区测 CO2 柱浓度，验证星载方案",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-01-01",
+   "title": "基于机载高光谱分辨率激光雷达的气溶胶分类研究",
+   "authors": "Yao et al.",
+   "venue": "Acta Optica Sinica（光学学报）",
+   "url": "https://doi.org/10.3788/aos230519",
+   "cat": "co2_pre",
+   "sub": "高光谱分辨率通道预研",
+   "tags": [
+    "机载HSRL",
+    "气溶胶分类"
+   ],
+   "note": "基于机载高光谱分辨率激光雷达的气溶胶分类方法",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2022-09-12",
+   "title": "Calibration experiments based on a CO2 absorption cell for the 1.57-µm spaceborne IPDA LIDAR",
+   "authors": "Xia et al.",
+   "venue": "Optics Express",
+   "url": "https://doi.org/10.1364/oe.463617",
+   "cat": "co2_pre",
+   "sub": "仪器定标与性能",
+   "tags": [
+    "吸收池定标",
+    "IPDA"
+   ],
+   "note": "用 CO2 吸收池对 1.57 µm 星载 IPDA 做定标实验",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2022-10-19",
+   "title": "Monitoring of Atmospheric Carbon Dioxide over a Desert Site Using Airborne and Ground Measurements",
+   "authors": "Wang et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs14205224",
+   "cat": "co2_pre",
+   "sub": "机载原型试验",
+   "tags": [
+    "机载+地面",
+    "沙漠站"
+   ],
+   "note": "机载与地面同步观测沙漠站 CO2，检验 IPDA 测量",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2022-01-04",
+   "title": "Simulation and retrieval for spaceborne aerosol and cloud high spectral resolution lidar of China",
+   "authors": "Mao et al.",
+   "venue": "Science China Earth Sciences",
+   "url": "https://doi.org/10.1007/s11430-021-9842-x",
+   "cat": "co2_pre",
+   "sub": "高光谱分辨率通道预研",
+   "tags": [
+    "HSRL仿真",
+    "气溶胶与云"
+   ],
+   "note": "星载气溶胶–云高光谱分辨率激光雷达的仿真与反演",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2022-09-16",
+   "title": "Study on the Impact of the Doppler Shift for CO2 Lidar Remote Sensing",
+   "authors": "Cao et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs14184620",
+   "cat": "co2_pre",
+   "sub": "仪器定标与性能",
+   "tags": [
+    "多普勒频移",
+    "误差分析"
+   ],
+   "note": "卫星运动引起的多普勒频移对 CO2 激光雷达的影响",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2021-01-01",
+   "title": "Design of Inversion Procedure for the Airborne CO2-IPDA LIDAR: A Preliminary Study",
+   "authors": "Xiang et al.",
+   "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+   "url": "https://doi.org/10.1109/jstars.2021.3127564",
+   "cat": "co2_pre",
+   "sub": "机载原型试验",
+   "tags": [
+    "机载IPDA",
+    "反演流程"
+   ],
+   "note": "机载 CO2-IPDA 激光雷达反演流程设计",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2021-05-20",
+   "title": "Performance Improvement of Spaceborne Carbon Dioxide Detection IPDA LIDAR Using Linearty Optimized Amplifier of Photo-Detector",
+   "authors": "Zhu et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs13102007",
+   "cat": "co2_pre",
+   "sub": "仪器定标与性能",
+   "tags": [
+    "探测器",
+    "线性度"
+   ],
+   "note": "优化光电探测器放大器线性度以提升星载 IPDA 精度",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2021-05-08",
+   "title": "Quantifying CO2 Uptakes Over Oceans Using LIDAR: A Tentative Experiment in Bohai Bay",
+   "authors": "Shi et al.",
+   "venue": "Geophysical Research Letters",
+   "url": "https://doi.org/10.1029/2020gl091160",
+   "cat": "co2_pre",
+   "sub": "机载原型试验",
+   "tags": [
+    "海洋碳吸收",
+    "渤海湾",
+    "机载"
+   ],
+   "note": "用机载激光雷达估算渤海湾海洋 CO2 吸收的尝试",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2020-03-18",
+   "title": "Denoising the space-borne high-spectral-resolution lidar signal with block-matching and 3D filtering",
+   "authors": "Zheng et al.",
+   "venue": "Applied Optics",
+   "url": "https://doi.org/10.1364/ao.385469",
+   "cat": "co2_pre",
+   "sub": "高光谱分辨率通道预研",
+   "tags": [
+    "去噪",
+    "BM3D"
+   ],
+   "note": "用块匹配三维滤波给星载 HSRL 信号去噪",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2020-10-17",
+   "title": "High-Precision CO2 Column Length Analysis on the Basis of a 1.57-μm Dual-Wavelength IPDA Lidar",
+   "authors": "Ma et al.",
+   "venue": "Sensors",
+   "url": "https://doi.org/10.3390/s20205887",
+   "cat": "co2_pre",
+   "sub": "仪器定标与性能",
+   "tags": [
+    "测距",
+    "1.57 µm"
+   ],
+   "note": "1.57 µm 双波长 IPDA 的高精度 CO2 柱长度分析",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2020-08-10",
+   "title": "Performance Evaluation of Spaceborne Integrated Path Differential Absorption Lidar for Carbon Dioxide Detection at 1572 nm",
+   "authors": "Wang et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs12162570",
+   "cat": "co2_pre",
+   "sub": "仪器定标与性能",
+   "tags": [
+    "性能评估",
+    "1572 nm"
+   ],
+   "note": "1572 nm 星载 IPDA 测 CO2 的性能评估",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2019-11-19",
+   "title": "Inversion algorithm validation of 1.57-μm double-pulse IPDA lidar for atmospheric CO2 measurement",
+   "authors": "Zhu et al.",
+   "venue": "Optical Design and Testing",
+   "url": "https://doi.org/10.1117/12.2538811",
+   "cat": "co2_pre",
+   "sub": "机载原型试验",
+   "tags": [
+    "反演算法",
+    "双脉冲"
+   ],
+   "note": "1.57 µm 双脉冲 IPDA 反演算法的验证",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2019-03-27",
+   "title": "Performance estimation of space-borne high-spectral-resolution lidar for cloud and aerosol optical properties at 532 nm",
+   "authors": "Liu et al.",
+   "venue": "Optics Express",
+   "url": "https://doi.org/10.1364/oe.27.00a481",
+   "cat": "co2_pre",
+   "sub": "高光谱分辨率通道预研",
+   "tags": [
+    "性能评估",
+    "532 nm"
+   ],
+   "note": "532 nm 星载高光谱分辨率激光雷达测云和气溶胶的性能估计",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2018-06-21",
+   "title": "Feasibility Study on Measuring Atmospheric CO2 in Urban Areas Using Spaceborne CO2-IPDA LIDAR",
+   "authors": "Han et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs10070985",
+   "cat": "co2_pre",
+   "sub": "仪器定标与性能",
+   "tags": [
+    "城市CO2",
+    "可行性"
+   ],
+   "note": "星载 CO2-IPDA 测城市 CO2 的可行性研究",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2017-07-26",
+   "title": "Performance Evaluation for China’s Planned CO2-IPDA",
+   "authors": "Han et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs9080768",
+   "cat": "co2_pre",
+   "sub": "仪器定标与性能",
+   "tags": [
+    "性能评估",
+    "发射前"
+   ],
+   "note": "中国规划中的星载 CO2-IPDA 性能评估（最早的系统评估）",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Assessing the consistency of XCO2 products from DQ-1 ACDL and passive satellites using a unified comparison framework",
+   "authors": "Wang et al.",
+   "venue": "Atmospheric Chemistry and Physics",
+   "url": "https://doi.org/10.5194/acp-26-14793-2026",
+   "cat": "co2_ret",
+   "sub": "产品验证与对比",
+   "tags": [
+    "OCO-2/OCO-3",
+    "GOSAT",
+    "一致性"
+   ],
+   "note": "DQ-1 与 OCO-2/3、GOSAT/GOSAT-2 的 XCO2 统一框架对比（2022.06–2024.12）",
+   "core": true,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-02",
+   "title": "Estimating monthly China XCO2 based on DQ-1 data and spatiotemporal heterogeneous filtering model",
+   "authors": "Zhu et al.",
+   "venue": "International Journal of Digital Earth",
+   "url": "https://doi.org/10.1080/17538947.2026.2668778",
+   "cat": "co2_ret",
+   "sub": "制图与数据融合",
+   "tags": [
+    "中国",
+    "月均XCO2",
+    "填补"
+   ],
+   "note": "用时空异质滤波模型由 DQ-1 估算中国月均 XCO2",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "Evaluation and Verification of Different Characterization Methods of Echo Signal for the AEMS/ACDL",
+   "authors": "Ai et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3673094",
+   "cat": "co2_ret",
+   "sub": "反演算法与误差",
+   "tags": [
+    "回波信号",
+    "表征方法"
+   ],
+   "note": "ACDL 回波信号不同表征方法的评估与验证",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-07-10",
+   "title": "Improved DQ-1 spaceborne IPDA lidar XCO2 retrieval accuracy by an enhanced inversion and post-processing framework",
+   "authors": "Gang et al.",
+   "venue": "Conference on Space, Atmosphere, Marine, and Environmental Optics (SAME)",
+   "url": "https://doi.org/10.1117/12.3118118",
+   "cat": "co2_ret",
+   "sub": "反演算法与误差",
+   "tags": [
+    "反演改进",
+    "后处理"
+   ],
+   "note": "改进反演与后处理框架，提高 DQ-1 XCO2 精度",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-07-14",
+   "title": "Random Error and Averaging Strategies for XCO2 Observations from Spaceborne IPDA Lidar Onboard DQ-1 Satellite",
+   "authors": "Fan et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-3759",
+   "cat": "co2_ret",
+   "sub": "反演算法与误差",
+   "tags": [
+    "随机误差",
+    "平均策略"
+   ],
+   "note": "DQ-1 XCO2 的随机误差与沿轨平均策略（关系到同化时观测误差怎么设）",
+   "core": true,
+   "kind": "预印本",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Uncertainty-aware XCO2 mapping over China through adaptive fusion of multi-source satellite observations",
+   "authors": "Li et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-5998",
+   "cat": "co2_ret",
+   "sub": "制图与数据融合",
+   "tags": [
+    "中国",
+    "多源融合",
+    "不确定性"
+   ],
+   "note": "多卫星自适应融合制作中国 XCO2 分布图，含不确定性",
+   "core": false,
+   "kind": "预印本",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-08-12",
+   "title": "First global XCO2 observations from spaceborne lidar: methodology and initial result",
+   "authors": "Han et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2025.114954",
+   "cat": "co2_ret",
+   "sub": "产品验证与对比",
+   "tags": [
+    "全球首个产品",
+    "方法"
+   ],
+   "note": "第一个全球星载激光雷达 XCO2 观测：方法与初步结果（武大）",
+   "core": true,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-05-01",
+   "title": "Measurement of the global surface reflectance at 1572 nm using spaceborne aerosol and carbon dioxide detection lidar",
+   "authors": "Chen et al.",
+   "venue": "Applied Physics B",
+   "url": "https://doi.org/10.1007/s00340-025-08473-4",
+   "cat": "co2_ret",
+   "sub": "反演算法与误差",
+   "tags": [
+    "地表反射率",
+    "1572 nm"
+   ],
+   "note": "用 ACDL 测全球 1572 nm 地表反射率",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-03-18",
+   "title": "The calibration and validation of XCO2 measured by Lidar onboard DQ-1",
+   "authors": "Zhang et al.",
+   "venue": "EGU General Assembly Conference Abstracts",
+   "url": "https://doi.org/10.5194/egusphere-egu25-14705",
+   "cat": "co2_ret",
+   "sub": "产品验证与对比",
+   "tags": [
+    "定标验证",
+    "气象局"
+   ],
+   "note": "国家卫星气象中心的 DQ-1 XCO2 定标与验证（会议摘要）",
+   "core": false,
+   "kind": "会议摘要",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-01-01",
+   "title": "基于卡尔曼平滑算法重建高时空分辨率星载IPDA激光雷达XCO2观测的方法研究",
+   "authors": "Fan et al.",
+   "venue": "Acta Optica Sinica（光学学报）",
+   "url": "https://doi.org/10.3788/aos241804",
+   "cat": "co2_ret",
+   "sub": "制图与数据融合",
+   "tags": [
+    "卡尔曼平滑",
+    "高分辨率"
+   ],
+   "note": "用卡尔曼平滑重建高时空分辨率 XCO2 观测",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-01-01",
+   "title": "大气环境监测卫星二氧化碳探测激光雷达研究进展及应用展望（特邀）",
+   "authors": "Bu et al.",
+   "venue": "Acta Optica Sinica（光学学报）",
+   "url": "https://doi.org/10.3788/aos251157",
+   "cat": "co2_ret",
+   "sub": "综述",
+   "tags": [
+    "综述",
+    "特邀"
+   ],
+   "note": "大气环境监测卫星 CO2 激光雷达研究进展与应用展望（入门首选）",
+   "core": true,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-01-01",
+   "title": "Averaging Scheme for the Aerosol and Carbon Detection LiDAR Onboard DaQi-1 Satellite",
+   "authors": "Cao et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2024.3380639",
+   "cat": "co2_ret",
+   "sub": "反演算法与误差",
+   "tags": [
+    "平均方案",
+    "信噪比"
+   ],
+   "note": "ACDL 沿轨平均方案",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-10-21",
+   "title": "Development of China's atmospheric environment monitoring satellite CO2 IPDA lidar retrieval algorithm based on airborne campaigns",
+   "authors": "Wang et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2024.114473",
+   "cat": "co2_ret",
+   "sub": "反演算法与误差",
+   "tags": [
+    "反演算法",
+    "机载试验"
+   ],
+   "note": "基于机载试验发展的 ACDL CO2 业务反演算法（光机所）",
+   "core": true,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-12-18",
+   "title": "Evaluating the impact of water vapor for aerosol and carbon dioxide detection lidar CO2 measurement onboard the atmospheric environment monitoring satellite",
+   "authors": "Chen et al.",
+   "venue": "Optics Express",
+   "url": "https://doi.org/10.1364/oe.546903",
+   "cat": "co2_ret",
+   "sub": "反演算法与误差",
+   "tags": [
+    "水汽",
+    "干扰校正"
+   ],
+   "note": "水汽对 ACDL CO2 测量的影响评估",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-11-29",
+   "title": "Measurement of CO2 Column Concentration Above Cloud Tops With a Spaceborne IPDA Lidar",
+   "authors": "Mao et al.",
+   "venue": "Geophysical Research Letters",
+   "url": "https://doi.org/10.1029/2024gl113309",
+   "cat": "co2_ret",
+   "sub": "反演算法与误差",
+   "tags": [
+    "云顶回波",
+    "部分柱"
+   ],
+   "note": "利用云顶回波测云上 CO2 柱浓度，多云区也能出数据",
+   "core": true,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-05-30",
+   "title": "Preliminary analysis of global column-averaged CO2 concentration data from the spaceborne aerosol and carbon dioxide detection lidar onboard AEMS",
+   "authors": "Fan et al.",
+   "venue": "Optics Express",
+   "url": "https://doi.org/10.1364/oe.517736",
+   "cat": "co2_ret",
+   "sub": "产品验证与对比",
+   "tags": [
+    "全球XCO2",
+    "初步分析"
+   ],
+   "note": "ACDL 全球 XCO2 数据的初步分析（光机所）",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-01-01",
+   "title": "Validation Method for Spaceborne IPDA LIDAR XCO2 Products via TCCON",
+   "authors": "Zhang et al.",
+   "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+   "url": "https://doi.org/10.1109/jstars.2024.3418028",
+   "cat": "co2_ret",
+   "sub": "产品验证与对比",
+   "tags": [
+    "TCCON",
+    "验证方法"
+   ],
+   "note": "用 TCCON 验证星载 IPDA XCO2 的方法（考虑权重函数差异）",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-01-01",
+   "title": "大气环境监测卫星星载IPDA激光雷达的大气二氧化碳柱浓度反演及多源数据对比验证",
+   "authors": "Lai et al.",
+   "venue": "Acta Optica Sinica（光学学报）",
+   "url": "https://doi.org/10.3788/aos231797",
+   "cat": "co2_ret",
+   "sub": "产品验证与对比",
+   "tags": [
+    "TCCON",
+    "OCO-2",
+    "CarbonTracker"
+   ],
+   "note": "XCO2 反演并与 TCCON、OCO-2、CarbonTracker 对比",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-07-01",
+   "title": "A XCO Retrieval Algorithm Coupled Spatial Correlation for the Aerosol and Carbon Detection Lidar",
+   "authors": "Pei et al.",
+   "venue": "Atmospheric Environment",
+   "url": "https://doi.org/10.1016/j.atmosenv.2023.119933",
+   "cat": "co2_ret",
+   "sub": "反演算法与误差",
+   "tags": [
+    "空间相关",
+    "反演算法"
+   ],
+   "note": "耦合空间相关性的 ACDL XCO2 反演算法",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-09-25",
+   "title": "Active CO2 lidar extends satellite monitoring of urban fossil-fuel CO2 emissions to high-aerosol cities",
+   "authors": "Huang et al.",
+   "venue": "International Journal of Applied Earth Observation and Geoinformation",
+   "url": "https://doi.org/10.1016/j.jag.2026.105606",
+   "cat": "co2_app",
+   "sub": "城市排放",
+   "tags": [
+    "城市",
+    "高气溶胶",
+    "NO2比值"
+   ],
+   "note": "主动激光雷达把城市化石燃料排放监测扩展到高气溶胶城市",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-06-17",
+   "title": "Active and passive satellite observations coupled with carbon–nitrogen synergy for urban fossil fuel CO2 emissions monitoring",
+   "authors": "Yi et al.",
+   "venue": "Atmospheric Chemistry and Physics",
+   "url": "https://doi.org/10.5194/acp-26-8475-2026",
+   "cat": "co2_app",
+   "sub": "城市排放",
+   "tags": [
+    "城市",
+    "WRF-STILT",
+    "贝叶斯反演"
+   ],
+   "note": "主被动观测 + 碳氮协同，WRF-STILT 贝叶斯反演城市排放",
+   "core": true,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "Estimations of Wind Direction and CO2 Emissions From Power Plants With DaQi-1 Satellite",
+   "authors": "Cao et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3669000",
+   "cat": "co2_app",
+   "sub": "电厂与点源",
+   "tags": [
+    "电厂",
+    "风向",
+    "烟羽"
+   ],
+   "note": "用烟羽偏度判断风向并估算电厂排放",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-03-13",
+   "title": "Inventory-Free Inversion of Urban ffCO₂ Emissions Using Combined Observations from Sentinel-5P and DQ-1",
+   "authors": "Yi et al.",
+   "venue": "EGU General Assembly Conference Abstracts",
+   "url": "https://doi.org/10.5194/egusphere-egu26-2069",
+   "cat": "co2_app",
+   "sub": "城市排放",
+   "tags": [
+    "城市",
+    "Sentinel-5P",
+    "无清单反演"
+   ],
+   "note": "结合 Sentinel-5P 与 DQ-1 的无先验清单城市排放反演（会议摘要）",
+   "core": false,
+   "kind": "会议摘要",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-06-29",
+   "title": "Spatial resolution versus precision in CO2 point-source emission retrievals from the DQ-1 spaceborne lidar",
+   "authors": "Zhang et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-3007",
+   "cat": "co2_app",
+   "sub": "电厂与点源",
+   "tags": [
+    "点源",
+    "分辨率与精度",
+    "高斯烟羽"
+   ],
+   "note": "点源排放反演中空间分辨率与精度的权衡",
+   "core": false,
+   "kind": "预印本",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "基于星载IPDA激光雷达与多源数据的北极海表二氧化碳分压估算（特邀）",
+   "authors": "Chen et al.",
+   "venue": "Acta Optica Sinica（光学学报）",
+   "url": "https://doi.org/10.3788/aos252039",
+   "cat": "co2_app",
+   "sub": "海洋",
+   "tags": [
+    "北极",
+    "海表pCO2"
+   ],
+   "note": "星载 IPDA 加多源数据估算北极海表 CO2 分压",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-07-15",
+   "title": "Estimating strong point CO2 emissions by combining spaceborne IPDA lidar and HSRL",
+   "authors": "Cheng et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2025.114898",
+   "cat": "co2_app",
+   "sub": "电厂与点源",
+   "tags": [
+    "点源",
+    "IPDA+HSRL"
+   ],
+   "note": "联合 CO2 通道与气溶胶通道估算强点源排放",
+   "core": true,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-07-03",
+   "title": "Estimation of diurnal emissions of CO2 from thermal power plants using spaceborne integrated path differential absorption (IPDA) lidar",
+   "authors": "Zhang et al.",
+   "venue": "Atmospheric Chemistry and Physics",
+   "url": "https://doi.org/10.5194/acp-25-6725-2025",
+   "cat": "co2_app",
+   "sub": "电厂与点源",
+   "tags": [
+    "电厂",
+    "昼夜排放",
+    "高斯烟羽"
+   ],
+   "note": "用二维高斯烟羽模型估算火电厂昼夜排放，含夜间观测",
+   "core": true,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-10-24",
+   "title": "Urban Area Observing System (UAOS) simulation experiment using DQ-1 total column concentration observations",
+   "authors": "Yi et al.",
+   "venue": "Atmospheric Chemistry and Physics",
+   "url": "https://doi.org/10.5194/acp-25-13687-2025",
+   "cat": "co2_app",
+   "sub": "城市排放",
+   "tags": [
+    "OSSE",
+    "北京",
+    "WRF-STILT"
+   ],
+   "note": "北京城市观测系统模拟实验（伪观测）",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-08-15",
+   "title": "Quantifying CO2 emissions of power plants with Aerosols and Carbon Dioxide Lidar onboard DQ-1",
+   "authors": "Han et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2024.114368",
+   "cat": "co2_app",
+   "sub": "电厂与点源",
+   "tags": [
+    "电厂",
+    "首次实测"
+   ],
+   "note": "用 ACDL 实测数据定量电厂排放（武大）",
+   "core": true,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-07-06",
+   "title": "Quantifying strong point sources emissions of CO2 using spaceborne LiDAR: Method development and potential analysis",
+   "authors": "Shi et al.",
+   "venue": "Energy Conversion and Management",
+   "url": "https://doi.org/10.1016/j.enconman.2023.117346",
+   "cat": "co2_app",
+   "sub": "电厂与点源",
+   "tags": [
+    "点源",
+    "方法与潜力"
+   ],
+   "note": "星载激光雷达估算强点源排放的方法与潜力（发射后首篇）",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-07-23",
+   "title": "ACDL/DQ-1 calibration algorithms. Part II: daytime 532 nm polarization and high-spectral-resolution channels",
+   "authors": "Meng et al.",
+   "venue": "Applied Optics",
+   "url": "https://doi.org/10.1364/ao.604963",
+   "cat": "aer",
+   "sub": "定标与数据处理",
+   "tags": [
+    "定标",
+    "白天"
+   ],
+   "note": "ACDL 532 nm 偏振和高光谱通道定标（白天，Part II）",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-05-29",
+   "title": "ACDL/DQ-1 measurements of global cloud heights and geometric thickness: results and intercomparison with CALIOP products",
+   "authors": "Zhang et al.",
+   "venue": "International Journal of Remote Sensing",
+   "url": "https://doi.org/10.1080/01431161.2026.2680266",
+   "cat": "aer",
+   "sub": "云",
+   "tags": [
+    "云高",
+    "云厚",
+    "CALIOP对比"
+   ],
+   "note": "全球云高和几何厚度，与 CALIOP 对比",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-04-01",
+   "title": "Detection of Arctic sea fog using FY-3D/MERSI-II multispectral imagery during the summer",
+   "authors": "Dai et al.",
+   "venue": "GIScience & Remote Sensing",
+   "url": "https://doi.org/10.1080/15481603.2026.2653122",
+   "cat": "aer",
+   "sub": "用 ACDL 作验证",
+   "tags": [
+    "海雾",
+    "北极",
+    "FY-3D"
+   ],
+   "note": "用 FY-3D/MERSI-II 识别北极海雾，以 ACDL 观测作真值标签",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-07-29",
+   "title": "Development of spaceborne high-spectral-resolution lidar retrieval algorithm for ACDL/DQ-1 aerosols and clouds observation: improvements and analysis",
+   "authors": "Dai et al.",
+   "venue": "GIScience & Remote Sensing",
+   "url": "https://doi.org/10.1080/15481603.2026.2702220",
+   "cat": "aer",
+   "sub": "定标与数据处理",
+   "tags": [
+    "反演算法",
+    "改进"
+   ],
+   "note": "ACDL 气溶胶与云反演算法的改进",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-08-07",
+   "title": "Global cloud phase monitoring from FY-3G multi-angle polarimetric observations using the new MAPLE-CP framework with independent multi-site lidar validation",
+   "authors": "Wang et al.",
+   "venue": "International Journal of Applied Earth Observation and Geoinformation",
+   "url": "https://doi.org/10.1016/j.jag.2026.105512",
+   "cat": "aer",
+   "sub": "用 ACDL 作验证",
+   "tags": [
+    "云相态",
+    "FY-3G",
+    "激光雷达验证"
+   ],
+   "note": "FY-3G 云顶相态反演，以 ACDL 云顶观测作训练标签",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-08-06",
+   "title": "Linear-Fitting calibration algorithm for Aerosol-Cloud detection channels at 532 nm of the DQ-1/ACDL",
+   "authors": "Mao et al.",
+   "venue": "International Journal of Applied Earth Observation and Geoinformation",
+   "url": "https://doi.org/10.1016/j.jag.2026.105504",
+   "cat": "aer",
+   "sub": "定标与数据处理",
+   "tags": [
+    "定标",
+    "532 nm"
+   ],
+   "note": "ACDL 532 nm 通道的线性拟合定标算法",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Measurement Report: Lidar observations of Canadian wildfire smoke transported to East Asia in June 2025",
+   "authors": "Liu et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-6287",
+   "cat": "aer",
+   "sub": "气溶胶应用",
+   "tags": [
+    "野火烟",
+    "加拿大",
+    "东亚"
+   ],
+   "note": "2025 年加拿大野火烟传输到东亚的激光雷达观测",
+   "core": false,
+   "kind": "预印本",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-02-18",
+   "title": "Measurements of the cirrus clouds color ratio from the spaceborne aerosol and carbon dioxide detection lidar onboard DQ-1",
+   "authors": "Bi et al.",
+   "venue": "Applied Optics",
+   "url": "https://doi.org/10.1364/ao.588338",
+   "cat": "aer",
+   "sub": "云",
+   "tags": [
+    "卷云",
+    "色比"
+   ],
+   "note": "星载测卷云色比",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "Multiscale Aerosol–Cloud Classification Algorithm of the DQ-1/ACDL",
+   "authors": "Zuo et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3740501",
+   "cat": "aer",
+   "sub": "气溶胶反演与验证",
+   "tags": [
+    "气溶胶–云分类",
+    "多尺度"
+   ],
+   "note": "多尺度气溶胶–云分类算法",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Quality Consistency Assessment among MODIS, MERSI, and VIIRS Cloud Mask Products using China’s Space-borne Lidar ACDL",
+   "authors": "Chen et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-6224",
+   "cat": "aer",
+   "sub": "用 ACDL 作验证",
+   "tags": [
+    "云掩膜",
+    "MODIS/MERSI/VIIRS"
+   ],
+   "note": "用 ACDL 评估三种被动云掩膜产品",
+   "core": false,
+   "kind": "预印本",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-05-09",
+   "title": "Quantifying Discrepancies Between Spaceborne and Ground-Based Lidar Aerosol Vertical Profiles over Coastal Sea–Land Transition Zones",
+   "authors": "Zhang et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs18101491",
+   "cat": "aer",
+   "sub": "气溶胶反演与验证",
+   "tags": [
+    "海陆过渡区",
+    "地基对比"
+   ],
+   "note": "海陆过渡区星载与地基气溶胶廓线差异",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-09-25",
+   "title": "Retrieving near-global planetary boundary layer height from the China's DQ-1/ACDL measurements",
+   "authors": "Chen et al.",
+   "venue": "Atmospheric Research",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109365",
+   "cat": "aer",
+   "sub": "气溶胶应用",
+   "tags": [
+    "边界层高度",
+    "全球"
+   ],
+   "note": "由 ACDL 反演近全球边界层高度",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-07-01",
+   "title": "ST‐AeroClassifier: A Lidar‐Based Aerosol Classification Framework Based on a Comprehensive Optical Property Database",
+   "authors": "Xi et al.",
+   "venue": "Journal of Geophysical Research Atmospheres",
+   "url": "https://doi.org/10.1029/2026jd046387",
+   "cat": "aer",
+   "sub": "气溶胶反演与验证",
+   "tags": [
+    "气溶胶分类",
+    "光学数据库"
+   ],
+   "note": "基于光学性质数据库的气溶胶分类框架",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-07-10",
+   "title": "Synergistic active remote sensing of aerosol vertical structure over the Qinghai region",
+   "authors": "Shi et al.",
+   "venue": "Conference on Space, Atmosphere, Marine, and Environmental Optics (SAME)",
+   "url": "https://doi.org/10.1117/12.3118276",
+   "cat": "aer",
+   "sub": "气溶胶应用",
+   "tags": [
+    "青海",
+    "主动遥感协同"
+   ],
+   "note": "青海地区气溶胶垂直结构的主动遥感协同观测",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "This Is APEX: An Active–Passive Remote Sensing Fusion Algorithm for 3-Dimensional Aerosol Extinction Coefficient Mapping and Regional Planetary Boundary Layer Height Estimation",
+   "authors": "Xu et al.",
+   "venue": "Journal of Remote Sensing",
+   "url": "https://doi.org/10.34133/remotesensing.1051",
+   "cat": "aer",
+   "sub": "气溶胶应用",
+   "tags": [
+    "三维消光",
+    "主被动融合"
+   ],
+   "note": "主被动融合绘制三维气溶胶消光和区域边界层高度",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "Well-Posed Global 3-D Retrieval of Background Aerosol Optical Properties From the DQ-1/ACDL",
+   "authors": "Dai et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3670839",
+   "cat": "aer",
+   "sub": "气溶胶反演与验证",
+   "tags": [
+    "背景气溶胶",
+    "三维反演"
+   ],
+   "note": "全球三维背景气溶胶光学性质反演",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-05-08",
+   "title": "ACDL/DQ-1 calibration algorithms – Part 1: Nighttime 532 nm polarization and the high-spectral-resolution channel",
+   "authors": "Meng et al.",
+   "venue": "Atmospheric Measurement Techniques",
+   "url": "https://doi.org/10.5194/amt-18-2021-2025",
+   "cat": "aer",
+   "sub": "定标与数据处理",
+   "tags": [
+    "定标",
+    "夜间"
+   ],
+   "note": "ACDL 532 nm 偏振和高光谱通道定标（夜间，Part 1）",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-10-15",
+   "title": "Aerosol-cloud layer detection algorithm of the DQ-1/ACDL",
+   "authors": "Mao et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2025.115068",
+   "cat": "aer",
+   "sub": "气溶胶反演与验证",
+   "tags": [
+    "层检测",
+    "气溶胶–云"
+   ],
+   "note": "ACDL 气溶胶–云层检测算法",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-01-01",
+   "title": "Background Signal Characterization Analysis for ACDL/DQ-1 at Multichannel of 532 nm",
+   "authors": "Meng et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2025.3573939",
+   "cat": "aer",
+   "sub": "定标与数据处理",
+   "tags": [
+    "背景信号",
+    "532 nm"
+   ],
+   "note": "532 nm 多通道背景信号特征分析",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-06-21",
+   "title": "Calculation of near-surface atmospheric particulate matter (PM2.5) concentrations in China with the use of ACDL/DQ-1",
+   "authors": "Zhang et al.",
+   "venue": "Atmospheric Research",
+   "url": "https://doi.org/10.1016/j.atmosres.2025.108299",
+   "cat": "aer",
+   "sub": "气溶胶应用",
+   "tags": [
+    "PM2.5",
+    "中国"
+   ],
+   "note": "用 ACDL 计算中国近地面 PM2.5",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-03-18",
+   "title": "Improvement of DQ-1/ACDL in Global Thin Cirrus Cloud Detection",
+   "authors": "Chen et al.",
+   "venue": "EGU General Assembly Conference Abstracts",
+   "url": "https://doi.org/10.5194/egusphere-egu25-8530",
+   "cat": "aer",
+   "sub": "云",
+   "tags": [
+    "薄卷云",
+    "检测"
+   ],
+   "note": "全球薄卷云检测的改进（会议摘要）",
+   "core": false,
+   "kind": "会议摘要",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-12-12",
+   "title": "Retrievals of vertically resolved aerosol microphysical particle parameters with regularization from spaceborne Aerosol and Carbon dioxide Detection Lidar (ACDL)",
+   "authors": "Bi et al.",
+   "venue": "Atmospheric Measurement Techniques",
+   "url": "https://doi.org/10.5194/amt-18-7565-2025",
+   "cat": "aer",
+   "sub": "气溶胶反演与验证",
+   "tags": [
+    "微物理参数",
+    "正则化"
+   ],
+   "note": "正则化反演气溶胶微物理参数垂直分布",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-02-21",
+   "title": "Simulation and assessment of spaceborne hybrid Doppler wind lidar, part 1: the spaceborne two-beam stepping direct detection Doppler wind lidar",
+   "authors": "Long et al.",
+   "venue": "Optics Express",
+   "url": "https://doi.org/10.1364/oe.551023",
+   "cat": "aer",
+   "sub": "用 ACDL 作验证",
+   "tags": [
+    "多普勒测风",
+    "仿真"
+   ],
+   "note": "星载多普勒测风激光雷达仿真，用 ACDL 在轨数据构建大气背景场",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-11-28",
+   "title": "Spaceborne high-spectral-resolution lidar ACDL/DQ-1 measurement and validation of aerosol optical properties in 2023 Canadian wildfire smoke",
+   "authors": "Hu et al.",
+   "venue": "Chinese Optics Letters",
+   "url": "https://doi.org/10.3788/col202624.010101",
+   "cat": "aer",
+   "sub": "气溶胶应用",
+   "tags": [
+    "野火烟",
+    "加拿大2023"
+   ],
+   "note": "2023 年加拿大野火烟的气溶胶光学性质测量与验证",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-05-16",
+   "title": "Spaceborne high-spectral-resolution lidar ACDL/DQ-1 retrieval and classification of the dust and smoke aerosols",
+   "authors": "Hu et al.",
+   "venue": "Conference on Space, Atmosphere, Marine, and Environmental Optics (SAME)",
+   "url": "https://doi.org/10.1117/12.3071195",
+   "cat": "aer",
+   "sub": "气溶胶反演与验证",
+   "tags": [
+    "沙尘",
+    "烟",
+    "分类"
+   ],
+   "note": "沙尘与烟气溶胶的反演与分类",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-02-17",
+   "title": "The feasibility and potential of near-synchronous observations between DQ-1/ACDL and FY-3/MERSI",
+   "authors": "Chen et al.",
+   "venue": "Sixth Symposium on Novel Optoelectronic Detection Technology and Applications",
+   "url": "https://doi.org/10.1117/12.3057212",
+   "cat": "aer",
+   "sub": "用 ACDL 作验证",
+   "tags": [
+    "FY-3/MERSI",
+    "近同步观测"
+   ],
+   "note": "DQ-1/ACDL 与 FY-3/MERSI 近同步观测的可行性",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-04-03",
+   "title": "Aerosol and cloud data processing and optical property retrieval algorithms for the spaceborne ACDL/DQ-1",
+   "authors": "Dai et al.",
+   "venue": "Atmospheric Measurement Techniques",
+   "url": "https://doi.org/10.5194/amt-17-1879-2024",
+   "cat": "aer",
+   "sub": "定标与数据处理",
+   "tags": [
+    "数据处理",
+    "反演算法"
+   ],
+   "note": "ACDL 气溶胶与云数据处理和光学性质反演算法（基础文献）",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-07-25",
+   "title": "Aerosol optical property measurement using the orbiting high-spectral-resolution lidar on board the DQ-1 satellite: retrieval and validation",
+   "authors": "Zha et al.",
+   "venue": "Atmospheric Measurement Techniques",
+   "url": "https://doi.org/10.5194/amt-17-4425-2024",
+   "cat": "aer",
+   "sub": "气溶胶反演与验证",
+   "tags": [
+    "反演",
+    "验证"
+   ],
+   "note": "在轨高光谱分辨率激光雷达气溶胶光学性质反演与验证",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-10-02",
+   "title": "Spaceborne high-spectral-resolution lidar ACDL/DQ-1 measurements of the particulate backscatter coefficient in the global ocean",
+   "authors": "Yang et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2024.114444",
+   "cat": "aer",
+   "sub": "气溶胶应用",
+   "tags": [
+    "海洋",
+    "颗粒后向散射"
+   ],
+   "note": "全球海洋颗粒后向散射系数测量",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-03-07",
+   "title": "Validation of initial observation from the first spaceborne high-spectral-resolution lidar with a ground-based lidar network",
+   "authors": "Liu et al.",
+   "venue": "Atmospheric Measurement Techniques",
+   "url": "https://doi.org/10.5194/amt-17-1403-2024",
+   "cat": "aer",
+   "sub": "气溶胶反演与验证",
+   "tags": [
+    "地基网络",
+    "初步验证"
+   ],
+   "note": "用地基激光雷达网络验证初步观测",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-01-01",
+   "title": "星载高光谱分辨率激光雷达大气气溶胶和云探测研究",
+   "authors": "Hu et al.",
+   "venue": "Acta Optica Sinica（光学学报）",
+   "url": "https://doi.org/10.3788/aos231437",
+   "cat": "aer",
+   "sub": "定标与数据处理",
+   "tags": [
+    "综述",
+    "气溶胶与云"
+   ],
+   "note": "星载高光谱分辨率激光雷达气溶胶和云探测研究",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-04-09",
+   "title": "Space-borne Aerosol cloud High Spectral Resolution Lidar",
+   "authors": "Bi et al.",
+   "venue": "EPJ Web of Conferences",
+   "url": "https://doi.org/10.1051/epjconf/202636208006",
+   "cat": "eng",
+   "sub": "仪器",
+   "tags": [
+    "HSRL",
+    "在轨"
+   ],
+   "note": "星载气溶胶–云高光谱分辨率激光雷达",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-04-09",
+   "title": "Spaceborne Aerosol and Carbon dioxide Detection Lidar (ACDL) Development and On-orbit Performance",
+   "authors": "Chen et al.",
+   "venue": "EPJ Web of Conferences",
+   "url": "https://doi.org/10.1051/epjconf/202636208007",
+   "cat": "eng",
+   "sub": "仪器",
+   "tags": [
+    "ACDL",
+    "在轨性能"
+   ],
+   "note": "ACDL 研制与在轨性能（光机所）",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-06-22",
+   "title": "High energy, frequency stabilized three-wavelength lasers in space for ACDL on AEMS",
+   "authors": "Ma et al.",
+   "venue": "Preprint",
+   "url": "https://doi.org/10.1364/opticaopen.26077057",
+   "cat": "eng",
+   "sub": "仪器",
+   "tags": [
+    "激光器",
+    "三波长"
+   ],
+   "note": "ACDL 高能量稳频三波长激光器",
+   "core": false,
+   "kind": "预印本",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-04-28",
+   "title": "Spaceborne Aerosol and Carbon Dioxide Detection Lidar (ACDL) Status and Progress",
+   "authors": "Chen et al.",
+   "venue": "Springer aerospace technology",
+   "url": "https://doi.org/10.1007/978-3-031-53618-2_9",
+   "cat": "eng",
+   "sub": "仪器",
+   "tags": [
+    "ACDL",
+    "进展"
+   ],
+   "note": "ACDL 现状与进展",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-07-26",
+   "title": "The status and development proposal of China's comprehensive environmental observation satellites system",
+   "authors": "Zhang et al.",
+   "venue": "Conference on Space, Atmosphere, Marine, and Environmental Optics (SAME)",
+   "url": "https://doi.org/10.1117/12.3032354",
+   "cat": "eng",
+   "sub": "卫星系统",
+   "tags": [
+    "环境卫星体系",
+    "发展建议"
+   ],
+   "note": "中国综合环境观测卫星体系现状与发展建议",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-01-01",
+   "title": "星载激光雷达视轴监测系统设计",
+   "authors": "Wan et al.",
+   "venue": "Infrared and Laser Engineering（红外与激光工程）",
+   "url": "https://doi.org/10.3788/irla20240118",
+   "cat": "eng",
+   "sub": "仪器",
+   "tags": [
+    "视轴监测"
+   ],
+   "note": "星载激光雷达视轴监测系统设计",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-11-05",
+   "title": "Active Damping Control Used for Servo System of Satellite Payload with Deteriorating Friction",
+   "authors": "Li et al.",
+   "venue": "International Conference on Electrical Machines and Systems (ICEMS)",
+   "url": "https://doi.org/10.1109/icems59686.2023.10344452",
+   "cat": "eng",
+   "sub": "卫星平台",
+   "tags": [
+    "伺服系统",
+    "阻尼控制"
+   ],
+   "note": "载荷伺服系统的主动阻尼控制",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-05-02",
+   "title": "Sun-pointing safe control for atmospheric environment monitoring satellite using magnetic actuation",
+   "authors": "He et al.",
+   "venue": "Advances in Space Research",
+   "url": "https://doi.org/10.1016/j.asr.2023.04.044",
+   "cat": "eng",
+   "sub": "卫星平台",
+   "tags": [
+    "姿态控制",
+    "对日安全"
+   ],
+   "note": "磁力矩器实现卫星对日安全控制",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-01-01",
+   "title": "主被动星载大气探测载荷性能对比与分析",
+   "authors": "Wang et al.",
+   "venue": "Acta Optica Sinica（光学学报）",
+   "url": "https://doi.org/10.3788/aos231153",
+   "cat": "eng",
+   "sub": "综述",
+   "tags": [
+    "主动 vs 被动",
+    "载荷对比"
+   ],
+   "note": "主被动星载大气探测载荷性能对比",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-01-01",
+   "title": "星载激光雷达激光器热控技术研究",
+   "authors": "Wan et al.",
+   "venue": "Chinese Journal of Lasers（中国激光）",
+   "url": "https://doi.org/10.3788/cjl221567",
+   "cat": "eng",
+   "sub": "仪器",
+   "tags": [
+    "激光器热控"
+   ],
+   "note": "星载激光雷达激光器热控技术",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-07-07",
+   "title": "An On-orbit parameter adjustment approach for DQ-1 Directional Polarimetric Camera based on the cloud data of MODIS/AUQA",
+   "authors": "Tu et al.",
+   "venue": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+   "url": "https://doi.org/10.1016/j.jqsrt.2025.109582",
+   "cat": "dpc",
+   "sub": "在轨定标",
+   "tags": [
+    "DPC",
+    "在轨参数调整",
+    "MODIS云"
+   ],
+   "note": "利用 MODIS 云数据调整 DPC 在轨参数",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-02-06",
+   "title": "In-flight relative radiometric performance monitoring for DQ-1 directional polarimetric camera based on the ice clouds",
+   "authors": "Tu et al.",
+   "venue": "Measurement",
+   "url": "https://doi.org/10.1016/j.measurement.2025.116967",
+   "cat": "dpc",
+   "sub": "在轨定标",
+   "tags": [
+    "DPC",
+    "冰云",
+    "辐射性能"
+   ],
+   "note": "利用冰云监测 DPC 在轨相对辐射性能",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-01-01",
+   "title": "基于后验误差分析的多角度偏振成像仪气溶胶反演测试",
+   "authors": "Wang et al.",
+   "venue": "Acta Optica Sinica（光学学报）",
+   "url": "https://doi.org/10.3788/aos230569",
+   "cat": "dpc",
+   "sub": "气溶胶反演",
+   "tags": [
+    "多角度偏振",
+    "后验误差"
+   ],
+   "note": "基于后验误差分析的多角度偏振气溶胶反演测试",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "First Demonstration of an Onboard Polarimetric Calibration and Ice-Cloud-Based Validation Framework for the Particulate Observing Scanning Polarimeter (POSP)",
+   "authors": "Lei et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3737956",
+   "cat": "posp",
+   "sub": "在轨定标",
+   "tags": [
+    "POSP",
+    "偏振定标",
+    "冰云验证"
+   ],
+   "note": "POSP 星上偏振定标与冰云验证框架",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-09-21",
+   "title": "Optically consistent multi-parameter aerosol retrieval from dual-satellite polarimetric observations enabled by physics-guided deep learning",
+   "authors": "Wang et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2026.115685",
+   "cat": "posp",
+   "sub": "气溶胶反演",
+   "tags": [
+    "双星",
+    "深度学习",
+    "多参数"
+   ],
+   "note": "双星偏振观测 + 物理约束深度学习反演气溶胶多参数",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-03-18",
+   "title": "Synergetic retrieval of aerosol and surface properties from cross-track polarimetric scanner POSP onboard GF-5(02) and DQ-1 satellites",
+   "authors": "Chen et al.",
+   "venue": "EGU General Assembly Conference Abstracts",
+   "url": "https://doi.org/10.5194/egusphere-egu25-14419",
+   "cat": "posp",
+   "sub": "气溶胶反演",
+   "tags": [
+    "高分五号02星",
+    "协同反演"
+   ],
+   "note": "高分五号02星和 DQ-1 的 POSP 协同反演气溶胶与地表（会议摘要）",
+   "core": false,
+   "kind": "会议摘要",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-01-01",
+   "title": "基于星载偏振交火模式的气溶胶层高被动遥感成像反演信息量分析",
+   "authors": "Gu et al.",
+   "venue": "Acta Optica Sinica（光学学报）",
+   "url": "https://doi.org/10.3788/aos221036",
+   "cat": "posp",
+   "sub": "气溶胶反演",
+   "tags": [
+    "层高",
+    "信息量分析"
+   ],
+   "note": "偏振交火模式反演气溶胶层高的信息量分析",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "A Group-Aware Evaluation of Multiplatform EMI Aerosol Optical Depth Estimation Using Tree–Transformer Fusion",
+   "authors": "Yu et al.",
+   "venue": "IEEE Access",
+   "url": "https://doi.org/10.1109/access.2026.3760772",
+   "cat": "emi",
+   "sub": "气溶胶",
+   "tags": [
+    "AOD",
+    "Tree–Transformer"
+   ],
+   "note": "多平台 EMI 气溶胶光学厚度估算",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "First Cooperative Formaldehyde Monitoring With Chinese Morning and Afternoon Satellites: Revealing Global Multitemporal Concentration Dynamics",
+   "authors": "Hou et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3680449",
+   "cat": "emi",
+   "sub": "甲醛",
+   "tags": [
+    "HCHO",
+    "上午星+下午星"
+   ],
+   "note": "中国上午和下午卫星协同监测甲醛",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-10-14",
+   "title": "Twin-satellite constraints from GF-5B and DQ-1 enable hourly near-surface NO2 estimation across China",
+   "authors": "Zhang et al.",
+   "venue": "Remote Sensing of Environment",
+   "url": "https://doi.org/10.1016/j.rse.2026.115740",
+   "cat": "emi",
+   "sub": "NO2",
+   "tags": [
+    "NO2",
+    "逐小时",
+    "中国"
+   ],
+   "note": "高分五号02星与 DQ-1 双星约束，估算中国逐小时近地面 NO2",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-08-17",
+   "title": "Enhanced Quantification of Global Carbon Emitters Using Collocated OCO‐3 CO2 and NO 2 Observations From Twin Polar‐Orbiting Satellites",
+   "authors": "Xu et al.",
+   "venue": "Geophysical Research Letters",
+   "url": "https://doi.org/10.1029/2025gl116877",
+   "cat": "emi",
+   "sub": "NO2",
+   "tags": [
+    "OCO-3",
+    "NO2",
+    "排放源"
+   ],
+   "note": "结合 OCO-3 CO2 与双星 NO2 量化全球碳排放源",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-01-01",
+   "title": "Improved Absorbing Aerosol Index Results for EMI on Board Atmospheric Environment Monitoring Satellite",
+   "authors": "Tang et al.",
+   "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+   "url": "https://doi.org/10.1109/jstars.2025.3540510",
+   "cat": "emi",
+   "sub": "气溶胶",
+   "tags": [
+    "吸收性气溶胶指数",
+    "AAI"
+   ],
+   "note": "EMI 吸收性气溶胶指数的改进",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-03-18",
+   "title": "Retrieval and Comparison of Multi−Satellite Atmospheric composition concentration Data from the EMI Series Instruments",
+   "authors": "Wu et al.",
+   "venue": "EGU General Assembly Conference Abstracts",
+   "url": "https://doi.org/10.5194/egusphere-egu25-9438",
+   "cat": "emi",
+   "sub": "多成分",
+   "tags": [
+    "EMI系列",
+    "对比"
+   ],
+   "note": "EMI 系列多星大气成分对比（会议摘要）",
+   "core": false,
+   "kind": "会议摘要",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-11-01",
+   "title": "Preliminary Global NO2 Retrieval from EMI-II Onboard GF5B/DQ1 and Comparison to TROPOMI",
+   "authors": "Cheng et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs16214087",
+   "cat": "emi",
+   "sub": "NO2",
+   "tags": [
+    "NO2",
+    "TROPOMI对比"
+   ],
+   "note": "EMI-II 全球 NO2 初步反演并与 TROPOMI 对比",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-09-28",
+   "title": "Retrieval and Comparison of Multi-Satellite Polar Ozone Data from the EMI Series Instruments",
+   "authors": "Wu et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs16193619",
+   "cat": "emi",
+   "sub": "臭氧",
+   "tags": [
+    "极地臭氧",
+    "EMI系列"
+   ],
+   "note": "EMI 系列多星极地臭氧反演与对比",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-05-15",
+   "title": "Toward diurnal observations of tropospheric NO2 from Chinese polar-orbiting satellite series",
+   "authors": "Zhang et al.",
+   "venue": "EGU General Assembly Conference Abstracts",
+   "url": "https://doi.org/10.5194/egusphere-egu23-4729",
+   "cat": "emi",
+   "sub": "NO2",
+   "tags": [
+    "NO2",
+    "日变化"
+   ],
+   "note": "中国极轨卫星系列观测对流层 NO2 日变化（会议摘要）",
+   "core": false,
+   "kind": "会议摘要",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "A Method for Sea Surface Temperature Retrieval Based on XGBoost Optimized by the Improved Sparrow Search Algorithm",
+   "authors": "Li et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3668416",
+   "cat": "wsi",
+   "sub": "地表参数",
+   "tags": [
+    "海表温度",
+    "XGBoost"
+   ],
+   "note": "基于优化 XGBoost 的海表温度反演",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-10-28",
+   "title": "A blue-band surface residual correction method for land aerosol optical depth retrieval from DQ-1 WSI",
+   "authors": "Zhao et al.",
+   "venue": "Atmospheric Measurement Techniques",
+   "url": "https://doi.org/10.5194/amt-19-6805-2026",
+   "cat": "wsi",
+   "sub": "气溶胶",
+   "tags": [
+    "AOD",
+    "蓝波段"
+   ],
+   "note": "WSI 陆地气溶胶反演的蓝波段地表残差校正",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-09-22",
+   "title": "Estimating Ground-Level PM2.5 over Beijing–Tianjin–Hebei from DQ-1 Wide-Swath Imager Signals and ERA5 Meteorology Using Physics-Guided Feature Engineering",
+   "authors": "Zhang et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs18193266",
+   "cat": "wsi",
+   "sub": "气溶胶",
+   "tags": [
+    "PM2.5",
+    "京津冀"
+   ],
+   "note": "WSI 信号加 ERA5 气象估算京津冀 PM2.5",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-01-01",
+   "title": "A Color Correction Method for Multiple Nonuniformly Illuminated Whisk-Broom Optical Satellite Images",
+   "authors": "Peng et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2025.3637220",
+   "cat": "wsi",
+   "sub": "图像处理",
+   "tags": [
+    "色彩校正",
+    "摆扫成像"
+   ],
+   "note": "摆扫式光学卫星图像色彩校正",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-01-01",
+   "title": "A Nonlinear Hybrid Algorithm for Retrieving Land Surface Temperatures From Chinese Atmospheric Environment Monitoring Satellite Thermal Infrared Data",
+   "authors": "Li et al.",
+   "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+   "url": "https://doi.org/10.1109/jstars.2025.3528517",
+   "cat": "wsi",
+   "sub": "地表参数",
+   "tags": [
+    "地表温度",
+    "热红外"
+   ],
+   "note": "大气环境监测卫星热红外数据反演地表温度",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2025-08-03",
+   "title": "Sun-altitude Based Illumination Correction and Color Balancing for Whisk-broom Imaging Sensors",
+   "authors": "Peng et al.",
+   "venue": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+   "url": "https://doi.org/10.1109/igarss55030.2025.11243033",
+   "cat": "wsi",
+   "sub": "图像处理",
+   "tags": [
+    "光照校正",
+    "摆扫成像"
+   ],
+   "note": "基于太阳高度角的光照校正与色彩平衡（会议论文）",
+   "core": false,
+   "kind": "会议论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-12-10",
+   "title": "The Aerosol Optical Depth Retrieval from Wide-Swath Imaging of DaQi-1 over Beijing",
+   "authors": "Wang et al.",
+   "venue": "Atmosphere",
+   "url": "https://doi.org/10.3390/atmos15121476",
+   "cat": "wsi",
+   "sub": "气溶胶",
+   "tags": [
+    "AOD",
+    "北京"
+   ],
+   "note": "DQ-1 宽幅成像仪北京气溶胶光学厚度反演",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2023-01-01",
+   "title": "Geometric Calibration of the Whiskbroom DaQi-1 WSI Based on an Equivalent Linear-Array CCD",
+   "authors": "Cao",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2023.3300013",
+   "cat": "wsi",
+   "sub": "图像处理",
+   "tags": [
+    "几何定标"
+   ],
+   "note": "WSI 几何定标",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-03-14",
+   "title": "Global Mapping of Forest Vertical Structure with DQ-1 Multi-Wavelength LiDAR: Focus on Boreal Forests",
+   "authors": "Zhang",
+   "venue": "EGU General Assembly Conference Abstracts",
+   "url": "https://doi.org/10.5194/egusphere-egu26-8619",
+   "cat": "land",
+   "sub": "森林",
+   "tags": [
+    "森林垂直结构",
+    "北方森林"
+   ],
+   "note": "用 DQ-1 多波长激光雷达绘制全球森林垂直结构（会议摘要）",
+   "core": false,
+   "kind": "会议摘要",
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2024-12-25",
+   "title": "Global Elevation Inversion for Multiband Spaceborne Lidar: Predevelopment of Forest Canopy Height",
+   "authors": "Zhang et al.",
+   "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+   "url": "https://doi.org/10.1109/jstars.2024.3522330",
+   "cat": "land",
+   "sub": "森林",
+   "tags": [
+    "地表高程",
+    "冠层高度"
+   ],
+   "note": "多波段星载激光雷达全球高程反演：森林冠层高度预研",
+   "core": false,
+   "kind": "期刊论文",
+   "added": "2026-12-12"
+  }
+ ],
+ "datasets": [
+  {
+   "date": "2026-11-06",
+   "title": "ACDL_XCO2_Release_L2B_WHU_v2.0",
+   "authors": "Zhang & Han",
+   "venue": "Zenodo",
+   "url": "https://doi.org/10.5281/zenodo.24006032",
+   "kind": "数据产品",
+   "note": "武大发布的 ACDL 全球单脉冲 XCO2，2022.06–2024.12，含昼夜标记、质量标记、地表气压和垂直权重函数",
+   "tags": [
+    "L2B",
+    "单脉冲",
+    "权重函数"
+   ]
+  },
+  {
+   "date": "2025-12-22",
+   "title": "ACDL_totalXCO2_Release_L3_WHU_v1.0 (Daily, 0.5°×0.5°)",
+   "authors": "Zhang & Han",
+   "venue": "Zenodo",
+   "url": "https://doi.org/10.5281/zenodo.18015104",
+   "kind": "数据产品",
+   "note": "逐日 0.5° 格点 XCO2，分升轨和降轨，每格附权重函数廓线（作者注明对通量反演重要）",
+   "tags": [
+    "L3",
+    "格点",
+    "升降轨"
+   ]
+  },
+  {
+   "date": "2026-09-03",
+   "title": "DQ-1/ACDL Amazonia Vertical XCO2 Gradient Dataset (2022.06–2024.12)",
+   "authors": "Huang & Han",
+   "venue": "Zenodo",
+   "url": "https://doi.org/10.5281/zenodo.22268623",
+   "kind": "论文在审",
+   "note": "用云顶回波与地表回波 XCO2 之差估算亚马孙 2023–2024 年月度陆气碳通量，并与多个反演模型对比；数据锁定到 2027-09-01",
+   "tags": [
+    "亚马孙",
+    "碳通量",
+    "热带"
+   ]
+  },
+  {
+   "date": "2026-07-30",
+   "title": "DQ-1 XCO2 Seamless Mapping Result v1.0",
+   "authors": "Luo et al.",
+   "venue": "Zenodo",
+   "url": "https://doi.org/10.5281/zenodo.21705140",
+   "kind": "论文在审",
+   "note": "0.5° 无缝 XCO2 制图，白天和夜间分开",
+   "tags": [
+    "无缝制图",
+    "昼夜"
+   ]
+  },
+  {
+   "date": "2026-06-08",
+   "title": "Global Daily Seamless Land and Ocean Surface CO2 concentration Product from 2012 to 2024",
+   "authors": "Zhang & Zhang",
+   "venue": "Zenodo",
+   "url": "https://doi.org/10.5281/zenodo.20589456",
+   "kind": "数据产品",
+   "note": "融合 DQ-1 与地面观测的全球逐日近地面 CO2 浓度（国家卫星气象中心）",
+   "tags": [
+    "近地面CO2",
+    "融合"
+   ]
+  },
+  {
+   "date": "2026-05-28",
+   "title": "Statistical Dataset of Spatially Continuous XCO2 Reconstruction from ACDL Using Residual Extra-Trees Learning",
+   "authors": "Zhong et al.",
+   "venue": "Science Data Bank",
+   "url": "https://doi.org/10.57760/sciencedb.38323",
+   "kind": "数据产品",
+   "note": "极端随机树残差学习重建连续 XCO2，对照 TCCON RMSE 0.92 ppm（光机所）",
+   "tags": [
+    "重建",
+    "机器学习"
+   ]
+  },
+  {
+   "date": "2026-01-31",
+   "title": "Code and data for 'Night-day CO2 differences from spaceborne lidar reveal land photosynthetic carbon uptake'",
+   "authors": "Cheng",
+   "venue": "Zenodo",
+   "url": "https://doi.org/10.5281/zenodo.18400882",
+   "kind": "论文已投稿",
+   "note": "用 DQ-1 夜间与白天 XCO2 之差反映陆地光合吸收，配欧洲 WRF-Chem 模拟和多套 GPP；说明 DQ-1 官方数据经 data.cresda.cn 申请、仅限国内",
+   "tags": [
+    "昼夜差",
+    "光合吸收"
+   ]
+  }
+ ]
+}
