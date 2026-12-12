@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:43:22-05:00",
+ "updated": "2026-12-12T06:41:45-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -37208,7 +37208,9 @@
    "core": false,
    "tags": [
     "格陵兰冰盖下甲烷"
-   ]
+   ],
+   "pub_url": "https://doi.org/10.5194/tc-20-7495-2026",
+   "pub_venue": "The Cryosphere"
   },
   {
    "date": "2025-12-23",
@@ -43732,6 +43734,234 @@
     "湖泊甲烷通量",
     "网箱养殖",
     "热带"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "Nadir-viewing spaceborne observations of the O 2 a 1 Δ g band with an imaging grating spectrometer: retrievals and initial applications with MethaneSAT",
+   "authors": "Roche et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7812",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "MethaneSAT",
+    "O2 1.27μm",
+    "反演算法"
+   ],
+   "target": "Atmospheric Measurement Techniques (AMT)"
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "OCO-2 Level 2 bias-corrected solar-induced fluorescence and other select fields from the IMAP-DOAS algorithm aggregated as daily files, Retrospective processing V11.4r",
+   "authors": "Laboratory",
+   "venue": "Earth Observing System Data and Information System",
+   "url": "https://doi.org/10.5067/fy448jegnjbk",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "OCO-2",
+    "SIF",
+    "数据产品"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "OCO-3 Level 2 bias-corrected solar-induced fluorescence and other select fields from the IMAP-DOAS algorithm aggregated as daily files, Retrospective processing V11.4r",
+   "authors": "Laboratory",
+   "venue": "Earth Observing System Data and Information System",
+   "url": "https://doi.org/10.5067/boas71qcxzhd",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "OCO-3",
+    "SIF",
+    "数据产品"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-12",
+   "title": "Waste Diversion or Gas Capture? Accounting Method and Landfill Classification Shape Methane Mitigation Choices for a Sustainable Waste Sector in Lebanon",
+   "authors": "El-Samra et al.",
+   "venue": "Sustainability",
+   "url": "https://doi.org/10.3390/su182412594",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "填埋场甲烷",
+    "排放清单",
+    "黎巴嫩"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "Elucidating the physiological and structural responses of solar-induced chlorophyll fluorescence to drought across morning and midday observation windows in winter wheat",
+   "authors": "Huang et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7491",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "SIF",
+    "干旱",
+    "冬小麦"
+   ],
+   "target": "Biogeosciences (BG)"
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "Spurious seasonality of Earth observation LAI across three northern evergreen needleleaf forests: implications for analyses of the carbon cycle",
+   "authors": "Green et al.",
+   "venue": "Biogeosciences",
+   "url": "https://doi.org/10.5194/bg-23-9033-2026",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "LAI",
+    "常绿针叶林",
+    "遥感偏差"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "Molecular Characterization of Biomass Burning-Influenced Organic Aerosols in Peninsular Southeast Asia Using UHPLC-Orbitrap Mass Spectrometry",
+   "authors": "Ding et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-5972",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "生物质燃烧",
+    "有机气溶胶",
+    "东南亚"
+   ],
+   "target": "Atmospheric Chemistry and Physics (ACP)"
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "Reaction-transport modelling of biogenic methane cycling beneath the Greenland Ice Sheet",
+   "authors": "Píka et al.",
+   "venue": "The Cryosphere",
+   "url": "https://doi.org/10.5194/tc-20-7495-2026",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "冰下甲烷",
+    "格陵兰",
+    "反应传输模型"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean",
+   "authors": "You et al.",
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-026-80032-7",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "N2O",
+    "海洋",
+    "光化学排放"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "Validation and Bias Attribution of the Latest MODIS GPP Product (MYD17A2H) Across European Ecosystems Using Eddy Covariance Observations",
+   "authors": "Wang et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs18244275",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP",
+    "MODIS验证",
+    "ICOS"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "Wildfires and Open Burning Reshape Global Dioxin Emissions",
+   "authors": "Song et al.",
+   "venue": "National Science Review",
+   "url": "https://doi.org/10.1093/nsr/nwag771",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "野火",
+    "二噁英排放",
+    "全球"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "Hydroperiod and vegetation traits influence the risk of CO2 emissions from habitat degradation across blue carbon ecosystems",
+   "authors": "Rueda et al.",
+   "venue": "Estuarine, Coastal and Shelf Science",
+   "url": "https://doi.org/10.1016/j.ecss.2026.110469",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "蓝碳",
+    "CO2排放",
+    "生境退化"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "title": "EDGAR Greenhouse Gas Emission Validation Using Ground and Remote Sensing Measurements in the Upper Hunter, New South Wales",
+   "authors": "Nguyen et al.",
+   "venue": "EIER 2026",
+   "url": "https://doi.org/10.3390/engproc2026164025",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "EDGAR验证",
+    "煤矿",
+    "澳大利亚"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "title": "The missing flux: reconciling ecosystem carbon budgets through belowground allocation",
+   "authors": "Tumber‐Dávila",
+   "venue": "New Phytologist",
+   "url": "https://doi.org/10.1111/nph.71808",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "碳收支",
+    "地下碳分配",
+    "生态系统"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "title": "Assimilation of SMAP global freeze-thaw products to refine the CASA ecosystem model and improve understanding of the carbon cycle in northern high-latitude biomes",
+   "authors": "Potter et al.",
+   "venue": "Canadian Journal of Remote Sensing",
+   "url": "https://doi.org/10.1080/07038992.2026.2771735",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "SMAP冻融",
+    "CASA同化",
+    "高纬碳循环"
    ]
   }
  ]
