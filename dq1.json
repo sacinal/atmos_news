@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:12:17-05:00",
+ "updated": "2026-12-13T06:59:41-05:00",
  "baseline": "2026-12-12",
  "intro": {
   "launch": "2022 年 4 月 16 日，太原卫星发射中心，长征四号丙",
@@ -2138,6 +2138,48 @@
    "tags": [
     "昼夜差",
     "光合吸收"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "title": "ACDL ocean selection bias correction data",
+   "authors": "Zhong et al.",
+   "venue": "ScienceDB",
+   "url": "https://doi.org/10.57760/sciencedb.0182i",
+   "kind": "数据产品",
+   "note": "ACDL 海洋上空 XCO2 反演结果（主要 2024 年 1 月），含噪声阈值处理导致的选择偏差校正前后结果与统计",
+   "tags": [
+    "海洋",
+    "选择偏差",
+    "XCO2"
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "title": "Representative DQ-1/ACDL Level-2C orbit product for a power-plant overpass analysed in the AMT manuscript",
+   "authors": "Zhang et al.",
+   "venue": "Zenodo",
+   "url": "https://doi.org/10.5281/zenodo.23874343",
+   "kind": "论文在审",
+   "note": "AMT 在审论文（DQ-1 点源排放反演的分辨率与精度权衡）配套的 Anpara 电厂过境 L2C 轨道产品（2024-10-02）",
+   "tags": [
+    "L2C",
+    "电厂",
+    "点源"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Airborne IPDA Carbon Dioxide Measurement Results (2026-02-08)",
+   "authors": "Zhong et al.",
+   "venue": "ScienceDB",
+   "url": "https://doi.org/10.57760/sciencedb.01dym",
+   "kind": "数据产品",
+   "note": "江苏东台沿海机载 IPDA 激光雷达 XCO2 飞行试验，附 EM27/SUN 与机载 LGR 原位观测，用于星机协同研究",
+   "tags": [
+    "机载IPDA",
+    "EM27/SUN",
+    "东台"
    ]
   }
  ]

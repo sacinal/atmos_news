@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:41:45-05:00",
+ "updated": "2026-12-13T06:59:41-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -43962,6 +43962,126 @@
     "SMAP冻融",
     "CASA同化",
     "高纬碳循环"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "Technical note: Soil MIR-FTIR spectral signatures reveal a measurable link to soil greenhouse gas flux potential",
+   "authors": "Butlers et al.",
+   "venue": "Biogeosciences",
+   "url": "https://doi.org/10.5194/bg-23-9057-2026",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "土壤温室气体",
+    "光谱",
+    "升尺度"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "Urbanization’s dual impact on municipal waste GHG emissions: evidence and multidimensional driver analysis from 346 Chinese cities",
+   "authors": "Cheng et al.",
+   "venue": "Journal of Material Cycles and Waste Management",
+   "url": "https://doi.org/10.1007/s10163-026-02843-6",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "垃圾排放",
+    "中国城市",
+    "驱动因素"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "Who’s at risk? Estimating population exposure risk to oil and gas methane super-emitters",
+   "authors": "Lee et al.",
+   "venue": "Frontiers in Climate",
+   "url": "https://doi.org/10.3389/fclim.2026.1995953",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "油气甲烷",
+    "超级排放源",
+    "暴露风险"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Turbulent Transport Dissimilarity Modulates the Relationship Between CO 2 Flux and Surface Energy Balance Closure",
+   "authors": "Lan et al.",
+   "venue": "Journal of Geophysical Research: Atmospheres",
+   "url": "https://doi.org/10.1029/2026jd047670",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "涡度相关",
+    "CO2通量",
+    "能量闭合"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Nonlinear responses of vegetation net ecosystem productivity to climate extremes in China: thresholds, interactions and spatial heterogeneity",
+   "authors": "Xu et al.",
+   "venue": "Ecological Indicators",
+   "url": "https://doi.org/10.1016/j.ecolind.2026.115956",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "NEP",
+    "极端气候",
+    "中国"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "A novel assimilation scheme with localization and multi-parameter perturbation for lake chlorophyll-a forecasting",
+   "authors": "Liu et al.",
+   "venue": "Journal of Hydrology",
+   "url": "https://doi.org/10.1016/j.jhydrol.2026.137003",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "集合同化",
+    "局地化",
+    "湖泊叶绿素"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Monitoring Atmospheric SO2, CH4 and CO around the 2025 Hayli Gubbi Eruption in Ethiopia Using Multi-Sensor Satellite Observations",
+   "authors": "Koji et al.",
+   "venue": "Physics and Chemistry of the Earth, Parts A/B/C",
+   "url": "https://doi.org/10.1016/j.pce.2026.105080",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "火山喷发",
+    "SO2/CH4/CO",
+    "多源卫星"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "title": "Spatiotemporal changes in productivity and carbon fluxes across the Eurasian steppe",
+   "authors": "Abashina et al.",
+   "venue": "Grassland Research",
+   "url": "https://doi.org/10.1002/glr2.70073",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "欧亚草原",
+    "碳通量",
+    "反演模式"
    ]
   }
  ]
