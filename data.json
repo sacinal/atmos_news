@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:59:41-05:00",
+ "updated": "2026-12-14T06:59:55-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -44082,6 +44082,140 @@
     "欧亚草原",
     "碳通量",
     "反演模式"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "OCO-3 Snapshot Area Maps: Performance Assessment of the Newly Revised Collection Strategy",
+   "authors": "Fisher et al.",
+   "venue": "JPL Data",
+   "url": "https://doi.org/10.48577/jpl.ygvwlp",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "OCO-3",
+    "SAM观测策略",
+    "XCO2"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-14",
+   "title": "Driving satellite data-to-action: a framework for exploring methane emissions mitigation potential and increasing responsiveness",
+   "authors": "Duren et al.",
+   "venue": "Frontiers in Climate",
+   "url": "https://doi.org/10.3389/fclim.2026.2014097",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "甲烷卫星",
+    "减排行动",
+    "油气/废弃物"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-14",
+   "title": "Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation",
+   "authors": "Sun et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.18269",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "4D-Var",
+    "可微分GCM",
+    "自动伴随"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Global upland forest soil methane uptake over the past three decades: Trends and drivers",
+   "authors": "Wu et al.",
+   "venue": "Environmental Pollution",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129745",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "森林土壤",
+    "甲烷吸收",
+    "全球趋势"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Optimizing temperature and water stress functions to improve remote sensing-based estimation of C4 vegetation GPP across global drylands",
+   "authors": "Song et al.",
+   "venue": "Carbon Balance and Management",
+   "url": "https://doi.org/10.1186/s13021-026-00550-1",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP",
+    "C4植被",
+    "全球旱地"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Depth-Related Soil Greenhouse Gas Concentrations During the Onset of Freezing Processes in the Permafrost Regions",
+   "authors": "Fei et al.",
+   "venue": "Sustainability",
+   "url": "https://doi.org/10.3390/su182412771",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "多年冻土",
+    "土壤温室气体",
+    "冻结期"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-14",
+   "title": "A Modified Langmuir Adsorption Approach for Low-Cost Methane Sensor Calibration",
+   "authors": "Xie et al.",
+   "venue": "ACS Omega",
+   "url": "https://doi.org/10.1021/acsomega.6c08774",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "低成本传感器",
+    "甲烷观测",
+    "校准"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "WILD: An unsupervised learning framework for wildfire detection via ambient information guidance from multispectral satellite observations",
+   "authors": "Wen et al.",
+   "venue": "Science China Earth Sciences",
+   "url": "https://doi.org/10.1360/s11430-025-2086-x",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "野火检测",
+    "无监督学习",
+    "多光谱卫星"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "Satellite Data Assimilation for Urban Heat Island Modeling",
+   "authors": "Jumaev et al.",
+   "venue": "Springer Proceedings in Physics",
+   "url": "https://doi.org/10.1007/978-3-032-29524-8_15",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "卫星同化",
+    "城市热岛"
    ]
   }
  ]
