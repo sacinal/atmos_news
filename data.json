@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:59:55-05:00",
+ "updated": "2026-12-15T06:47:11-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -44216,6 +44216,279 @@
    "tags": [
     "卫星同化",
     "城市热岛"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "A Satellite‐Based Framework for Mapping Indicators of Urban CO 2 Emissions Trends at Global Scale",
+   "authors": "Blankespoor et al.",
+   "venue": "Earth and Space Science",
+   "url": "https://doi.org/10.1029/2026ea005192",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "城市CO2排放",
+    "XCO2趋势",
+    "全球FUA"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Assimilating Terrestrial Water Storage Anomalies from Future Satellite Gravity Missions: Impacts on Water, Energy and Carbon Cycle Estimates in a Land Surface Model",
+   "authors": "Nitschke et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7421",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "TWS同化",
+    "重力卫星",
+    "陆面碳循环"
+   ],
+   "target": "Hydrology and Earth System Sciences (HESS)"
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Constraining Asian dust emissions through inverse modeling: Evolving roles of emission and transport uncertainties",
+   "authors": "Yang et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-5247",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "沙尘排放",
+    "逆向建模",
+    "东亚"
+   ],
+   "target": "Atmospheric Chemistry and Physics (ACP)"
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Carbon Sources and Atmospheric Transformation of Secondary Organic Aerosols in the South Asian Outflow Revealed by the Dual‐Carbon Isotope Composition of Oxalic Acid",
+   "authors": "Xu et al.",
+   "venue": "Journal of Geophysical Research: Atmospheres",
+   "url": "https://doi.org/10.1029/2026jd048435",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "二次有机气溶胶",
+    "双碳同位素",
+    "南亚外流"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Joint incorporation of canopy chlorophyll-based light absorption and water stress effects into the P model improves gross primary productivity estimation",
+   "authors": "Zhang et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15013940/v1",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP",
+    "P模型",
+    "叶绿素"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Gap filling and surface-informed adjustment of daily TROPOMI tropospheric NO2 columns over Paris",
+   "authors": "Ma et al.",
+   "venue": "Atmospheric Environment",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122575",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "TROPOMI NO2",
+    "缺测填补",
+    "巴黎"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "GOSIF-GPP-based assessment of ecosystem resilience to short-term drought across topographic gradients in Sichuan Province",
+   "authors": "Zhu et al.",
+   "venue": "Ecological Indicators",
+   "url": "https://doi.org/10.1016/j.ecolind.2026.116028",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GOSIF GPP",
+    "干旱韧性",
+    "四川"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Multi-species emissions inventories for climate modelling of net zero aviation CO2 pathways",
+   "authors": "Dray et al.",
+   "venue": "Scientific Data",
+   "url": "https://doi.org/10.1038/s41597-026-09100-3",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "航空排放清单",
+    "多物种",
+    "净零情景"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Sub-Daily Fire Radiative Power Forecasting over Mediterranean Wildfires: Learned Models versus Trivial References",
+   "authors": "Valsamis et al.",
+   "venue": "IEEE Geoscience and Remote Sensing Letters",
+   "url": "https://doi.org/10.1109/lgrs.2026.3763068",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "FRP预报",
+    "地中海野火",
+    "机器学习"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Contrasting seasonal behavior of diffusive CO2 and CH4 exchange in a large shallow eutrophic lake",
+   "authors": "Zhang et al.",
+   "venue": "Journal of Great Lakes Research",
+   "url": "https://doi.org/10.1016/j.jglr.2026.103008",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "湖泊CO2/CH4",
+    "扩散通量",
+    "富营养化"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "CO2 Flux from Fine Woody Debris in a Northern Conifer Forest, Maine, USA",
+   "authors": "Poppe et al.",
+   "venue": "Ecosystems",
+   "url": "https://doi.org/10.1007/s10021-026-01126-3",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "粗木质残体",
+    "CO2通量",
+    "针叶林"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Assessment of Urban Background Methane Concentrations Based on Mobile Monitoring and Meteorological–Temporal Normalization",
+   "authors": "Zhou et al.",
+   "venue": "Environments",
+   "url": "https://doi.org/10.3390/environments13120686",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "城市甲烷背景",
+    "走航观测",
+    "中国"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "title": "Expected Benefits of the Third Generation of Meteorological Satellites (MTG-FCI) for Fire Radiative Power Estimation: Lessons Learned from the 2025 French Fire Season",
+   "authors": "Penot et al.",
+   "venue": "Fire",
+   "url": "https://doi.org/10.3390/fire9120567",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "FRP",
+    "MTG-FCI",
+    "法国火季"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "title": "Seasonal heat storage, evaporation and CO 2 exchange of a deep monsoon reservoir observed by the eddy covariance method",
+   "authors": "Hong et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7534",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "水库CO2通量",
+    "涡度相关",
+    "季风区"
+   ],
+   "target": "Biogeosciences (BG)"
+  },
+  {
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "title": "Water Evaporation as a Key Driver of Summer Ammonia Flux in Urban Beijing",
+   "authors": "Chen et al.",
+   "venue": "Journal of Geophysical Research: Atmospheres",
+   "url": "https://doi.org/10.1029/2026jd048051",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "NH3通量",
+    "塔站观测",
+    "北京"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "title": "Improved CALIOP retrievals indicate potential vertical coupling in springtime smoke transport from Indochina to Southern China",
+   "authors": "Yang et al.",
+   "venue": "Atmospheric Research",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109487",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "CALIOP",
+    "烟羽传输",
+    "中南半岛"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "title": "Spatial AI and remote sensing for U.S. landfill methane surveillance",
+   "authors": "Moussa et al.",
+   "venue": "Journal of Hazardous Materials Advances",
+   "url": "https://doi.org/10.1016/j.hazadv.2026.101849",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "填埋场甲烷",
+    "遥感+AI",
+    "美国"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "title": "Evaluating the Role of Process Guidance and Data Assimilation in Forecasting Chlorophyll‐a Concentrations in a Drinking Water Reservoir Across Stratification and Mixing Regimes Under Sparse Monitoring",
+   "authors": "Bai et al.",
+   "venue": "Water Environment Research",
+   "url": "https://doi.org/10.1002/wer.70726",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "叶绿素a预报",
+    "资料同化",
+    "水库"
    ]
   }
  ]
