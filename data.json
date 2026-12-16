@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:47:11-05:00",
+ "updated": "2026-12-16T07:09:06-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -10401,7 +10401,9 @@
     "无人机同化",
     "OSSE"
    ],
-   "target": "Geoscientific Model Development (GMD)"
+   "target": "Geoscientific Model Development (GMD)",
+   "pub_url": "https://doi.org/10.5194/gmd-19-11907-2026",
+   "pub_venue": "Geoscientific Model Development"
   },
   {
    "date": "2026-08-31",
@@ -32949,7 +32951,9 @@
    "tags": [
     "碳汇"
    ],
-   "added": "2026-01-30"
+   "added": "2026-01-30",
+   "pub_url": "https://doi.org/10.5194/bg-23-9103-2026",
+   "pub_venue": "Biogeosciences"
   },
   {
    "date": "2026-01-29",
@@ -44489,6 +44493,128 @@
     "叶绿素a预报",
     "资料同化",
     "水库"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "title": "Spatiotemporal reconstruction of XCO₂ in East China (2009–2023) based on multi-source data fusion and deep learning",
+   "authors": "Niu et al.",
+   "venue": "Carbon Balance and Management",
+   "url": "https://doi.org/10.1186/s13021-026-00570-x",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "XCO2重建",
+    "深度学习",
+    "华东"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "added": "2026-12-16",
+   "title": "A Novel Approach to Constrain Hourly to Decadal Forest-to-Atmosphere Carbon Fluxes with European National Forest Inventories (SiB4-NFI v1.0)",
+   "authors": "van de Sande et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-6497",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "森林碳通量",
+    "SiB4",
+    "欧洲NFI"
+   ],
+   "target": "Geoscientific Model Development (GMD)"
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "title": "Contrasting CO 2 Sink Responses of Neighbouring High Arctic Fen and Heath Ecosystems to Meteorological Variability",
+   "authors": "Jørgensen et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7437",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "北极苔原",
+    "CO2汇",
+    "涡度通量"
+   ],
+   "target": "Biogeosciences (BG)"
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "title": "Changes in ecosystem-atmosphere interactions after severe wildfire in montane conifer forest, Waterton Lakes National Park (Canada)",
+   "authors": "Flanagan et al.",
+   "venue": "Agricultural and Forest Meteorology",
+   "url": "https://doi.org/10.1016/j.agrformet.2026.111689",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "野火后",
+    "生态系统-大气",
+    "针叶林"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "title": "Global Wetland Center: Estimating Greenhouse Gas Fluxes",
+   "authors": "Igel et al.",
+   "venue": "KI - Künstliche Intelligenz",
+   "url": "https://doi.org/10.1007/s13218-026-00944-w",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "湿地",
+    "温室气体通量",
+    "建模"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "title": "Satellite-Derived Methane Mapping and Evaluation of Spatial Interpolation in the Montney Basin",
+   "authors": "Yan et al.",
+   "venue": "Remote Sensing in Earth Systems Sciences",
+   "url": "https://doi.org/10.1007/s41976-026-00323-x",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "卫星甲烷",
+    "Montney盆地",
+    "空间插值"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "title": "Field-based validation and comparative modelling of methane emissions and waste-to-energy potential in Mediterranean Algerian landfills",
+   "authors": "Toumi et al.",
+   "venue": "Environmental Monitoring and Assessment",
+   "url": "https://doi.org/10.1007/s10661-026-16299-6",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "填埋场",
+    "甲烷排放",
+    "阿尔及利亚"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "added": "2026-12-16",
+   "title": "Estimating Seasonal Groundwater Level Dynamics From Geoelectrical Monitoring Using Ensemble Kalman Filter Coupled Inversion",
+   "authors": "Bai et al.",
+   "venue": "Water Resources Research",
+   "url": "https://doi.org/10.1029/2026wr045157",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "EnKF",
+    "地下水位",
+    "电阻率反演"
    ]
   }
  ]
