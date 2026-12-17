@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:09:06-05:00",
+ "updated": "2026-12-17T06:54:22-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -35101,7 +35101,9 @@
    "tags": [
     "格陵兰冰盖",
     "甲烷CO2"
-   ]
+   ],
+   "pub_url": "https://doi.org/10.5194/tc-20-7673-2026",
+   "pub_venue": "The Cryosphere"
   },
   {
    "date": "2026-01-13",
@@ -44615,6 +44617,212 @@
     "EnKF",
     "地下水位",
     "电阻率反演"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "Urban greenhouse gas signatures in long-term GOSAT and GOSAT-2 records: insights into detectability and urban-reference contrasts",
+   "authors": "Saito et al.",
+   "venue": "Environmental Research Communications",
+   "url": "https://doi.org/10.1088/2515-7620/aecfe9",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "城市温室气体",
+    "GOSAT",
+    "可探测性"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "Quantifying Greenhouse Gas Emission Connectivity in River‐Reservoir Systems Formed by Anthropogenic Damming: A Novel Index Framework and Mechanistic Drivers",
+   "authors": "Wang et al.",
+   "venue": "Water Resources Research",
+   "url": "https://doi.org/10.1029/2026wr044518",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "水库温室气体",
+    "河流连通性"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "Simulated Detection of Methane Emissions From Ancient Arctic Permafrost With Atmospheric Tracer Measurements",
+   "authors": "Yang et al.",
+   "venue": "Journal of Geophysical Research: Biogeosciences",
+   "url": "https://doi.org/10.1029/2026jg010141",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "冻土甲烷",
+    "示踪观测",
+    "北极"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "Unprecedented role of tropical South American fires in the record atmospheric CO 2 growth in 2024",
+   "authors": "Yun et al.",
+   "venue": "Science Advances",
+   "url": "https://doi.org/10.1126/sciadv.aei3621",
+   "cat": "fire",
+   "core": true,
+   "tags": [
+    "火排放反演",
+    "南美火灾",
+    "2024 CO2增长"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "Comparison of WRF Parameterization Schemes and Boundary Conditions on Urban Methane Inversion Results",
+   "authors": "Fletcher et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15014156/v1",
+   "cat": "methane",
+   "core": true,
+   "tags": [
+    "城市甲烷反演",
+    "WRF",
+    "边界条件"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "A Computationally Efficient Atmospheric Inversion Framework for Multiple Long-Lived Halogenated Gases",
+   "authors": "Hu et al.",
+   "venue": "ACS Earth and Space Chemistry",
+   "url": "https://doi.org/10.1021/acsearthspacechem.6c00138",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "卤代烃",
+    "大气反演",
+    "蒙特利尔议定书"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "Impacts of compound heat and drought extreme events on carbon fluxes in global drylands",
+   "authors": "Shi et al.",
+   "venue": "Climate Dynamics",
+   "url": "https://doi.org/10.1007/s00382-026-08504-6",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "干旱区碳通量",
+    "复合热旱"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "Global non-cropland soil organic carbon loss risk under multi-level warming scenarios",
+   "authors": "Wang et al.",
+   "venue": "Ecological Processes",
+   "url": "https://doi.org/10.1186/s13717-026-00766-6",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "土壤有机碳",
+    "增温风险",
+    "全球"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "Multi-satellite observations and reanalysis datasets reveal blue carbon environments and ocean circulation dynamics in Dongsha Atoll",
+   "authors": "Hsu et al.",
+   "venue": "Remote Sensing of Oceans, Coastal Zones, and Inland Waters",
+   "url": "https://doi.org/10.1117/12.3123379",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "海洋碳汇",
+    "东沙环礁",
+    "卫星"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "title": "The first satellite constellation for global wildfire detection",
+   "authors": "Krempel et al.",
+   "venue": "Small Satellites Systems and Services Symposium (4S 2026)",
+   "url": "https://doi.org/10.1117/12.3134386",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "野火探测",
+    "卫星星座",
+    "热红外"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "title": "Methane dynamics beneath the Greenland Ice Sheet: insights from ice core basal materials",
+   "authors": "Ardoin et al.",
+   "venue": "The Cryosphere",
+   "url": "https://doi.org/10.5194/tc-20-7673-2026",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "冰下甲烷",
+    "格陵兰"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "title": "Patagonian tree rings as a 500-year archive of atmospheric δ13C of CO₂ in the Southern Hemisphere",
+   "authors": "Roig et al.",
+   "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+   "url": "https://doi.org/10.1016/j.palaeo.2026.114426",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "δ13C-CO2",
+    "树轮",
+    "南半球"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "title": "Year-round measurements reveal seasonal hysteresis of soil respiration in forests of the Russian Far East and improve annual carbon flux estimates",
+   "authors": "Ivanov et al.",
+   "venue": "Plant and Soil",
+   "url": "https://doi.org/10.1007/s11104-026-09331-8",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "土壤呼吸",
+    "远东森林",
+    "年碳通量"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "title": "Greenhouse gas concentrations in high-Arctic streams in northeast Greenland and their relationships with stream chemistry and catchment characteristics",
+   "authors": "Riis et al.",
+   "venue": "Biogeochemistry",
+   "url": "https://doi.org/10.1007/s10533-026-01397-x",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "北极溪流",
+    "CO2/CH4"
    ]
   }
  ]
