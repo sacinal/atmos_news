@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:45:46-05:00",
+ "updated": "2026-12-19T06:43:48-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -45203,6 +45203,246 @@
     "罗马尼亚",
     "油气甲烷",
     "排放清单"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Estimating CO2 emissions in urban areas using GEMS NO2 and OCO-3 XCO2 data",
+   "authors": "Kim et al.",
+   "venue": "Science of Remote Sensing",
+   "url": "https://doi.org/10.1016/j.srs.2026.100570",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "城市CO2排放",
+    "OCO-3 XCO2",
+    "GEMS NO2"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Enhanced methane monitoring: a globally harmonized daily 0.1deg XCH4 dataset through machine-learning-based fusion of GOSAT, GOSAT-2, and TROPOMI",
+   "authors": "Keya et al.",
+   "venue": "Remote Sensing of the Atmosphere, Clouds, and Precipitation IX",
+   "url": "https://doi.org/10.1117/12.3123197",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "XCH4融合",
+    "GOSAT/TROPOMI",
+    "机器学习"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Demonstration of multispecies retrieval from GOSAT-2",
+   "authors": "Kasuya et al.",
+   "venue": "Earth Observing Missions and Sensors: Development, Implementation, and Characterization VII",
+   "url": "https://doi.org/10.1117/12.3131202",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "GOSAT-2",
+    "多组分反演",
+    "TANSO-FTS-2"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Tree rings show global CO 2 -driven rise in leaf photosynthesis and decrease in stomatal conductance since 1901",
+   "authors": "Haagsma et al.",
+   "venue": "Science Advances",
+   "url": "https://doi.org/10.1126/sciadv.aem9401",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "树轮",
+    "光合作用",
+    "CO2施肥"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "The Role of Atmospheric Eddy Diffusion in Modelling a Fast Methane Destruction Mechanism",
+   "authors": "Dong et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15014475/v1",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "甲烷汇",
+    "涡扩散",
+    "大气模式"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Operational Statewide Cropland GHG Inventories and Scenarios with the Open-Source MAGiC System",
+   "authors": "LeBauer et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15014483/v1",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "农田温室气体",
+    "排放清单",
+    "MAGiC"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Climate change reshapes landfill methane dynamics",
+   "authors": "Han et al.",
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-026-80621-6",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "填埋场甲烷",
+    "排放清单",
+    "气候影响"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Two-Color Laser-Locked Cavity Ring-Down Spectroscopy for Simultaneous Atmospheric CH4 and CO2 Measurement",
+   "authors": "Zhao et al.",
+   "venue": "Sensors",
+   "url": "https://doi.org/10.3390/s26247981",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "CRDS",
+    "CH4/CO2测量",
+    "仪器"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Observational and numerical evaluation of atmospheric impacts from the 2025 regional forest fires around Japan",
+   "authors": "Nakata et al.",
+   "venue": "Remote Sensing of the Atmosphere, Clouds, and Precipitation IX",
+   "url": "https://doi.org/10.1117/12.3123370",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "日本野火",
+    "大气影响",
+    "数值模拟"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Machine-learning-based estimation of aerosol optical depth over Indonesia during extreme wildfire events using atmospheric composition and meteorological variables: a comparative analysis of MODIS and GCOM-C SGLI products",
+   "authors": "Husain et al.",
+   "venue": "Remote Sensing of the Atmosphere, Clouds, and Precipitation IX",
+   "url": "https://doi.org/10.1117/12.3121469",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "印尼野火",
+    "AOD",
+    "机器学习"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "OroraTech's OTC-P1: operational thermal satellite constellation and calibration framework for global near–real-time wildfire monitoring",
+   "authors": "Harrington et al.",
+   "venue": "Earth Observing Missions and Sensors: Development, Implementation, and Characterization VII",
+   "url": "https://doi.org/10.1117/12.3123020",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "热红外星座",
+    "野火监测",
+    "定标"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Satellite-based monitoring of nitrogen dioxide (NO2) during the 2026 Navotas landfill fire",
+   "authors": "Blanche et al.",
+   "venue": "Remote Sensing of the Atmosphere, Clouds, and Precipitation IX",
+   "url": "https://doi.org/10.1117/12.3124939",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "填埋场火灾",
+    "NO2",
+    "马尼拉"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Nitrous Oxide Accumulation in the Central Tropical Pacific Ocean Supported by Biogeochemistry and Water Mass Transport",
+   "authors": "Sulaiman et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15014461/v1",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "海洋N2O",
+    "热带太平洋",
+    "生物地球化学"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-19",
+   "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+   "authors": "Li et al.",
+   "venue": "Science",
+   "url": "https://doi.org/10.1126/science.adz3871",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "甲烷同位素",
+    "产甲烷作用",
+    "地下储层"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Improving Hourly Day-Ahead Wind Power Forecasting Using 4D-Var Data Assimilation in the WRF Model",
+   "authors": "Chiwamongkhonkarn et al.",
+   "venue": "Energies",
+   "url": "https://doi.org/10.3390/en19246232",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "4D-Var",
+    "WRF",
+    "风电预报"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Improving Regional Cotton Growth Simulation Through Data Assimilation with a Deep Learning Surrogate for WOFOST",
+   "authors": "Lin et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs18244387",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "作物模型同化",
+    "WOFOST",
+    "深度学习代理"
    ]
   }
  ]
