@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:43:48-05:00",
+ "updated": "2026-12-20T06:46:34-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -45443,6 +45443,127 @@
     "作物模型同化",
     "WOFOST",
     "深度学习代理"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-20",
+   "title": "A spatiotemporal residual learning framework integrating kriging and ConvLSTM for long-term reconstruction of XCO₂ over China",
+   "authors": "Ma et al.",
+   "venue": "International Journal of Digital Earth",
+   "url": "https://doi.org/10.1080/17538947.2026.2775169",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "XCO2重建",
+    "ConvLSTM",
+    "中国"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-20",
+   "title": "Open ocean seaweed mariculture-based carbon dioxide removal: An ocean box model study of efficacy, durability, oxygen effects, and interactions with the natural biological pump",
+   "authors": "Yi et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7779",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "海藻养殖CDR",
+    "海洋箱模式",
+    "生物泵"
+   ],
+   "target": "Biogeosciences (BG)"
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-20",
+   "title": "A 35‐year Satellite‐Constrained Estimate of Stratospheric Water Vapor Radiative Forcing From Methane Oxidation",
+   "authors": "Guan et al.",
+   "venue": "Geophysical Research Letters",
+   "url": "https://doi.org/10.1029/2026gl125733",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "平流层水汽",
+    "甲烷氧化",
+    "辐射强迫"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-20",
+   "title": "A Numerical Investigation of the Nutrient‐Driven Decline in Surface p CO 2 in the Mississippi–Atchafalaya River Plume, Northern Gulf of America (2001–2019)",
+   "authors": "Adeagbo et al.",
+   "venue": "Journal of Geophysical Research: Biogeosciences",
+   "url": "https://doi.org/10.1029/2025jg009292",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "河口羽流pCO2",
+    "营养盐",
+    "墨西哥湾"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-20",
+   "title": "A Comprehensive Methane Budget for Three Young Boreal Hydroelectric Reservoirs in Québec, Canada",
+   "authors": "Barbosa et al.",
+   "venue": "Journal of Geophysical Research: Biogeosciences",
+   "url": "https://doi.org/10.1029/2026jg009959",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "水库甲烷收支",
+    "北方森林",
+    "魁北克"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-20",
+   "title": "Development of a spectroscopic technique with an asymmetric spherical-cylindrical multipass cell for high-precision continuous monitoring of atmospheric N2O isotopic composition",
+   "authors": "Cheng et al.",
+   "venue": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
+   "url": "https://doi.org/10.1016/j.saa.2026.129371",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "N2O同位素",
+    "多通池光谱",
+    "连续观测"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-20",
+   "title": "Inventory differences create uncertainty in carbon emissions from Canada’s 2023 wildfires",
+   "authors": "Griffin et al.",
+   "venue": "Communications Sustainability",
+   "url": "https://doi.org/10.1038/s44458-026-00189-6",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "加拿大野火",
+    "火排放清单",
+    "不确定性"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-20",
+   "title": "Drainage regulation reduces CH4 emissions while maintaining carbon storage in a floodplain wetland: a forest-DNDC modeling study",
+   "authors": "Hong et al.",
+   "venue": "Ecological Processes",
+   "url": "https://doi.org/10.1186/s13717-026-00781-7",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "湿地CH4",
+    "DNDC模型",
+    "排水调控"
    ]
   }
  ]
