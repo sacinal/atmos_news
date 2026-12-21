@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:46:34-05:00",
+ "updated": "2026-12-21T07:00:00-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -45564,6 +45564,97 @@
     "湿地CH4",
     "DNDC模型",
     "排水调控"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-21",
+   "title": "Soft-Bodied Zooplankton Are Prime Players in Carbon Flux",
+   "authors": "Sidik",
+   "venue": "Eos",
+   "url": "https://doi.org/10.1029/2026eo260414",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "海洋生物泵",
+    "浮游动物",
+    "碳通量"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "Spatiotemporal heterogeneity and spatial associations of terrestrial and nearshore carbon uptake estimates in an island ecosystem",
+   "authors": "Zhao et al.",
+   "venue": "Ecological Indicators",
+   "url": "https://doi.org/10.1016/j.ecolind.2026.116052",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "岛屿生态系统",
+    "陆地与近岸碳汇",
+    "空间异质性"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "title": "LI2WRFDA v1.0: Assimilating Meteosat Third Generation Lightning Imager Observations in WRFDA v4.7.1",
+   "authors": "Parde et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-5915",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "闪电资料同化",
+    "WRFDA",
+    "MTG LI"
+   ],
+   "target": "Geoscientific Model Development (GMD)"
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "title": "Seasonal Variation in Carbonyl Sulfide Fluxes and Its Implications for Photosynthesis Estimation in Rice Paddy",
+   "authors": "Du et al.",
+   "venue": "Plant, Cell & Environment",
+   "url": "https://doi.org/10.1111/pce.71136",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "COS通量",
+    "GPP估算",
+    "稻田涡度"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "title": "Scene-Specific Methane Detection Limits of PRISMA and EnMAP from Synthetic Plume Injection: Implications for Tracking Emission Reductions at the 2023 Karaturun East Well Blowout",
+   "authors": "Chepashev et al.",
+   "venue": "Climate",
+   "url": "https://doi.org/10.3390/cli14120290",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "点源甲烷",
+    "PRISMA/EnMAP",
+    "检测限"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "title": "Evaluating Trait Substitution and Parameter Calibration for Biome-BGC Carbon Flux Simulations Across Temporal Scales in a Central Tianshan Grassland",
+   "authors": "Liu et al.",
+   "venue": "Sustainability",
+   "url": "https://doi.org/10.3390/su182413045",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "Biome-BGC",
+    "草地碳通量",
+    "参数校准"
    ]
   }
  ]
