@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:00:00-05:00",
+ "updated": "2026-12-22T07:31:55-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -16487,7 +16487,9 @@
     "MethaneSAT",
     "XCH4反演"
    ],
-   "target": "Atmospheric Measurement Techniques (AMT)"
+   "target": "Atmospheric Measurement Techniques (AMT)",
+   "pub_url": "https://doi.org/10.5194/amt-19-8561-2026",
+   "pub_venue": "Atmospheric Measurement Techniques"
   },
   {
    "date": "2026-07-03",
@@ -45655,6 +45657,111 @@
     "Biome-BGC",
     "草地碳通量",
     "参数校准"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "title": "Weakly Coupled Atmosphere–Ocean Data Assimilation in the KIM (Korean Integrated Model) Coupled Earth System",
+   "authors": "Kim et al.",
+   "venue": "Monthly Weather Review",
+   "url": "https://doi.org/10.1175/mwr-d-26-0125.1",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "耦合同化",
+    "大气-海洋",
+    "KIM"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere",
+   "authors": "Dinneen",
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/d41586-026-04094-9",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "厄尔尼诺",
+    "CO2增长",
+    "新闻"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "title": "Greenhouse Gas Observations and Urban Climate in India",
+   "authors": "Tiwari et al.",
+   "venue": "Urban Climate Dynamics of the Indian Subcontinent",
+   "url": "https://doi.org/10.1007/978-3-032-42838-7_2",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "温室气体观测",
+    "城市",
+    "印度"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "title": "Methane emission mechanisms and monitoring pathways for offshore oil and gas platforms based on data-supported analysis",
+   "authors": "Yu",
+   "venue": "International Conference on Electrical Engineering and Smart Grid (EESG 2026)",
+   "url": "https://doi.org/10.1117/12.3136501",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "海上油气",
+    "甲烷监测",
+    "辽东湾"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "title": "Technical note: Evaluation of conceptual predator-prey models for the quantitative modeling of precipitating open-cell stratocumulus via feature-based Bayesian inversion of a suite of large eddy simulations",
+   "authors": "Gjini et al.",
+   "venue": "Atmospheric Chemistry and Physics",
+   "url": "https://doi.org/10.5194/acp-26-18195-2026",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "贝叶斯反演",
+    "层积云",
+    "LES"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "title": "Dense Mesh Networks from Low-Cost Sensors for Air Quality and Fire-Effects Monitoring",
+   "authors": "Neamati et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15014597/v1",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "低成本传感器",
+    "烟雾监测",
+    "计划烧除"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "title": "Satellite-based active fire and hotspot research in Brazil and worldwide 1993–2024",
+   "authors": "de Aquino et al.",
+   "venue": "Discover Forests",
+   "url": "https://doi.org/10.1007/s44415-026-00158-w",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "活跃火点",
+    "卫星遥感",
+    "巴西"
    ]
   }
  ]
