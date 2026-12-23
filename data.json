@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:31:55-05:00",
+ "updated": "2026-12-23T07:40:40-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -16211,7 +16211,9 @@
     "烟羽传输",
     "北美"
    ],
-   "target": "Atmospheric Chemistry and Physics (ACP)"
+   "target": "Atmospheric Chemistry and Physics (ACP)",
+   "pub_url": "https://doi.org/10.5194/acp-26-18301-2026",
+   "pub_venue": "Atmospheric Chemistry and Physics"
   },
   {
    "date": "2026-07-06",
@@ -45762,6 +45764,128 @@
     "活跃火点",
     "卫星遥感",
     "巴西"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "title": "Atmospheric carbon dioxide growth-rate discrepancies linked to observing-network changes",
+   "authors": "Pandey et al.",
+   "venue": "JPL Data",
+   "url": "https://doi.org/10.48577/jpl.venuwd",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "CO2增长率",
+    "观测网络偏差",
+    "OCO-2/GOSAT"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "title": "Radiative Transfer Emulation for Orbiting Carbon Observatory 2",
+   "authors": "Lamminpää et al.",
+   "venue": "JPL Data",
+   "url": "https://doi.org/10.48577/jpl.xx7zb7",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "OCO-2",
+    "辐射传输",
+    "模拟器"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "title": "Estimating European Black Carbon Emissions by Assimilating Surface Measurements using Ensemble Kalman Filter in LOTOS-EUROS",
+   "authors": "George et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7558",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "黑碳排放",
+    "LETKF",
+    "欧洲"
+   ],
+   "target": "Atmospheric Chemistry and Physics (ACP)"
+  },
+  {
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "title": "Contrasting Diurnal and Weekly Patterns of Atmospheric CO2 and Particulate Matter at Two Sites of an Urban Atlantic Forest Fragment in Brazil",
+   "authors": "Fortes et al.",
+   "venue": "Atmosphere",
+   "url": "https://doi.org/10.3390/atmos0004713805",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "城市CO2",
+    "低成本传感器",
+    "巴西"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "title": "Sequential Data Assimilation using Rolling Diffusion Models with Editable History",
+   "authors": "Chen et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.37501",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "扩散模型",
+    "序贯同化",
+    "机器学习"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "added": "2026-12-23",
+   "title": "Quantifying CO 2 Emissions from a Coal-Fired Power Plant Using Mobile Column Measurements: Comparison with Layered UAV Observations",
+   "authors": "Hai et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7546",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "燃煤电厂",
+    "柱浓度观测",
+    "无人机"
+   ],
+   "target": "Atmospheric Measurement Techniques (AMT)"
+  },
+  {
+   "date": "2026-12-23",
+   "added": "2026-12-23",
+   "title": "Global spatiotemporal and vertical variability of smoke aerosols based on CALIPSO and VIIRS observations",
+   "authors": "Sun et al.",
+   "venue": "Atmospheric Research",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109525",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "烟雾气溶胶",
+    "CALIPSO",
+    "VIIRS"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "added": "2026-12-23",
+   "title": "Seasonal CO2 and CH4 fluxes in vegetated and unvegetated areas of a small artificial wetland in central China",
+   "authors": "Zhou et al.",
+   "venue": "Ecological Engineering",
+   "url": "https://doi.org/10.1016/j.ecoleng.2026.108265",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "湿地通量",
+    "CO2/CH4",
+    "华中"
    ]
   }
  ]
