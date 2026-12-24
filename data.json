@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:40:40-05:00",
+ "updated": "2026-12-24T07:29:33-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -45886,6 +45886,158 @@
     "湿地通量",
     "CO2/CH4",
     "华中"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-24",
+   "title": "Characterization and modeling of radiometric noise in spectra from TANSO-3 onboard GOSAT-GW using EOF analysis",
+   "authors": "Someya",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7682",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "GOSAT-GW",
+    "TANSO-3",
+    "辐射噪声"
+   ],
+   "target": "Atmospheric Measurement Techniques (AMT)"
+  },
+  {
+   "date": "2026-12-22",
+   "added": "2026-12-24",
+   "title": "Microbial Gatekeepers of the Terrestrial Carbon Cycle and Climate Change",
+   "authors": "Majumdar et al.",
+   "venue": "ISME Communications",
+   "url": "https://doi.org/10.1093/ismeco/ycag384",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "土壤微生物",
+    "陆地碳循环",
+    "地球系统模式"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "added": "2026-12-24",
+   "title": "Drivers of atmospheric methane seasonality and its changes constrained by multi-year GOSAT observations",
+   "authors": "Oh et al.",
+   "venue": "EGUsphere (preprint)",
+   "url": "https://doi.org/10.5194/egusphere-2026-7970",
+   "cat": "methane",
+   "core": true,
+   "tags": [
+    "GOSAT XCH4",
+    "甲烷反演",
+    "季节循环"
+   ],
+   "target": "Atmospheric Chemistry and Physics (ACP)"
+  },
+  {
+   "date": "2026-12-23",
+   "added": "2026-12-24",
+   "title": "A novel framework for validating multi-source fused CLDAS products via WRF data assimilation: Quality assessment against in-situ observations and improvements in severe weather simulations",
+   "authors": "Wang et al.",
+   "venue": "Atmospheric Research",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109508",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "WRF同化",
+    "CLDAS",
+    "陆面产品"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "added": "2026-12-24",
+   "title": "Heterogeneity of CH4 and CO2 fluxes from forestry-drained peatland ditches before and after ditch network maintenance",
+   "authors": "Truupõld et al.",
+   "venue": "Journal of Environmental Management",
+   "url": "https://doi.org/10.1016/j.jenvman.2026.131696",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "泥炭地沟渠",
+    "CH4/CO2通量",
+    "排水林地"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "added": "2026-12-24",
+   "title": "Methane ebullition from inland waters: a conceptual framework based on critical review of past studies",
+   "authors": "Islam et al.",
+   "venue": "Carbon Management",
+   "url": "https://doi.org/10.1080/17583004.2026.2782985",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "内陆水体",
+    "甲烷冒泡",
+    "综述"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "added": "2026-12-24",
+   "title": "Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation",
+   "authors": "Adrian et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.38227",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "扩散模型",
+    "生成式AI",
+    "同化加速"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-24",
+   "title": "Monitoring Oil and Gas Methane Point-Source Emissions in the Tarim Basin Using GF-5B/AHSI Hyperspectral Observations",
+   "authors": "Yan et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs0004685259",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "GF-5B AHSI",
+    "油气点源",
+    "塔里木盆地"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-24",
+   "title": "Increasing fire frequency threatens carbon storage in the world’s largest extant temperate woodland",
+   "authors": "O’Donnell et al.",
+   "venue": "Forest Ecology and Management",
+   "url": "https://doi.org/10.1016/j.foreco.2026.124532",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "火频率",
+    "碳储量",
+    "温带林地"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-24",
+   "title": "Refining Emission Source Databases Using Aircraft Data and Adjoint Inverse Modeling: A Case Study of Arkhangelsk",
+   "authors": "Antokhin et al.",
+   "venue": "The 1st International Online Conference on Earth Science",
+   "url": "https://doi.org/10.3390/eesp2026047020",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "航测",
+    "伴随反演",
+    "排放清单"
    ]
   }
  ]
