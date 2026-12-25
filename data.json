@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:29:33-05:00",
+ "updated": "2026-12-25T07:14:31-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -46038,6 +46038,155 @@
     "航测",
     "伴随反演",
     "排放清单"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "added": "2026-12-25",
+   "title": "Facility-Scale CO2 Emission Quantification for Iron and Steel Plants Using High-Resolution Imaging Spectroscopy",
+   "authors": "Tang et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs0004750064",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "钢铁厂排放",
+    "PRISMA",
+    "点源CO2"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "title": "Greening Alongside Spatial Drought Sensitivity: Hydroclimatic Associations With SIF–Drought Coupling Across the Hindu Kush Himalaya",
+   "authors": "Ebaju et al.",
+   "venue": "Journal of Geophysical Research: Biogeosciences",
+   "url": "https://doi.org/10.1029/2026jg010318",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "SIF",
+    "干旱响应",
+    "兴都库什-喜马拉雅"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "title": "Accelerating radiative transfer simulations for the O2 A-band and CO2 bands: A comparative study of machine learning regressors and PCA-based approaches",
+   "authors": "Son et al.",
+   "venue": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+   "url": "https://doi.org/10.1016/j.jqsrt.2026.110252",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "辐射传输加速",
+    "机器学习",
+    "O2 A带"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "title": "Performance of the FY-4A Active Fire Product over China: A Comprehensive Comparison with Polar-Orbiting and Geostationary Satellite Products",
+   "authors": "Zhao et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs0004758567",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "FY-4A",
+    "火点产品",
+    "FRP"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "title": "Implementation and Application of Dual-Pol Radar K DP Assimilation Module Using EnKF and CR-SIM for Precipitation Prediction in Typhoon Saola (2023)",
+   "authors": "Cao et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3767917",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "EnKF",
+    "雷达KDP同化",
+    "台风"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "title": "Anthropogenic CO2 and acidification in the Southern Indian Ocean: combining ship-board and BGC-Argo float data",
+   "authors": "Metzl et al.",
+   "venue": "Deep Sea Research Part I: Oceanographic Research Papers",
+   "url": "https://doi.org/10.1016/j.dsr.2026.104800",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "人为CO2",
+    "海洋酸化",
+    "南印度洋"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "title": "Storm‐driven disproportionate methane pulses from urban estuaries",
+   "authors": "Xiao et al.",
+   "venue": "Limnology and Oceanography",
+   "url": "https://doi.org/10.1002/lno.70599",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "河口甲烷",
+    "风暴脉冲",
+    "城市水体"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "title": "Multi-Pollutant Spatiotemporal Forecasting of Wildfire-Driven Air Pollution",
+   "authors": "Mobeen et al.",
+   "venue": "2026 6th International Conference on Digital Futures and Transformative Technologies (ICoDT2)",
+   "url": "https://doi.org/10.1109/icodt272199.2026.11852241",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "野火污染",
+    "时空预测"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "title": "Reduced-Order WRF-CFD-EnKF Boundary Assimilation for High-Resolution Urban Wind Simulation",
+   "authors": "Wan et al.",
+   "venue": "2026 IEEE 6th International Conference on Applied Mathematics, Modeling and Computer Simulation (AMMCS)",
+   "url": "https://doi.org/10.1109/ammcs70258.2026.11836075",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "EnKF",
+    "城市风场",
+    "边界同化"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "added": "2026-12-25",
+   "title": "Continuous atmospheric measurements of COS and CO2 using a mid-infrared TDLAS system",
+   "authors": "Liu et al.",
+   "venue": "Sensors and Actuators B: Chemical",
+   "url": "https://doi.org/10.1016/j.snb.2026.141484",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "COS",
+    "TDLAS",
+    "连续观测"
    ]
   }
  ]
