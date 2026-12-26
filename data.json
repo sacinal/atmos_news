@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:14:31-05:00",
+ "updated": "2026-12-26T07:14:10-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -46187,6 +46187,36 @@
     "COS",
     "TDLAS",
     "连续观测"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "added": "2026-12-26",
+   "title": "Uncertainty Modeling of Multi-Source Features for XCO 2 Forecasting in the Yangtze River Delta Region",
+   "authors": "Guo et al.",
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "url": "https://doi.org/10.1109/tgrs.2026.3768251",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "XCO2预测",
+    "不确定性建模",
+    "长三角"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "title": "A comprehensive assessment on terrestrial carbon sinks in China between 1980 and 2060",
+   "authors": "Shi et al.",
+   "venue": "Ecological Monographs",
+   "url": "https://doi.org/10.1002/ecm.70100",
+   "cat": "carbon",
+   "core": true,
+   "tags": [
+    "中国陆地碳汇",
+    "1980–2060",
+    "模型与清查"
    ]
   }
  ]
