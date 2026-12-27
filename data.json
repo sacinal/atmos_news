@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:14:10-05:00",
+ "updated": "2026-12-27T06:48:06-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -46217,6 +46217,81 @@
     "中国陆地碳汇",
     "1980–2060",
     "模型与清查"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "added": "2026-12-27",
+   "title": "Global Blue-Green-Carbon Pareto Safe Operating Space: Basin-Level Dataset and Source Data (2001-2023 & CMIP6 2021-2100)",
+   "authors": "Cao",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25588236",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "SIF",
+    "碳水权衡",
+    "流域数据集"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "added": "2026-12-27",
+   "title": "Methane emissions across degraded, conserved, and restored mangrove ecosystems under contrasting seasonal conditions",
+   "authors": "González-Valencia et al.",
+   "venue": "Estuarine, Coastal and Shelf Science",
+   "url": "https://doi.org/10.1016/j.ecss.2026.110495",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "红树林",
+    "CH4排放",
+    "生态恢复"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "added": "2026-12-27",
+   "title": "Seasonal accumulation reveals warming and nitrogen addition effects on methane sink strength in an alpine wet meadow",
+   "authors": "He et al.",
+   "venue": "Journal of Environmental Management",
+   "url": "https://doi.org/10.1016/j.jenvman.2026.131725",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "高寒湿草甸",
+    "CH4汇",
+    "增温施氮"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "added": "2026-12-27",
+   "title": "Asynchronous GPP and SIF trajectories highlight potential carbon-uptake degradation risks in Tibetan Plateau grasslands",
+   "authors": "Cao et al.",
+   "venue": "Journal of Environmental Management",
+   "url": "https://doi.org/10.1016/j.jenvman.2026.131727",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP/SIF",
+    "青藏高原",
+    "草地碳汇"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "added": "2026-12-27",
+   "title": "Process-dependent observational limits of Sentinel-2 for predicting soil greenhouse gas fluxes in Mediterranean vineyards",
+   "authors": "Rodrigo et al.",
+   "venue": "Science of Remote Sensing",
+   "url": "https://doi.org/10.1016/j.srs.2026.100574",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "Sentinel-2",
+    "土壤温室气体",
+    "通量遥感"
    ]
   }
  ]
