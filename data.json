@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:48:06-05:00",
+ "updated": "2026-12-28T07:18:41-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -46292,6 +46292,51 @@
     "Sentinel-2",
     "土壤温室气体",
     "通量遥感"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "added": "2026-12-28",
+   "title": "Nitrate sources, wet deposition flux, and potential contribution to the carbon sink in a tropical region",
+   "authors": "Zhou et al.",
+   "venue": "Environmental Research",
+   "url": "https://doi.org/10.1016/j.envres.2026.126459",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "氮沉降",
+    "热带碳汇",
+    "硝酸盐来源"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "added": "2026-12-28",
+   "title": "Risk assessments support large trees and irrecoverable carbon through strategic fire management",
+   "authors": "Peeler et al.",
+   "venue": "Frontiers in Ecology and the Environment",
+   "url": "https://doi.org/10.1002/fee.70094",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "野火",
+    "大树碳储量",
+    "火管理"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "added": "2026-12-28",
+   "title": "Isotopic and omics constraints on lacustrine methane oxidation by aerobic methanotrophs across the redoxcline of a meromictic lake",
+   "authors": "Su et al.",
+   "venue": "Limnology and Oceanography",
+   "url": "https://doi.org/10.1002/lno.70601",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "湖泊甲烷",
+    "甲烷氧化",
+    "同位素约束"
    ]
   }
  ]
