@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:18:41-05:00",
+ "updated": "2026-12-29T07:33:41-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -46337,6 +46337,81 @@
     "湖泊甲烷",
     "甲烷氧化",
     "同位素约束"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "added": "2026-12-29",
+   "title": "Four Decades of UK Non-CO2 Greenhouse Gas Emission Trends from Multi-Model Atmospheric Inversions",
+   "authors": "Mantri et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15014973/v1",
+   "cat": "methane",
+   "core": true,
+   "tags": [
+    "英国",
+    "多模式反演",
+    "非CO2温室气体"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "added": "2026-12-29",
+   "title": "Inverse Study of Methane Emissions from Oil Storage Depots Based on Coordinated Ground and Airborne Observations",
+   "authors": "Wang et al.",
+   "venue": "Atmospheric Pollution Research",
+   "url": "https://doi.org/10.1016/j.apr.2026.103333",
+   "cat": "methane",
+   "core": true,
+   "tags": [
+    "油库",
+    "甲烷排放反演",
+    "地空协同观测"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-29",
+   "title": "Global Patterns and Drivers of Post‐Fire Forest Aboveground Carbon Accumulation",
+   "authors": "Guo et al.",
+   "venue": "Earth's Future",
+   "url": "https://doi.org/10.1029/2026ef008914",
+   "cat": "fire",
+   "core": false,
+   "tags": [
+    "火后碳恢复",
+    "森林地上碳",
+    "全球格局"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-29",
+   "title": "Differential responses of CO2 and CH4 fluxes to soil hydrothermal conditions along warming gradients in an alpine marsh meadow",
+   "authors": "Yang et al.",
+   "venue": "Agricultural and Forest Meteorology",
+   "url": "https://doi.org/10.1016/j.agrformet.2026.111664",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "高寒沼泽草甸",
+    "CO2/CH4通量",
+    "增温梯度"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-29",
+   "title": "Microscale controls on CO₂ fluxes in a High Arctic lake–tundra ecotone: Evidence from central Spitsbergen",
+   "authors": "Paluszkiewicz et al.",
+   "venue": "CATENA",
+   "url": "https://doi.org/10.1016/j.catena.2026.110939",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "北极苔原",
+    "湖泊-苔原过渡带",
+    "CO2通量"
    ]
   }
  ]
