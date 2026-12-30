@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:33:41-05:00",
+ "updated": "2026-12-30T07:23:40-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -46412,6 +46412,141 @@
     "北极苔原",
     "湖泊-苔原过渡带",
     "CO2通量"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Low-Carbon Dispatch of an Integrated Energy System Using a Load-Reconstructed Carbon Signal",
+   "authors": "Xiao et al.",
+   "venue": "Electronics",
+   "url": "https://doi.org/10.3390/electronics0004711645",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "OCO-3",
+    "羽流反演",
+    "综合能源调度"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Global Modeling of CO 2 Responsiveness in Plant‐Derived Isoprene Emissions",
+   "authors": "Do et al.",
+   "venue": "Global Biogeochemical Cycles",
+   "url": "https://doi.org/10.1029/2026gb009344",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "异戊二烯排放",
+    "CO2抑制",
+    "全球模拟"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Rangeland carbon dynamics across the western and midwestern United States: Insights from flux synthesis and the potential for machine learning upscaling",
+   "authors": "Duan et al.",
+   "venue": "Agricultural and Forest Meteorology",
+   "url": "https://doi.org/10.1016/j.agrformet.2026.111708",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "草地碳通量",
+    "涡度通量综合",
+    "机器学习升尺度"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Multi-scale feature fusion and object-level filtering for hyperspectral methane plume detection",
+   "authors": "Kenzhebay et al.",
+   "venue": "All Earth",
+   "url": "https://doi.org/10.1080/27669645.2026.2783750",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "甲烷羽流检测",
+    "高光谱",
+    "深度学习"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Overcoming data scarcity to achieve reliable water level prediction in urban drainage systems using ensemble data assimilation and explainable deep learning models",
+   "authors": "Mugume et al.",
+   "venue": "Urban Water Journal",
+   "url": "https://doi.org/10.1080/1573062x.2026.2777719",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "集合同化",
+    "城市排水",
+    "水位预测"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "High‐Frequency δ 13 C‐CH 4 Observations Reveal Seasonally Shifting Methane Sources in a Megacity of the Yangtze River Delta",
+   "authors": "Xie et al.",
+   "venue": "Journal of Geophysical Research: Atmospheres",
+   "url": "https://doi.org/10.1029/2026jd048605",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "δ13C-CH4",
+    "长三角",
+    "城市甲烷源解析"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "Reframing soil inorganic carbon in the global carbon cycle: Dynamics, carbon–soil–water coupling, climate resilience and emerging research frontiers",
+   "authors": "Rahul et al.",
+   "venue": "Science of The Total Environment",
+   "url": "https://doi.org/10.1016/j.scitotenv.2026.182463",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "土壤无机碳",
+    "全球碳循环",
+    "综述"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "Seasonal and meteorology conditioned top-down NH3 emission estimation for agro-industrial sources",
+   "authors": "Tokgoz et al.",
+   "venue": "Agricultural and Forest Meteorology",
+   "url": "https://doi.org/10.1016/j.agrformet.2026.111711",
+   "cat": "other",
+   "core": false,
+   "tags": [
+    "NH3排放",
+    "自上而下",
+    "农工源"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "Compound Hydroclimatic Extremes Drive Unexpected Hot Moments of Carbon Loss in a Semi‐Arid Grassland",
+   "authors": "Siggers et al.",
+   "venue": "Ecology",
+   "url": "https://doi.org/10.1002/ecy.70683",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "半干旱草地",
+    "极端干湿",
+    "碳损失"
    ]
   }
  ]
