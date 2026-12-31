@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:23:40-05:00",
+ "updated": "2026-12-31T07:04:14-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -46547,6 +46547,96 @@
     "半干旱草地",
     "极端干湿",
     "碳损失"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "title": "Integrating WRF-Chem simulations, satellite validation, and ConvLSTM forecasting to characterize XCO2 variability along the China–Pakistan economic corridor in Punjab",
+   "authors": "Ishaq et al.",
+   "venue": "Atmospheric Environment",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122583",
+   "cat": "obs",
+   "core": false,
+   "tags": [
+    "XCO2",
+    "WRF-Chem",
+    "巴基斯坦旁遮普"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "title": "Trend-Based Classification of Forest Ecosystem Dynamics Using Dynamic Habitat Index Components Across the Protected Areas in India (2000–2024)",
+   "authors": "Unnikrishnan et al.",
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-12242996/v1",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "OCO-2 SIF",
+    "植被生产力",
+    "印度保护区"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-31",
+   "title": "Reducing Long-Term Methane Emissions of the Municipal Solid Waste Sector in China: A Multi-Objective Robust Optimization Model",
+   "authors": "Zhu et al.",
+   "venue": "Atmosphere",
+   "url": "https://doi.org/10.3390/atmos0004747474",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "城市垃圾",
+    "甲烷排放",
+    "中国"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "title": "Investigation of Synoptic Pattern-Dependent Background Error Covariances for Severe Convection Situations and Their Impacts on GSI 3DVar Assimilation for Quantitative Precipitation Forecasts",
+   "authors": "Ji et al.",
+   "venue": "Monthly Weather Review",
+   "url": "https://doi.org/10.1175/mwr-d-26-0072.1",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "背景误差协方差",
+    "GSI 3DVar",
+    "强对流"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "title": "Principled generative data assimilation through interacting particle sampling",
+   "authors": "Liu et al.",
+   "venue": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.48399",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "生成式同化",
+    "扩散模型",
+    "粒子采样"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "title": "A Widespread Decline in Western US Forest Carbon Storage Under +2°C of Warming and Disturbance Interactions",
+   "authors": "Hwang et al.",
+   "venue": "Earth's Future",
+   "url": "https://doi.org/10.1029/2026ef009690",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "森林碳储量",
+    "野火扰动",
+    "美国西部"
    ]
   }
  ]
