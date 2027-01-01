@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:04:14-05:00",
+ "updated": "2027-01-01T07:05:10-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -46637,6 +46637,96 @@
     "森林碳储量",
     "野火扰动",
     "美国西部"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Contrasting photosynthetic anomaly trajectories following compound hot-dry and single-driver events across the Tibetan Plateau",
+   "authors": "Xiao-hu et al.",
+   "venue": "Journal of Plant Ecology",
+   "url": "https://doi.org/10.1093/jpe/rtag326",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "OCO-2 SIF",
+    "复合干热事件",
+    "青藏高原"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Predictions of Land Surface Temperature Components for Soil and Vegetation Using the MODIS Dataset and an Ensemble Kalman Filter-Based Assimilation Approach in a Heterogeneous Mediterranean Ecosystem",
+   "authors": "Montaldo et al.",
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs0004636978",
+   "cat": "da",
+   "core": false,
+   "tags": [
+    "EnKF同化",
+    "地表温度",
+    "地中海生态系统"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Ship-based wind Doppler lidar measurements of air–sea CO 2 fluxes using the eddy covariance technique",
+   "authors": "Pang et al.",
+   "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+   "url": "https://doi.org/10.1109/jstars.2026.3769758",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "海气CO2通量",
+    "涡度相关",
+    "船载激光雷达"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Multi-sensor satellite monitoring of two open waste dumpsites in Dhaka, Bangladesh: active fires, surface conditions and atmospheric methane columns",
+   "authors": "Chowdhury et al.",
+   "venue": "Case Studies in Chemical and Environmental Engineering",
+   "url": "https://doi.org/10.1016/j.cscee.2026.101566",
+   "cat": "methane",
+   "core": false,
+   "tags": [
+    "垃圾填埋场",
+    "甲烷柱浓度",
+    "达卡"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Fossil carbon: a potential substrate for greenhouse gas production in urbanized streams from a radiocarbon perspective",
+   "authors": "Lee et al.",
+   "venue": "Journal of Hydrology",
+   "url": "https://doi.org/10.1016/j.jhydrol.2026.137121",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "城市河流",
+    "14C",
+    "温室气体排放"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "After Population Peaks, Can Climate-Regulating Function Recover? Global Evidence from Net Ecosystem Production for a Habitable Earth",
+   "authors": "Xu et al.",
+   "venue": "Land",
+   "url": "https://doi.org/10.3390/land0004699859",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "全球NEP",
+    "UFLUX",
+    "人口变化"
    ]
   }
  ]
