@@ -19,3 +19,11 @@
 ```
 python3 tools/fetch_candidates.py --from 2026-11-20 --out /tmp/cand.json
 ```
+
+## 火排放与中南半岛专题
+
+`fire.html` 读取 `fire.json`。高水平期刊加 ACP、GRL 收 2016 年以来的，其他来源只收近一年的。检索候选：
+
+```
+python3 tools/fire_candidates.py --from 2027-01-02 --out /tmp/fire_cand.json
+```
