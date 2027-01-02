@@ -71,6 +71,7 @@
   .badge{font-size:11px;font-weight:700;color:#fff;background:var(--new);border-radius:4px;padding:0 5px;margin-right:5px;vertical-align:2px}
   .acts{grid-row:1/5;grid-column:2/3;display:flex;flex-direction:column;gap:4px;align-items:flex-end}
   .ib{border:1px solid var(--line);background:none;border-radius:7px;font-size:12px;padding:2px 7px;cursor:pointer;color:var(--mute);white-space:nowrap}
+  .ib.del:hover{color:#c0392b;border-color:#c0392b}
   .ib:hover,.ib[aria-expanded=true]{color:var(--acc);border-color:var(--acc)}
   .abs{grid-column:1/2;margin-top:8px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;font-size:14px;line-height:1.65;display:none}
   .abs.open{display:block}
@@ -124,6 +125,8 @@
       <input type="search" id="q" placeholder="搜索标题 / 作者 / 期刊 / 标签 / 说明，如 中南半岛、TROPOMI、泥炭火" aria-label="搜索">
       <button class="tog" id="coreOnly" aria-pressed="false">★ 只看重点</button>
       <button class="tog" id="mlOnly" aria-pressed="false">中南半岛</button>
+      <button class="tog" id="trashOnly" aria-pressed="false">回收站 <span id="trashN"></span></button>
+      <button class="tog" id="restoreAll" hidden>全部恢复</button>
       <button class="tog" id="newOnly" aria-pressed="false" hidden>新增</button>
       <select id="tier" aria-label="期刊范围">
         <option value="">全部来源</option>
@@ -143,6 +146,7 @@
 
   <footer class="foot">
     ★ 重点：对火排放反演最值得先读的论文，属于主观判断。中文说明由 Claude 根据标题与摘要整理，部分标签由关键词自动生成，可能有误，以原文为准。
+    点「删除」会把论文移到回收站，只影响当前这个浏览器，不影响别人看到的列表，也不影响首页。
     <span id="footUp"></span>
   </footer>
 </div>
@@ -153,6 +157,7 @@
 const $ = id => document.getElementById(id);
 const CAP = 12;
 const S = {tier:"", open:new Set(), cat:"all", core:false, onlyNew:false, q:"", sort:"cat"};
+let TRASH = {};
 let D = {items:[], cats:[], datasets:[]}, CAT = {}, PREV = "";
 const store = {
   get(k,d){ try{ const v=localStorage.getItem(k); return v===null?d:JSON.parse(v); }catch(e){ return d; } },
@@ -192,6 +197,7 @@ async function toggleAbs(btn){
 }
 
 function match(it){
+  if(!!TRASH[it.url]!==!!S.trash) return false;
   if(S.core && !it.core) return false;
   if(S.onlyNew && !isNew(it)) return false;
   if(S.ml && !it.mainland) return false;
@@ -206,6 +212,7 @@ function card(it){
     <div class="acts">
       <button class="ib" data-abs="${esc(it.url)}" aria-expanded="false">摘要</button>
       <button class="ib" data-cite="${esc(it.url)}">复制引用</button>
+      ${TRASH[it.url]?`<button class="ib" data-restore="${esc(it.url)}">↩ 恢复</button>`:`<button class="ib del" data-del="${esc(it.url)}">删除</button>`}
     </div>
     <div class="meta">${esc(it.authors||"—")} · <i>${esc(it.venue)}</i> · ${esc(it.date||"")}${it.kind&&it.kind!=="期刊论文"?`<span class="jb">${esc(it.kind)}</span>`:""}</div>
     ${it.note?`<div class="note">${esc(it.note)}</div>`:""}
@@ -222,11 +229,12 @@ function renderCats(pool){
   $("cats").innerHTML=[["all","全部"]].concat(D.cats.map(c=>[c.key,c.name])).map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${k===S.cat}">${esc(v)}<span class="n">${n[k]||0}</span></button>`).join("");
 }
 function render(){
-  const pool=D.items.filter(match);
+  const pool=D.items.filter(match), nT=D.items.filter(i=>TRASH[i.url]).length;
+  $("trashN").textContent=nT?`(${nT})`:""; $("trashOnly").setAttribute("aria-pressed",!!S.trash); $("restoreAll").hidden=!(S.trash&&nT);
   renderCats(pool);
   const view=S.cat==="all"?pool:pool.filter(it=>it.cat===S.cat);
   $("count").textContent=`${view.length} 篇`+(view.length!==D.items.length?`（共 ${D.items.length} 篇）`:"");
-  if(!view.length){ $("list").innerHTML='<div class="empty">没有符合条件的论文。</div>'; }
+  if(!view.length){ $("list").innerHTML='<div class="empty">'+(S.trash?"回收站里没有符合条件的论文。":"没有符合条件的论文。")+'</div>'; }
   else if(S.sort==="date"){
     const s=view.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")), n=S.dateN||100;
     $("list").innerHTML=s.slice(0,n).map(card).join("")+(s.length>n?`<button class="more" data-more="__date">再显示 ${Math.min(100,s.length-n)} 篇（还有 ${s.length-n} 篇）</button>`:"");
@@ -249,6 +257,8 @@ $("cats").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b
 $("ov").addEventListener("click",e=>{ const b=e.target.closest("[data-go]"); if(!b) return; S.cat="all"; S.sort="cat"; $("sort").value="cat"; render(); const el=$("c-"+b.dataset.go); if(el) el.scrollIntoView(); });
 let qt; $("q").addEventListener("input",e=>{ clearTimeout(qt); qt=setTimeout(()=>{ S.q=e.target.value.trim().toLowerCase(); render(); },150); });
 $("coreOnly").addEventListener("click",()=>{ S.core=!S.core; $("coreOnly").setAttribute("aria-pressed",S.core); render(); });
+$("trashOnly").addEventListener("click",()=>{ S.trash=!S.trash; render(); });
+$("restoreAll").addEventListener("click",()=>{ TRASH={}; store.set("fire_trash",TRASH); S.trash=false; toast("已全部恢复"); render(); });
 $("mlOnly").addEventListener("click",()=>{ S.ml=!S.ml; $("mlOnly").setAttribute("aria-pressed",S.ml); render(); });
 $("newOnly").addEventListener("click",()=>{ S.onlyNew=!S.onlyNew; $("newOnly").setAttribute("aria-pressed",S.onlyNew); render(); });
 $("sort").addEventListener("change",e=>{ S.sort=e.target.value; S.dateN=100; render(); });
@@ -257,6 +267,9 @@ document.addEventListener("click",e=>{
   const a=e.target.closest("[data-abs]"), c=e.target.closest("[data-cite]"), t=e.target.closest("[data-tag]");
   const m=e.target.closest("[data-more]"), rf=e.target.closest("[data-ref]");
   if(m){ if(m.dataset.more==="__date") S.dateN=(S.dateN||100)+100; else S.open.add(m.dataset.more); render(); return; }
+  const dl=e.target.closest("[data-del]"), rs=e.target.closest("[data-restore]");
+  if(dl){ TRASH[dl.dataset.del]=Date.now(); store.set("fire_trash",TRASH); toast("已移到回收站，可随时恢复"); render(); return; }
+  if(rs){ delete TRASH[rs.dataset.restore]; store.set("fire_trash",TRASH); toast("已恢复"); render(); return; }
   if(rf){ jump(rf.dataset.ref); return; }
   if(a){ toggleAbs(a); return; }
   if(c){ const it=D.items.find(x=>x.url===c.dataset.cite); if(it) copyText(cite(it)); return; }
@@ -264,7 +277,7 @@ document.addEventListener("click",e=>{
 });
 function jump(url){
   const it=D.items.find(x=>x.url===url); if(!it) return;
-  Object.assign(S,{cat:"all",core:false,ml:false,onlyNew:false,q:"",tier:"",sort:"cat"}); $("q").value=""; $("tier").value=""; $("sort").value="cat";
+  Object.assign(S,{trash:!!TRASH[url],cat:"all",core:false,ml:false,onlyNew:false,q:"",tier:"",sort:"cat"}); $("q").value=""; $("tier").value=""; $("sort").value="cat";
   $("coreOnly").setAttribute("aria-pressed",false); $("newOnly").setAttribute("aria-pressed",false); $("mlOnly").setAttribute("aria-pressed",false);
   S.open.add(it.cat+"|"+(it.sub||"其他")); render();
   const el=[...document.querySelectorAll("[data-u]")].find(x=>x.dataset.u===url);
@@ -273,6 +286,7 @@ function jump(url){
 window.addEventListener("scroll",()=>$("topBtn").classList.toggle("show",window.scrollY>800),{passive:true});
 $("topBtn").addEventListener("click",()=>window.scrollTo({top:0}));
 
+TRASH=store.get("fire_trash",{})||{}; if(typeof TRASH!=="object"||Array.isArray(TRASH)) TRASH={};
 PREV=store.get("fire_last_visit","");
 fetch("fire.json",{cache:"no-store"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{
   D=d; CAT=Object.fromEntries(d.cats.map(c=>[c.key,c]));

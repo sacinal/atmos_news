@@ -4,7 +4,8 @@
   首次建库：加 --baseline（高水平期刊 + ACP + GRL 从 2016 年起；其他来源只查近一年）
 来源 OpenAlex（题目+摘要）。两条规则：
   A 层 = TOP_ISSN 里的期刊，时间不限；B 层 = 任何来源，只收近一年的。
-预筛只做粗筛（题目或摘要要同时碰到主题词），是否收录、放哪一类由任务自己判断。已在 fire.json 的自动排除。"""
+预筛只做粗筛（题目或摘要要同时碰到主题词），是否收录、放哪一类由任务自己判断。已在 fire.json 或 tools/fire_seen.json（判断过、没收的）里的自动排除。
+  判断完后：python3 tools/fire_candidates.py --mark /tmp/fire_cand.json  把这批候选全部记为已判断，下次不再出现。"""
 import json, os, re, sys, time, argparse, datetime, urllib.request, urllib.error, urllib.parse
 
 TOP_ISSN = ['0028-0836', '0036-8075', '2375-2548', '2041-1723', '1758-678X', '1752-0894', '0027-8424', '2398-9629',
@@ -43,17 +44,24 @@ def abstract(w):
 def norm(t): return re.sub(r'\W+', '', re.sub(r'<[^>]+>', '', t or '').lower())
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--from', dest='frm', required=True); ap.add_argument('--out', required=True)
+    ap = argparse.ArgumentParser(); ap.add_argument('--from', dest='frm'); ap.add_argument('--out'); ap.add_argument('--mark')
     ap.add_argument('--lookback', type=int, default=60); ap.add_argument('--baseline', action='store_true')
     a = ap.parse_args()
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); seenf = os.path.join(root, 'tools', 'fire_seen.json')
+    judged = set(json.load(open(seenf))) if os.path.exists(seenf) else set()
+    if a.mark:
+        new = {c['url'].lower() for c in json.load(open(a.mark, encoding='utf-8'))['candidates']}
+        json.dump(sorted(judged | new), open(seenf, 'w'), indent=0)
+        print(f'已判断记录 {len(judged)} -> {len(judged | new)}'); return
+    if not (a.frm and a.out): ap.error('需要 --from 和 --out')
     frm = datetime.date.fromisoformat(a.frm)
     year_from = (frm - datetime.timedelta(days=365 if a.baseline else a.lookback)).isoformat()
     top_from = '2016-01-01' if a.baseline else year_from
     path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fire.json')
-    have_u, have_t = set(), set()
+    have_u, have_t = set(judged), set()
     if os.path.exists(path):
         d = json.load(open(path, encoding='utf-8'))
-        have_u = {x['url'].lower() for x in d['items']}; have_t = {norm(x['title']) for x in d['items']}
+        have_u |= {x['url'].lower() for x in d['items']}; have_t = {norm(x['title']) for x in d['items']}
     sel = 'id,doi,title,publication_date,type,primary_location,authorships,abstract_inverted_index,cited_by_count'
     jobs = []
     for i in TOP_ISSN:
