@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:05:10-05:00",
+ "updated": "2027-01-02T06:45:33-05:00",
  "window_note": "每日自动更新 · 保留全部历史",
  "items": [
   {
@@ -46727,6 +46727,21 @@
     "全球NEP",
     "UFLUX",
     "人口变化"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "added": "2027-01-02",
+   "title": "Global hourly gross primary productivity estimated from DSCOVR/EPIC near-hotspot reflectance reveals morning-weighted photosynthesis",
+   "authors": "Liu et al.",
+   "venue": "ESS Open Archive (preprint)",
+   "url": "https://doi.org/10.22541/essoar.15015407/v1",
+   "cat": "carbon",
+   "core": false,
+   "tags": [
+    "GPP日变化",
+    "DSCOVR/EPIC",
+    "全球"
    ]
   }
  ]
